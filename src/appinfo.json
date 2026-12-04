@@ -1,10 +1,11 @@
 {
   "id": "com.veylo.tv",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "vendor": "Veylo",
   "type": "web",
   "main": "index.html",
   "title": "Veylo",
   "icon": "icon.png",
-  "bgColor": "#10141c"
+  "bgColor": "#10141c",
+  "disableBackHistoryAPI": true
 }

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.4
+
+- Use app-managed Back key handling via webOS manifest; dismiss programme OSD before opening channels.
+- Selecting the currently playing or tuning channel closes the menu without restarting the stream.
+- Subtle on-air accent and recording action previews for all programme details.
+- Preserve logo diagnostics separately from playback events and add image decoding fallback.
+- Device verification pending.
+
 ## 0.3.3
 
 - Flat Dark and Light themes with persistent selection.
