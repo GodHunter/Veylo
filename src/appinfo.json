@@ -1,0 +1,9 @@
+{
+  "id": "com.veylo.tv",
+  "version": "0.1.0",
+  "vendor": "Veylo",
+  "type": "web",
+  "main": "index.html",
+  "title": "Veylo",
+  "icon": "icon.png"
+}
