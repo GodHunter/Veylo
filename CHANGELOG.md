@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.7
+
+- English and German localisation with automatic system language detection (webOS locale service with browser fallback), manual selection and English fallback.
+- Localised settings, channel menus, programme guide, OSD and recording previews; preserve TVHeadend metadata and English diagnostic logs.
+- No stream restart for manual language changes. Hardware validation pending.
+
 ## 0.3.6
 
 - Cache now/next data in memory and warm adjacent channels after playback begins; request missing EPG as soon as the player opens.
