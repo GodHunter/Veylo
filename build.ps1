@@ -24,14 +24,21 @@ try {
     Add-Type -AssemblyName System.Drawing
     $bitmap = New-Object System.Drawing.Bitmap 80, 80
     $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
-    $pen = New-Object System.Drawing.Pen ([System.Drawing.Color]::FromArgb(82,219,188)), 8
+    $pen = New-Object System.Drawing.Pen ([System.Drawing.Color]::FromArgb(117,224,202)), 9
+    $accent = New-Object System.Drawing.Pen ([System.Drawing.Color]::FromArgb(115,167,196)), 5
     try {
         $graphics.Clear([System.Drawing.Color]::FromArgb(16,20,28))
         $graphics.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
-        $graphics.DrawLine($pen, 19, 17, 40, 62)
-        $graphics.DrawLine($pen, 40, 62, 61, 17)
+        $pen.StartCap = [System.Drawing.Drawing2D.LineCap]::Round
+        $pen.EndCap = [System.Drawing.Drawing2D.LineCap]::Round
+        $graphics.DrawLine($pen, 19, 24, 35, 57)
+        $graphics.DrawLine($pen, 35, 57, 55, 24)
+        $accent.StartCap = [System.Drawing.Drawing2D.LineCap]::Round
+        $accent.EndCap = [System.Drawing.Drawing2D.LineCap]::Round
+        $graphics.DrawLine($accent, 47, 57, 64, 29)
         $bitmap.Save((Join-Path $PSScriptRoot "src\icon.png"), [System.Drawing.Imaging.ImageFormat]::Png)
     } finally {
+        $accent.Dispose()
         $pen.Dispose()
         $graphics.Dispose()
         $bitmap.Dispose()

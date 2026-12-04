@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.2
+
+- Translucent guide with larger type and 24-hour channel detail.
+- Idle dismissal of channel menu (12s) and guide (60s); hierarchical Back navigation.
+- Channel logo field and HTTP diagnostics, initial fallback tiles.
+- Skip empty player resets and update Veylo app icon.
+- Hardware validation pending.
+
 ## 0.3.1
 
 - Multi-channel three-hour EPG timeline, seven channels per page, time navigation and per-channel details.
