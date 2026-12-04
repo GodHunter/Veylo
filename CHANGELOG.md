@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+- Reverse channel-up/down direction.
+- Fetch relative TVHeadend imagecache logos with authenticated requests.
+- Current and next EPG events, programme progress and fullscreen OSD. Hardware validation pending.
+
 ## 0.2.0
 
 - TV-first interface with scalable typography, channel rows and optional logos, separate settings and diagnostics, clock and live playback panel.
