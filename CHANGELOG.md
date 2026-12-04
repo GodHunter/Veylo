@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0
+
+- TV-first interface with scalable typography, channel rows and optional logos, separate settings and diagnostics, clock and live playback panel.
+- Remote navigation and channel switching in fullscreen; temporary channel overlay.
+- Retain native playback and authenticated playlist ticket mechanism. Device validation pending.
+
 ## 0.1.2
 
 - Add focused fullscreen exit control and remote OK/Back handling.
