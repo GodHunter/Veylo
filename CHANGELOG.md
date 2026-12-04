@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.2
+
+- Larger fullscreen OSD typography for couch viewing.
+- Normalize imagecache URLs to configured server, authenticated image loading with FileReader and diagnostics.
+- Remove redundant player reset, delay EPG requests and pause new logo requests during tuning; log ticket and playback timings.
+- Hardware testing pending.
+
 ## 0.2.1
 
 - Reverse channel-up/down direction.
