@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1
+
+- Replace the favorites button with a left/right channel category carousel.
+- Keep red as the dedicated favorite toggle and preserve focus across category changes, including empty favorites.
+- Category-specific channel count and translated navigation hints.
+
 ## 0.4.0
 
 - Mini EPG with current programme and progress in the channel list.

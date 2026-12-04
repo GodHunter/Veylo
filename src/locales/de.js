@@ -85,5 +85,8 @@ window.VeyloLocales.de={
   "showFavorites": "Favoriten",
   "showAll": "Alle Sender",
   "noFavorites": "Noch keine Favoriten",
-  "favoriteHint": "◀ / Rot · Favorit umschalten"
+  "favoriteHint": "Rot · Favorit umschalten",
+  "categoryHint": "◀ ▶ Kategorie",
+  "previousCategory": "Vorherige Kategorie",
+  "nextCategory": "Nächste Kategorie"
 };
