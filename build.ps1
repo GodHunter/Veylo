@@ -1,0 +1,59 @@
+param(
+    [switch]$Install,
+    [string]$Device = "LG-TV"
+)
+
+$ErrorActionPreference = "Stop"
+Push-Location $PSScriptRoot
+
+try {
+    Write-Host ""
+    Write-Host "-== VEYLO BUILD ==-"
+    Write-Host ""
+
+    foreach ( $command in @( "node", "ares-package" ) ){
+        if ( !(Get-Command $command -ErrorAction SilentlyContinue) ){
+            throw "Missing command: $command"
+        }
+    }
+
+    & node --check src/app.js
+    if ( $LASTEXITCODE -ne 0 ){ throw "JavaScript validation failed" }
+
+    # Generate the icon using Windows PowerShell / System.Drawing.
+    Add-Type -AssemblyName System.Drawing
+    $bitmap = New-Object System.Drawing.Bitmap 80, 80
+    $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
+    $pen = New-Object System.Drawing.Pen ([System.Drawing.Color]::FromArgb(82,219,188)), 8
+    try {
+        $graphics.Clear([System.Drawing.Color]::FromArgb(16,20,28))
+        $graphics.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+        $graphics.DrawLine($pen, 19, 17, 40, 62)
+        $graphics.DrawLine($pen, 40, 62, 61, 17)
+        $bitmap.Save((Join-Path $PSScriptRoot "src\icon.png"), [System.Drawing.Imaging.ImageFormat]::Png)
+    } finally {
+        $pen.Dispose()
+        $graphics.Dispose()
+        $bitmap.Dispose()
+    }
+
+    $app = Get-Content src/appinfo.json -Raw | ConvertFrom-Json
+    $dist = Join-Path $PSScriptRoot "dist"
+    New-Item -ItemType Directory -Path $dist -Force | Out-Null
+    $ipk = Join-Path $dist "$($app.id)_$($app.version)_all.ipk"
+    if ( Test-Path $ipk ){ Remove-Item $ipk -Force }
+
+    Write-Host "Building $($app.title) $($app.version)..."
+    & ares-package src -o $dist
+    if ( $LASTEXITCODE -ne 0 -or !(Test-Path $ipk) ){ throw "IPK build failed" }
+
+    Write-Host "IPK: $ipk" -ForegroundColor Green
+
+    if ( $Install ){
+        & ares-install --device $Device $ipk
+        if ( $LASTEXITCODE -ne 0 ){ throw "Installation failed" }
+        Write-Host "Installed on $Device" -ForegroundColor Green
+    }
+} finally {
+    Pop-Location
+}
