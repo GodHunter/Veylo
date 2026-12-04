@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.9
+
+- Slim theme-aware scrollbars for legacy Chromium/webOS; no playback or navigation changes.
+- Device verification pending.
+
 ## 0.3.8
 
 - Fix EPG timeline rendering regression: rename the local tick counter that shadowed the translation function.
