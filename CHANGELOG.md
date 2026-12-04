@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.5
+
+- Clean EPG detail layout with theme-specific high contrast surfaces and flat recording action previews.
+- Set documented webOS iconColor to match icon background; launcher verification pending.
+- Preserve Back handling and native playback.
+
 ## 0.3.4
 
 - Use app-managed Back key handling via webOS manifest; dismiss programme OSD before opening channels.
