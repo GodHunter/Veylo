@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.8
+
+- Fix EPG timeline rendering regression: rename the local tick counter that shadowed the translation function.
+- Preserve German/English localization and playback.
+
 ## 0.3.7
 
 - English and German localisation with automatic system language detection (webOS locale service with browser fallback), manual selection and English fallback.
