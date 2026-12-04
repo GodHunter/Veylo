@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.1
+
+- Discover preview: server-wide EPG browsing, tonight, now, movies, series metadata, sports, documentaries and all programmes.
+- Three-column paginated text cards, German/English, light/dark and remote navigation.
+- Reuse DVR event action menu; no external artwork or metadata provider.
+- Bounded sequential EPG paging; server/TV validation pending. Recording playback and management remain open.
+
 ## 0.5.0
 
 - DVR foundation: confirm and submit EPG event recordings, live programme recording, and CRID series requests via TVHeadend.

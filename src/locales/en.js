@@ -116,5 +116,19 @@ window.VeyloLocales.en={
   "noSeriesLink": "No series link supplied by TVHeadend",
   "dvrAccepted": "Request accepted by TVHeadend · Check recordings",
   "dvrUncertain": "Request failed or unconfirmed: {error} · Check recordings before retrying",
-  "manualTimerPending": "Manual timers are not available yet."
+  "manualTimerPending": "Manual timers are not available yet.",
+  "discover": "Discover",
+  "discoverTonight": "Tonight",
+  "discoverNow": "On now",
+  "discoverMovies": "Movies",
+  "discoverSeries": "Series",
+  "discoverSport": "Sport",
+  "discoverDocs": "Documentaries",
+  "discoverAll": "All programmes",
+  "discoverPage": "Page {page}",
+  "discoverEmpty": "No matching programmes in the available guide",
+  "discoverLimit": "Search limit reached",
+  "previousPage": "Previous page",
+  "nextPage": "Next page",
+  "discoverHint": "▲ ▼ ◀ ▶ Browse · OK / Red Recording options"
 };

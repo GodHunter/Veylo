@@ -116,5 +116,19 @@ window.VeyloLocales.de={
   "noSeriesLink": "TVHeadend liefert keine Serienverknüpfung",
   "dvrAccepted": "Anfrage von TVHeadend angenommen · Aufnahmen prüfen",
   "dvrUncertain": "Anfrage fehlgeschlagen oder unbestätigt: {error} · Vor Wiederholung Aufnahmen prüfen",
-  "manualTimerPending": "Manuelle Timer sind noch nicht verfügbar."
+  "manualTimerPending": "Manuelle Timer sind noch nicht verfügbar.",
+  "discover": "Entdecken",
+  "discoverTonight": "Heute Abend",
+  "discoverNow": "Jetzt",
+  "discoverMovies": "Filme",
+  "discoverSeries": "Serien",
+  "discoverSport": "Sport",
+  "discoverDocs": "Dokumentationen",
+  "discoverAll": "Alle Sendungen",
+  "discoverPage": "Seite {page}",
+  "discoverEmpty": "Keine passenden Sendungen in der verfügbaren Programmübersicht",
+  "discoverLimit": "Suchlimit erreicht",
+  "previousPage": "Vorherige Seite",
+  "nextPage": "Nächste Seite",
+  "discoverHint": "▲ ▼ ◀ ▶ Durchstöbern · OK / Rot Aufnahmeoptionen"
 };
