@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.3
+
+- Remote playback options via Info/right when OSD is visible.
+- Native audio/text track selection where exposed by the HTML media player; explicit unavailable state otherwise.
+- Stream resolution/profile and track counts.
+- Optional bounded reconnect on stream error/end or prolonged buffering; stop/background cancels retries.
+- Device verification pending; no claim of native track support on legacy webOS.
+
 ## 0.4.2
 
 - Import TVHeadend channel tags as additional categories where channel-grid membership is available.

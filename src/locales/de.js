@@ -39,7 +39,7 @@ window.VeyloLocales.de={
   "series": "Serie",
   "timer": "Timer",
   "soon": "Demnächst",
-  "osdHint": "CH ± Umschalten · OK Sender · Guide EPG",
+  "osdHint": "CH ± Umschalten · OK Sender · Info / ▶ Wiedergabeoptionen",
   "recordPreview": "Aufnahmevorschau",
   "chooseChannel": "Sender auswählen",
   "connectToServer": "Mit TVHeadend verbinden",
@@ -89,5 +89,16 @@ window.VeyloLocales.de={
   "categoryHint": "◀ ▶ Kategorie",
   "previousCategory": "Vorherige Kategorie",
   "nextCategory": "Nächste Kategorie",
-  "channelNotFound": "Sender {number} nicht gefunden"
+  "channelNotFound": "Sender {number} nicht gefunden",
+  "audioTracks": "Tonspuren",
+  "subtitleTracks": "Untertitel",
+  "tracksUnavailable": "Vom Player nicht bereitgestellt",
+  "trackNumber": "Spur {number}",
+  "off": "Aus",
+  "trackRequested": "Auswahl angefordert · Wiedergabe prüfen",
+  "streamInfo": "Streaminformationen",
+  "resolution": "Auflösung",
+  "autoReconnect": "Automatisch erneut verbinden",
+  "reconnecting": "Erneuter Verbindungsversuch ({attempt}/3)…",
+  "reconnectFailed": "Wiederverbindung fehlgeschlagen"
 };

@@ -39,7 +39,7 @@ window.VeyloLocales.en={
   "series": "Series",
   "timer": "Timer",
   "soon": "Coming soon",
-  "osdHint": "CH ± Switch · OK Channels · Guide EPG",
+  "osdHint": "CH ± Switch · OK Channels · Info / ▶ Playback options",
   "recordPreview": "Recording preview",
   "chooseChannel": "Choose a channel",
   "connectToServer": "Connect to TVHeadend",
@@ -89,5 +89,16 @@ window.VeyloLocales.en={
   "categoryHint": "◀ ▶ Category",
   "previousCategory": "Previous category",
   "nextCategory": "Next category",
-  "channelNotFound": "Channel {number} not found"
+  "channelNotFound": "Channel {number} not found",
+  "audioTracks": "Audio tracks",
+  "subtitleTracks": "Subtitles",
+  "tracksUnavailable": "Not exposed by this player",
+  "trackNumber": "Track {number}",
+  "off": "Off",
+  "trackRequested": "Selection requested · Check playback",
+  "streamInfo": "Stream information",
+  "resolution": "Resolution",
+  "autoReconnect": "Automatic reconnection",
+  "reconnecting": "Reconnecting ({attempt}/3)…",
+  "reconnectFailed": "Reconnection failed"
 };
