@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.3
+
+- Flat Dark and Light themes with persistent selection.
+- Large TV-readable settings tabs and separate diagnostics.
+- Mint programme titles and non-functional recording action previews.
+- Set launcher background colour; device support pending.
+- Native playback unchanged.
+
 ## 0.3.2
 
 - Translucent guide with larger type and 24-hour channel detail.
