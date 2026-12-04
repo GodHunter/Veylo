@@ -1,0 +1,32 @@
+name: Build IPK
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate JavaScript syntax
+        run: |
+          node --check src/app.js
+          npx --yes --package=acorn@8.15.0 acorn --ecma5 --silent src/app.js
+      - name: Generate application icon
+        run: python3 tools/icon.py
+      - name: Package
+        run: |
+          npm install -g @webos-tools/cli
+          mkdir -p dist
+          ares-package src -o dist
+          ls -l dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Veylo-IPK
+          path: dist/*.ipk
+          if-no-files-found: error
