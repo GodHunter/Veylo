@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0
+
+- DVR foundation: confirm and submit EPG event recordings, live programme recording, and CRID series requests via TVHeadend.
+- Read-only scheduled/completed/series recording lists with remote navigation.
+- Prevent repeated local submissions for known events; no automatic retry of DVR writes.
+- Recording playback, cancellation, deletion, manual timers and complete status synchronization remain pending. Hardware/API validation pending.
+
 ## 0.4.3
 
 - Remote playback options via Info/right when OSD is visible.
