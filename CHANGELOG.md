@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.2
+
+- Import TVHeadend channel tags as additional categories where channel-grid membership is available.
+- Direct numeric channel selection with timeout or OK, Back cancels.
+- Blue key returns to previous channel.
+- Hardware testing pending; logo issue remains open.
+
 ## 0.4.1
 
 - Replace the favorites button with a left/right channel category carousel.

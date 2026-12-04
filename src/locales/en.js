@@ -88,5 +88,6 @@ window.VeyloLocales.en={
   "favoriteHint": "Red · Toggle favorite",
   "categoryHint": "◀ ▶ Category",
   "previousCategory": "Previous category",
-  "nextCategory": "Next category"
+  "nextCategory": "Next category",
+  "channelNotFound": "Channel {number} not found"
 };

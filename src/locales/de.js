@@ -88,5 +88,6 @@ window.VeyloLocales.de={
   "favoriteHint": "Rot · Favorit umschalten",
   "categoryHint": "◀ ▶ Kategorie",
   "previousCategory": "Vorherige Kategorie",
-  "nextCategory": "Nächste Kategorie"
+  "nextCategory": "Nächste Kategorie",
+  "channelNotFound": "Sender {number} nicht gefunden"
 };
