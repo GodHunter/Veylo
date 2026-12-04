@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.6
+
+- Cache now/next data in memory and warm adjacent channels after playback begins; request missing EPG as soon as the player opens.
+- Remote-selectable programme detail rows and a hierarchical recording action menu (preview only).
+- Hardware validation pending.
+
 ## 0.3.5
 
 - Clean EPG detail layout with theme-specific high contrast surfaces and flat recording action previews.
