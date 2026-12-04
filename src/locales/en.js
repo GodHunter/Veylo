@@ -81,5 +81,9 @@ window.VeyloLocales.en={
   "timeout": "Timeout",
   "playing": "Playing",
   "buffering": "Buffering…",
-  "videoError": "Video playback error"
+  "videoError": "Video playback error",
+  "showFavorites": "Favorites",
+  "showAll": "All channels",
+  "noFavorites": "No favorites yet",
+  "favoriteHint": "◀ / Red · Toggle favorite"
 };

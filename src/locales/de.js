@@ -81,5 +81,9 @@ window.VeyloLocales.de={
   "timeout": "Zeitüberschreitung",
   "playing": "Wiedergabe läuft",
   "buffering": "Wird gepuffert…",
-  "videoError": "Videowiedergabefehler"
+  "videoError": "Videowiedergabefehler",
+  "showFavorites": "Favoriten",
+  "showAll": "Alle Sender",
+  "noFavorites": "Noch keine Favoriten",
+  "favoriteHint": "◀ / Rot · Favorit umschalten"
 };

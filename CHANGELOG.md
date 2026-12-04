@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0
+
+- Mini EPG with current programme and progress in the channel list.
+- Server-specific local favorites, red/left shortcut, and favorites filter.
+- Use EPG channelIcon as fallback when channel-grid icon is unavailable.
+- German and English labels; hardware verification pending.
+
 ## 0.3.9
 
 - Slim theme-aware scrollbars for legacy Chromium/webOS; no playback or navigation changes.
