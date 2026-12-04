@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+
+- Multi-channel three-hour EPG timeline, seven channels per page, time navigation and per-channel details.
+- Defer channel menu rendering and logo loading until opened; defer EPG until playback; log first-picture startup time.
+- Hardware validation pending.
+
 ## 0.3.0
 
 - Fullscreen-first TV experience, restore last successfully played channel per server, fallback to first channel.
