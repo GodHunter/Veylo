@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+
+- Fullscreen-first TV experience, restore last successfully played channel per server, fallback to first channel.
+- Semi-transparent left channel menu and OSD; remove preview screen and playback buttons.
+- Separate programme guide with channel selection and upcoming events.
+- Hardware validation pending.
+
 ## 0.2.2
 
 - Larger fullscreen OSD typography for couch viewing.
