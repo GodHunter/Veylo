@@ -99,7 +99,7 @@ body.light #guideList.detail .guideRow.airing .detailTime{color:#087d70}
 #discoverStatus{height:2.7vh;margin:0;font-size:1.85vh;line-height:2.7vh}
 #discoverHero{position:relative;height:31vh;overflow:hidden;background:#102832;border:2px solid #41616c;margin:0 0 1.5vh}
 #discoverHero .programmeArtwork{position:absolute;top:0;right:0;width:67%;height:100%;margin:0;background:#102832}
-#discoverHero .programmeArtwork.hasLogo:not(.channelArtwork) img,#discoverGrid .programmeArtwork.hasLogo:not(.channelArtwork) img{width:100%;height:auto;min-height:100%;top:50%;left:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);object-fit:cover}
+#discoverHero .programmeArtwork.hasLogo:not(.channelArtwork) img,#discoverGrid .programmeArtwork.hasLogo:not(.channelArtwork) img{width:100%;height:auto;min-height:100%;top:0;left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);object-fit:cover;object-position:center top}
 #discoverHero .programmeArtwork.channelArtwork img{width:60%;height:65%;left:20%;top:17%;padding:0;object-fit:contain}
 #discoverHero .programmeArtwork.channelArtwork{background:#e2e8ea}
 #discoverHero:after{content:'';position:absolute;inset:0;top:0;right:0;bottom:0;left:0;background:linear-gradient(to right,#071821 24%,rgba(7,24,33,.93) 36%,rgba(7,24,33,.12) 76%,transparent);pointer-events:none}
@@ -146,7 +146,7 @@ body.light #discoverGrid .discoverRecord{color:#75e0ca}
 #dvrHero{position:relative;height:31vh;overflow:hidden;background:#102832;border:2px solid #41616c;margin:0 0 1.5vh}
 #dvrHero .programmeArtwork{position:absolute;top:0;right:0;width:67%;height:100%;margin:0;background:#102832}
 #dvrHero:after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(to right,#071821 24%,rgba(7,24,33,.93) 36%,rgba(7,24,33,.12) 76%,transparent);pointer-events:none}
-#dvrHero .programmeArtwork.hasLogo:not(.channelArtwork) img,#dvrList .programmeArtwork.hasLogo:not(.channelArtwork) img{width:100%;height:auto;min-height:100%;top:50%;left:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);object-fit:cover}
+#dvrHero .programmeArtwork.hasLogo:not(.channelArtwork) img,#dvrList .programmeArtwork.hasLogo:not(.channelArtwork) img{width:100%;height:auto;min-height:100%;top:0;left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);object-fit:cover;object-position:center top}
 #dvrHero .programmeArtwork.channelArtwork,#dvrList .programmeArtwork.channelArtwork{background:#e2e8ea}#dvrHero .programmeArtwork.channelArtwork img{width:60%;height:65%;left:20%;top:17%;padding:0;object-fit:contain}
 #dvrList{position:relative;height:31vh;overflow-y:auto;overflow-x:hidden;margin:0;font-size:0;outline:none}
 #dvrList .dvrRow{position:relative;display:inline-block;vertical-align:top;width:24%;height:29.5vh;margin:0 1% 1.5vh 0;padding:0;text-align:left;background:#102832;color:#f1f5f6;border:2px solid #37515a;border-radius:0;overflow:hidden;white-space:normal}
@@ -339,7 +339,7 @@ body.light .channelRow:focus .recordingMarked{color:#ffb5b9!important}
 #actionPanel .programmeActions{display:inline-block;vertical-align:top;width:30%;height:87vh;overflow-y:auto;border-left:1px solid #36515c;padding:1vh 0 0 1.4vw}
 #actionArtwork{float:none;width:100%;margin:0 0 1.5vh}
 #actionArtwork .programmeArtwork{height:32vh;margin:0;background:#102832}
-#actionArtwork .programmeArtwork.hasLogo:not(.channelArtwork) img{width:100%;height:auto;min-height:100%;top:50%;left:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);object-fit:cover}
+#actionArtwork .programmeArtwork.hasLogo:not(.channelArtwork) img{width:100%;height:auto;min-height:100%;top:0;left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);object-fit:cover;object-position:center top}
 #actionArtwork .programmeArtwork.channelArtwork{background:#e2e8ea}
 #actionArtwork .programmeArtwork.channelArtwork img{width:60%;height:78%;left:20%;top:11%;padding:0;object-fit:contain}
 #actionArtwork .programmeArtworkFallback{line-height:32vh;font-size:10vh}

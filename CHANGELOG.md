@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.6
+
+- Align programme artwork to the top in Discover, recording library and programme details while keeping horizontal centering and legacy Chromium fallback.
+- Keep channel logo and cast portrait positioning unchanged. No playback or HTSP logic changes.
+
 ## 0.9.5
 
 - Extract production years from EPG subtitles and film headers (including multiple countries).
