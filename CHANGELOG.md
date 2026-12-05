@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.3
+
+- Larger focusable settings checkboxes with visible checked state.
+- TMDB connection test and conservative title variants, including series subtitle fallback.
+- Display channel artwork immediately, upgrade to TMDB imagery asynchronously when matched.
+- Device and external API validation pending.
+
 ## 0.6.2
 
 - Optional TMDB artwork preview: user-supplied v3 key, language selection, conservative exact-title matching for movie/series EPG events, bounded lookup queue and session cache.

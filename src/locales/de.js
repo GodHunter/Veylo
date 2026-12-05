@@ -182,5 +182,8 @@ window.VeyloLocales.de={
   "tmdbEnable": "TMDB-Bilder aktivieren",
   "tmdbKey": "TMDB API-Schlüssel (v3)",
   "tmdbInvalid": "Gültigen v3 API-Schlüssel mit 32 Zeichen eingeben.",
-  "tmdbPrivacy": "Wenn aktiviert, werden Sendungstitel an TMDB übermittelt. Der API-Schlüssel wird lokal unverschlüsselt gespeichert."
+  "tmdbPrivacy": "Wenn aktiviert, werden Sendungstitel an TMDB übermittelt. Der API-Schlüssel wird lokal unverschlüsselt gespeichert.",
+  "tmdbTest": "Verbindung testen",
+  "tmdbTestOk": "TMDB-Verbindung erfolgreich",
+  "tmdbTestError": "TMDB-Verbindung fehlgeschlagen (Netzwerk, TLS oder CORS)."
 };

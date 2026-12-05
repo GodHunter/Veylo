@@ -182,5 +182,8 @@ window.VeyloLocales.en={
   "tmdbEnable": "Enable TMDB artwork",
   "tmdbKey": "TMDB API key (v3)",
   "tmdbInvalid": "Enter a valid 32-character v3 API key.",
-  "tmdbPrivacy": "When enabled, programme titles are sent to TMDB. The API key is stored locally without encryption."
+  "tmdbPrivacy": "When enabled, programme titles are sent to TMDB. The API key is stored locally without encryption.",
+  "tmdbTest": "Test connection",
+  "tmdbTestOk": "TMDB connection successful",
+  "tmdbTestError": "TMDB connection failed (network, TLS or CORS)."
 };
