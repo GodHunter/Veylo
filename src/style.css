@@ -133,3 +133,6 @@ body.light #discoverGrid .discoverCard,body.light #discoverGrid .discoverCard:fo
 body.light #discoverGrid .discoverCard strong{color:white}
 body.light #discoverGrid .discoverWhen,body.light #discoverGrid .discoverMeta{color:#cad9e0}
 body.light #discoverGrid .discoverRecord{color:#75e0ca}
+
+/* Hide the badge until a real logo is decoded; never show browser alt-text. */
+.discoverLogo{visibility:hidden}.discoverLogo.hasLogo{visibility:visible}.discoverLogo img{background:transparent}#discoverGrid .programmeArtwork.channelArtwork.hasLogo .programmeArtworkFallback,#discoverHero .programmeArtwork.channelArtwork.hasLogo .programmeArtworkFallback{visibility:hidden}

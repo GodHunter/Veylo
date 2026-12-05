@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.1
+
+- Discover logo badges prefer EPG imagecache URLs and use Live TV logo candidates as fallback.
+- Prioritize logo requests, skip detached jobs and release image queue slots on decode timeout.
+- Hide undecoded badge images and browser alternative text. Device validation pending.
+
 ## 0.7.0
 
 - Cinematic Discover redesign: focused-event hero, four-column artwork shelf, channel logos, compact information and recording status.
