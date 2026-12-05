@@ -188,5 +188,12 @@ window.VeyloLocales.de={
   "tmdbTestError": "TMDB-Verbindung fehlgeschlagen (Netzwerk, TLS oder CORS).",
   "clearMetadataCache": "Metadaten-Cache leeren",
   "cacheCleared": "Metadaten- und Bildcache geleert",
-  "cacheUnavailable": "Dauerhafter Cache nicht verfügbar"
+  "cacheUnavailable": "Dauerhafter Cache nicht verfügbar",
+  "matchArtwork": "Bild zuordnen",
+  "matchSearch": "TMDB durchsuchen",
+  "matchReset": "Manuelle Zuordnung zurücksetzen",
+  "matchMovie": "Film",
+  "matchSeries": "Serie",
+  "matchChoose": "Passenden Titel auswählen",
+  "matchEmpty": "Keine passenden Bilder gefunden"
 };

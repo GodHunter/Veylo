@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.5
+
+- Manual TMDB artwork matching in programme actions and recording details with editable search, title/year/type selection and reset.
+- Overrides persist locally per server and event/recording identity, independent of automatic cache clearing. Native programme images retain priority.
+- Remote control navigation; physical device validation pending.
+
 ## 0.6.4
 
 - Persistent IndexedDB cache for TMDB matches and eligible JPEG artwork, bounded to 250 entries and approximately 12 million encoded characters.

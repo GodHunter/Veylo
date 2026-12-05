@@ -188,5 +188,12 @@ window.VeyloLocales.en={
   "tmdbTestError": "TMDB connection failed (network, TLS or CORS).",
   "clearMetadataCache": "Clear metadata cache",
   "cacheCleared": "Metadata and image cache cleared",
-  "cacheUnavailable": "Persistent cache unavailable"
+  "cacheUnavailable": "Persistent cache unavailable",
+  "matchArtwork": "Match artwork",
+  "matchSearch": "Search TMDB",
+  "matchReset": "Reset manual match",
+  "matchMovie": "Film",
+  "matchSeries": "Series",
+  "matchChoose": "Select the correct title",
+  "matchEmpty": "No matching artwork found"
 };
