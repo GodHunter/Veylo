@@ -218,5 +218,8 @@ window.VeyloLocales.en={
   "dvrSeriesFolder": "Series",
   "dvrSeasonFolder": "Season",
   "dvrLibraryCount": "{count} items",
-  "dvrStorageFree": "{free} free / {total}"
+  "dvrStorageFree": "{free} free / {total}",
+  "watchTrailer": "Watch trailer (YouTube)",
+  "trailerOpening": "Opening YouTube in the TV browser…",
+  "trailerUnavailable": "Unable to open the trailer on this TV."
 };

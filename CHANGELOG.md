@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.7
+
+- Discover and EPG details offer a YouTube trailer when TMDB supplies a valid trailer key. Prefer selected language and official trailers.
+- Launch standard YouTube watch URL through webOS browser, avoiding unsupported embedded playback; restore the selected live channel when returning if the app remains running.
+- Cache trailer metadata with details. Browser launch, playback and return behavior require physical webOS testing.
+
 ## 0.8.6
 
 - Virtual series folders across completed recordings, optional season folders when explicit season information exists, episode sorting and Back navigation. No server files or recording rules modified.
