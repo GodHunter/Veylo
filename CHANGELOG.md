@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.3
+
+- Discover opens on Highlights: ranked film, series, sport and documentary suggestions from the next 24 hours, with prime-time, HD, favorites and channel diversity weighting.
+- Deduplicate repeated titles, exclude short and nearly finished programmes, cache rankings for three minutes. Keep Tonight and Now as separate categories.
+- No extra external metadata requests required. Device validation pending.
+
 ## 0.8.2
 
 - Refined live TV sidebar with current/next mini-EPG, airtimes, larger channel logos, compact navigation and CSS category arrows.

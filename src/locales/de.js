@@ -209,5 +209,7 @@ window.VeyloLocales.de={
   "settingsRemoteHint": "Pfeile Navigieren · OK Auswählen · Zurück Schließen",
   "settingsChoiceHint": "Hoch / Runter Auswählen · OK Übernehmen · Zurück Abbrechen",
   "osdRemaining": "Noch {minutes} Min.",
-  "categoryShort": "Kategorie"
+  "categoryShort": "Kategorie",
+  "discoverHighlights": "Highlights",
+  "highlightWindow": "Highlights · nächste 24 Stunden"
 };

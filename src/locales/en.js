@@ -209,5 +209,7 @@ window.VeyloLocales.en={
   "settingsRemoteHint": "Arrows Navigate · OK Select · Back Close",
   "settingsChoiceHint": "Up / Down Select · OK Apply · Back Cancel",
   "osdRemaining": "{minutes} min remaining",
-  "categoryShort": "Category"
+  "categoryShort": "Category",
+  "discoverHighlights": "Highlights",
+  "highlightWindow": "Highlights · next 24 hours"
 };
