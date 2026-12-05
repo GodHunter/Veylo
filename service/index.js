@@ -1,8 +1,18 @@
 'use strict';
-var Service=require('webos-service'),probe=require('./probe'),service=new Service('com.veylo.tv.htsp'),busy=false;
-service.register('probe',function(message){if(busy){message.respond({returnValue:false,errorText:'Probe already running'});return;}busy=true;try{probe(message.payload||{},function(result){busy=false;result.serviceVersion=require('./package.json').version;message.respond(result);});}catch(e){busy=false;message.respond({returnValue:false,errorText:'HTSP service error'});}});
-
-var sync=require('./sync'),activeSync=null;
-service.register('syncStart',function(message){if(activeSync){message.respond({returnValue:false,errorText:'Synchronization already running'});return;}var state={stop:null};activeSync=state;var replied=false;function reply(result){if(!replied){replied=true;message.respond(result);}}try{state.stop=sync(message.payload||{},function(result){state.latest=result;if(result.closed){if(activeSync===state){activeSync=null;}reply({returnValue:false,errorText:result.errorText||'Synchronization stopped'});}else{reply(result);}});}catch(e){activeSync=null;reply({returnValue:false,errorText:'Synchronization failed'});}});
-service.register('syncStatus',function(message){message.respond(activeSync?(activeSync.latest||{returnValue:true,stage:'Synchronizing',initial:false}):{returnValue:false,errorText:'No active synchronization'});});
-service.register('syncStop',function(message){if(activeSync&&activeSync.stop){activeSync.stop();}activeSync=null;message.respond({returnValue:true});});
+var Service=require('webos-service'),probe=require('./probe'),sync=require('./sync'),service=new Service('com.veylo.tv.htsp'),busy=false,activeSync=null;
+service.register('probe',function(message){
+    var payload=message.payload||{},operation=payload.operation||'probe',replied=false;
+    function reply(result){if(replied){return;}replied=true;result.serviceVersion=require('./package.json').version;result.operation=operation;message.respond(result);}
+    if(operation==='probe'){
+        if(busy){reply({returnValue:false,errorText:'Probe already running'});return;}
+        busy=true;try{probe(payload,function(result){busy=false;reply(result);});}catch(e){busy=false;reply({returnValue:false,errorText:'HTSP service error'});}return;
+    }
+    if(operation==='syncStart'){
+        if(activeSync){reply({returnValue:false,errorText:'Synchronization already running'});return;}
+        var state={stop:null,latest:null};activeSync=state;
+        try{state.stop=sync(payload,function(result){state.latest=result;if(result.closed){if(activeSync===state){activeSync=null;}reply({returnValue:false,errorText:result.errorText||'Synchronization stopped'});}else{reply(result);}});}catch(e){activeSync=null;reply({returnValue:false,errorText:'Synchronization failed'});}return;
+    }
+    if(operation==='syncStatus'){var current=activeSync?(activeSync.latest||{returnValue:true,stage:'Synchronizing',initial:false}):{returnValue:false,errorText:'No active synchronization'};var copy={};Object.keys(current).forEach(function(k){copy[k]=current[k];});reply(copy);return;}
+    if(operation==='syncStop'){if(activeSync&&activeSync.stop){activeSync.stop();}activeSync=null;reply({returnValue:true});return;}
+    reply({returnValue:false,errorText:'Unsupported HTSP operation'});
+});

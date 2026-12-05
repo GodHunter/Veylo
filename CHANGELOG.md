@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.4
+
+- Route HTSP sync operations through the working private Luna probe endpoint instead of registering additional methods.
+- Validate response operation to detect legacy service responses.
+- HTTP playback unchanged.
+
 ## 0.9.3
 
 - Synchronize service package version with application release and report running service version in the existing HTSP probe.

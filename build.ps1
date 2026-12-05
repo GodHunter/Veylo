@@ -53,7 +53,7 @@ try {
     $service = Get-Content service/package.json -Raw | ConvertFrom-Json
     $manifest = Get-Content service/services.json -Raw | ConvertFrom-Json
     if ( $service.version -ne $app.version ){ throw "App and HTSP service versions do not match" }
-    foreach ( $method in @( 'probe', 'syncStart', 'syncStatus', 'syncStop' ) ){
+    foreach ( $method in @( 'probe' ) ){
         if ( $manifest.services[0].commands.name -notcontains $method ){ throw "HTSP method missing: $method" }
     }
     Write-Host "HTSP service version: $($service.version)"
