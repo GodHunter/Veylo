@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.1
+
+- Fall back to the actual channel logo when native programme artwork is absent or fails to load.
+- Artwork in recording list and recording actions, with channel matching by UUID or unambiguous name.
+- Prune detached image jobs and time out external image loads.
+- No third-party metadata provider or credentials. Device validation pending.
+
 ## 0.6.0
 
 - Native TVHeadend programme artwork in Discover and programme actions, typographic fallback.
