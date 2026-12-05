@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.12
+
+- Persistent 30-day cache for TVHeadend channel logos and logo artwork fallbacks, with separate 250-entry/8 MB budget and server/account keys. External logos without authenticated binary download continue to use browser loading.
+- Restore the active live channel on app foreground return using standard and WebKit visibility events, webOSRelaunch, focus and pageshow; deduplicate lifecycle events and avoid restarting intentionally stopped playback.
+- Prefer native YouTube deep link, falling back to TV browser on launch rejection. Internal playback not implemented. Device validation pending.
+
 ## 0.8.11
 
 - Restore optional TMDB trailer selection and webOS browser launch on the verified 0.8.10 startup baseline.
