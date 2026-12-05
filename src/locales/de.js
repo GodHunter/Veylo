@@ -138,5 +138,9 @@ window.VeyloLocales.de={
   "dayNext": "Gelb · Nächster Tag",
   "keysearch": "Suchen",
   "searchLabel": "Sendungstitel",
-  "nativeSearchHint": "Gib einen Titel über die TV-Tastatur ein."
+  "nativeSearchHint": "Gib einen Titel über die TV-Tastatur ein.",
+  "discoverFavorites": "Favoriten",
+  "alternativeTimes": "Alternative Sendezeiten",
+  "alternateFound": "{count} mögliche Wiederholungen",
+  "alternateEmpty": "Keine zuverlässig passenden Wiederholungen gefunden"
 };

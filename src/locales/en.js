@@ -138,5 +138,9 @@ window.VeyloLocales.en={
   "dayNext": "Yellow · Next day",
   "keysearch": "Search",
   "searchLabel": "Programme title",
-  "nativeSearchHint": "Enter a title using the TV keyboard."
+  "nativeSearchHint": "Enter a title using the TV keyboard.",
+  "discoverFavorites": "Favorites",
+  "alternativeTimes": "Alternative airings",
+  "alternateFound": "{count} possible repeats",
+  "alternateEmpty": "No reliably matching repeats found"
 };

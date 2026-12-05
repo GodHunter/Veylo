@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.4
+
+- Discover favorites category based on locally saved channel favorites.
+- Alternative airings lookup using matching episode identifiers or matching title and substantial description with episode consistency.
+- Correct literal title search escaping.
+- Hardware and API validation pending.
+
 ## 0.5.3
 
 - Replace custom Discover keyboard with native HTML text input for webOS system keyboard integration.
