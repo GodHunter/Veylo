@@ -207,5 +207,7 @@ window.VeyloLocales.en={
   "dvrDisabled": "Disabled",
   "dvrBrowseHint": "Arrows Browse · OK Options · Red Timer",
   "settingsRemoteHint": "Arrows Navigate · OK Select · Back Close",
-  "settingsChoiceHint": "Up / Down Select · OK Apply · Back Cancel"
+  "settingsChoiceHint": "Up / Down Select · OK Apply · Back Cancel",
+  "osdRemaining": "{minutes} min remaining",
+  "categoryShort": "Category"
 };

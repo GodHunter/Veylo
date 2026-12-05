@@ -207,5 +207,7 @@ window.VeyloLocales.de={
   "dvrDisabled": "Deaktiviert",
   "dvrBrowseHint": "Pfeile Durchstöbern · OK Optionen · Rot Timer",
   "settingsRemoteHint": "Pfeile Navigieren · OK Auswählen · Zurück Schließen",
-  "settingsChoiceHint": "Hoch / Runter Auswählen · OK Übernehmen · Zurück Abbrechen"
+  "settingsChoiceHint": "Hoch / Runter Auswählen · OK Übernehmen · Zurück Abbrechen",
+  "osdRemaining": "Noch {minutes} Min.",
+  "categoryShort": "Kategorie"
 };

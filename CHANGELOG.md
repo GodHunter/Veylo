@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.2
+
+- Refined live TV sidebar with current/next mini-EPG, airtimes, larger channel logos, compact navigation and CSS category arrows.
+- Full-width minimal OSD with channel identity, clock, remaining time, current recording status and next programme. Remove misleading static recording action chips.
+- Preserve fullscreen playback, existing remote key mapping and auto-hide; light/dark styling. Physical device validation pending.
+
 ## 0.8.1
 
 - Flat settings redesign matching Discover and recording library, with consistent focus, fields and light/dark styling.

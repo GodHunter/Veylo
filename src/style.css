@@ -201,3 +201,61 @@ body.light #settingsPanel .settingsPage input:not([type=checkbox]),body.light #s
 body.light #settingsPanel .settingsPage input:not([type=checkbox]):focus,body.light #settingsPanel .settingChoice:focus{background:white;color:#202b35;border-color:#087d70;outline-color:#087d70}
 body.light .settingsChoiceDialog{background:#eff3f5;color:#202b35;border-color:#aabdc2}body.light .settingsChoiceDialog p{color:#40545c}
 body.light #settingsChoiceList button{background:#dce7e9;color:#202b35;border-color:#aabdc2}body.light #settingsChoiceList button.selected{border-left-color:#087d70}body.light #settingsChoiceList button:focus{background:#087d70;color:white;border-color:#087d70}
+
+/* Minimal live TV surfaces, matching the cinematic library. */
+.channelMenu{width:43vw;padding:2.5vh 1.8vw;background:rgba(7,24,33,.93);border-right:1px solid #41616c}
+.channelMenu .brand{font-size:4vh;line-height:5vh;display:inline-block}
+.channelMenu #clock{font-size:3vh;line-height:5vh;color:#d0dee6}
+#categoryNav{margin:1vh 0 .4vh;background:#102832;border:1px solid #36515c}
+#categoryNav h1{font-size:3vh;line-height:4vh}
+#categoryNav button{position:relative;width:3vw;height:5.5vh}
+#categoryNav button:after,.remoteArrows i:after{content:'';display:inline-block;width:1.2vh;height:1.2vh;border-top:2px solid currentColor;border-right:2px solid currentColor;-webkit-transform:rotate(45deg);transform:rotate(45deg)}
+#categoryPrev:after,.remoteArrows i:first-child:after{-webkit-transform:rotate(-135deg);transform:rotate(-135deg)}
+.remoteArrows{display:inline-block;margin-right:.5vw;color:#75e0ca}.remoteArrows i{display:inline-block;margin:0 .35vw}
+.channelMenu #count{font-size:1.9vh;margin:.5vh 0;color:#aabdc8}
+.channelMenu #channelList{height:55vh;padding:0 .4vw 0 0;overflow-y:auto;overflow-x:hidden}
+.channelMenu .channelRow{position:relative;display:block;width:100%;height:11vh;min-height:11vh;padding:.75vh .65vw;margin:0 0 .35vh;background:transparent;border:2px solid transparent;border-bottom-color:#36515c;text-align:left;white-space:nowrap;overflow:hidden}
+.channelMenu .channelRow.active{border-left:3px solid #75e0ca;background:#183740}
+.channelMenu .channelRow:focus{border:2px solid #75e0ca;background:#75e0ca;color:#071821;outline:none}
+.channelMenu .channelRow .num{width:2.9vw;font-size:2vh;vertical-align:middle}
+.channelMenu .logoSlot{width:5vw;height:5.3vh;margin-right:.75vw}
+.channelMenu .logoSlot .logo{object-fit:contain}
+.channelMenu .logoFallback{line-height:5.3vh;border-radius:0}
+.channelMenu .channelInfo{width:calc(100% - 11.5vw);vertical-align:middle}
+.channelMenu .channelName{font-size:2.55vh;font-weight:bold;line-height:2.9vh}
+.channelMenu .channelProgramme{font-size:2.15vh;line-height:2.45vh;margin:.1vh 0}
+.channelTiming,.channelFollowing{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;font-size:1.65vh;line-height:1.9vh;color:#aabdc8}
+.channelTiming:empty,.channelFollowing:empty{display:none}
+.channelMenu .miniProgress{height:.38vh;margin:.35vh 0}
+.channelMenu .miniProgress span{height:100%}
+.channelMenu .favoriteStar{position:absolute;right:.4vw;top:1vh;font-size:2.3vh;margin:0}
+.channelMenu .channelRow:focus .channelTiming,.channelMenu .channelRow:focus .channelFollowing{color:#233b43}
+.channelMenu .favoriteHint{font-size:1.8vh;margin:.6vh 0;line-height:2.5vh}
+.channelMenu #guideButton,.channelMenu #discoverButton,.channelMenu #dvrButton,.channelMenu #settingsButton{display:inline-block;width:49%;height:5.8vh;margin:.3vh .5% .3vh 0;padding:.6vh .7vw;font-size:2.15vh;text-align:left;white-space:normal;vertical-align:top;background:#102832;border:1px solid #41616c;border-radius:0;color:#edf2f7}
+.channelMenu #guideButton:focus,.channelMenu #discoverButton:focus,.channelMenu #dvrButton:focus,.channelMenu #settingsButton:focus{background:#75e0ca;color:#071821;border-color:#75e0ca;outline:none}
+#fullNotice{left:3vw;right:3vw;bottom:3.5vh;width:auto;background:rgba(7,24,33,.91);border:1px solid #41616c;border-left:4px solid #75e0ca;padding:1.8vh 2vw 1.3vh;pointer-events:none}
+#fullNotice .osdTop{height:6vh;line-height:5.8vh;margin:0 0 .5vh;color:#d0dee6;font-size:2.7vh}
+#fullNotice .osdLogoSlot{width:6vw;height:5.6vh;vertical-align:middle;margin:0 .9vw 0 0}
+#fullNotice .osdLogoSlot .logoFallback{line-height:5.6vh;border-radius:0}
+.osdStation{display:inline-block;vertical-align:middle;line-height:4vh}
+#osdNumber{color:#75e0ca;font-size:2.25vh;margin-right:.5vw}
+#osdClock{float:right;font-size:3vh;color:#d0dee6}
+#fullNotice #osdTitle{font-size:4.6vh;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:bold;margin:.4vh 0}
+.osdTiming{height:3.3vh;line-height:3.3vh;font-size:2.15vh;color:#aec0cb}
+#fullNotice #osdTime{display:inline-block;float:none;margin:0;font-size:2.15vh}
+#osdRemaining{float:right;font-size:2.15vh}
+#osdRecording{color:#ff858a;margin-left:1.3vw;font-size:2.15vh}
+#fullNotice .progress{height:.65vh;margin:.6vh 0 1.1vh;background:#36515c}
+#fullNotice .next{font-size:2.55vh;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:3.2vh}
+#fullNotice .next b{color:#75e0ca;font-size:1.8vh;letter-spacing:1px}
+#fullNotice .osdHint{font-size:1.85vh;line-height:2.5vh;margin-top:.7vh;color:#aec0cb}
+body.light .channelMenu,body.light #fullNotice{background:rgba(239,243,245,.94);color:#202b35;border-color:#aabdc2}
+body.light #fullNotice{border-left-color:#087d70}
+body.light #categoryNav{background:#e0e9eb;border-color:#aabdc2}
+body.light .channelMenu #clock,body.light .channelMenu #count,body.light .channelTiming,body.light .channelFollowing,body.light #fullNotice .osdTop,body.light #osdClock,body.light #fullNotice .osdHint,body.light .osdTiming{color:#40545c}
+body.light .channelMenu .channelRow{border-bottom-color:#aabdc2}body.light .channelMenu .channelRow.active{background:#d4e5e6;border-left-color:#087d70}
+body.light .channelMenu .channelRow:focus{background:#243b43;color:white;border-color:#243b43}
+body.light .channelMenu .channelRow:focus .channelTiming,body.light .channelMenu .channelRow:focus .channelFollowing{color:#d0dee6}
+body.light #osdNumber,body.light #fullNotice .next b,body.light .remoteArrows{color:#087d70}body.light #fullNotice .progress>div{background:#087d70}body.light #fullNotice .progress{background:#b9c9cf}
+body.light .channelMenu #guideButton,body.light .channelMenu #discoverButton,body.light .channelMenu #dvrButton,body.light .channelMenu #settingsButton{background:#e0e9eb;color:#202b35;border-color:#aabdc2}
+body.light .channelMenu #guideButton:focus,body.light .channelMenu #discoverButton:focus,body.light .channelMenu #dvrButton:focus,body.light .channelMenu #settingsButton:focus{background:#087d70;color:white;border-color:#087d70}
