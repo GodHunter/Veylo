@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.7
+
+- Manual one-off DVR timers with native text inputs, channel and explicit start/end dates, including overnight recordings.
+- Enable, disable or delete existing series rules with confirmation. Deleting a rule also removes pending timers per TVHeadend semantics.
+- API and device runtime testing pending.
+
 ## 0.5.6
 
 - Local per-server/account recording resume, continue or restart, position persistence and live recording HUD progress.

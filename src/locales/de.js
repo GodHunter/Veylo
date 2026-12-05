@@ -154,5 +154,15 @@ window.VeyloLocales.de={
   "resumeRecording": "Weiterschauen",
   "restartRecording": "Von Anfang ansehen",
   "recordingRunning": "Aufnahme läuft",
-  "recordingPlanned": "Zur Aufnahme geplant"
+  "recordingPlanned": "Zur Aufnahme geplant",
+  "timerStartLabel": "Beginn",
+  "timerEndLabel": "Ende",
+  "timerSave": "Aufnahme planen",
+  "timerFormat": "Lokale TV-Zeit · JJJJ-MM-TT · HH:MM",
+  "timerInvalid": "Titel und gültige zukünftige Start- und Endzeiten eingeben.",
+  "newTimer": "Rot · Neuer Timer",
+  "disableSeries": "Serienregel deaktivieren",
+  "enableSeries": "Serienregel aktivieren",
+  "deleteSeries": "Serienregel löschen",
+  "confirmSeriesDelete": "Regel und ausstehende Timer löschen? Erneut OK drücken."
 };

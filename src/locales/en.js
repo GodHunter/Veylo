@@ -154,5 +154,15 @@ window.VeyloLocales.en={
   "resumeRecording": "Continue watching",
   "restartRecording": "Play from beginning",
   "recordingRunning": "Recording",
-  "recordingPlanned": "Scheduled for recording"
+  "recordingPlanned": "Scheduled for recording",
+  "timerStartLabel": "Start",
+  "timerEndLabel": "End",
+  "timerSave": "Schedule recording",
+  "timerFormat": "Local TV time · YYYY-MM-DD · HH:MM",
+  "timerInvalid": "Enter a title and valid future start/end times.",
+  "newTimer": "Red · New timer",
+  "disableSeries": "Disable series rule",
+  "enableSeries": "Enable series rule",
+  "deleteSeries": "Delete series rule",
+  "confirmSeriesDelete": "Delete this rule and its pending timers? Press OK again."
 };
