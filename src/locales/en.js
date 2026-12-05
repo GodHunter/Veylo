@@ -185,5 +185,8 @@ window.VeyloLocales.en={
   "tmdbPrivacy": "When enabled, programme titles are sent to TMDB. The API key is stored locally without encryption.",
   "tmdbTest": "Test connection",
   "tmdbTestOk": "TMDB connection successful",
-  "tmdbTestError": "TMDB connection failed (network, TLS or CORS)."
+  "tmdbTestError": "TMDB connection failed (network, TLS or CORS).",
+  "clearMetadataCache": "Clear metadata cache",
+  "cacheCleared": "Metadata and image cache cleared",
+  "cacheUnavailable": "Persistent cache unavailable"
 };

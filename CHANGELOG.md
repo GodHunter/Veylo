@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.4
+
+- Persistent IndexedDB cache for TMDB matches and eligible JPEG artwork, bounded to 250 entries and approximately 12 million encoded characters.
+- Positive results expire after 30 days, misses after one day; clear-cache control and graceful fallback when persistent storage is unavailable.
+- Match production year from explicit EPG data or conservative title/description patterns; separate cache keys by year and language.
+- Ambiguous titles remain unmatched; device and CDN CORS validation pending.
+
 ## 0.6.3
 
 - Larger focusable settings checkboxes with visible checked state.

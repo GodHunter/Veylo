@@ -185,5 +185,8 @@ window.VeyloLocales.de={
   "tmdbPrivacy": "Wenn aktiviert, werden Sendungstitel an TMDB übermittelt. Der API-Schlüssel wird lokal unverschlüsselt gespeichert.",
   "tmdbTest": "Verbindung testen",
   "tmdbTestOk": "TMDB-Verbindung erfolgreich",
-  "tmdbTestError": "TMDB-Verbindung fehlgeschlagen (Netzwerk, TLS oder CORS)."
+  "tmdbTestError": "TMDB-Verbindung fehlgeschlagen (Netzwerk, TLS oder CORS).",
+  "clearMetadataCache": "Metadaten-Cache leeren",
+  "cacheCleared": "Metadaten- und Bildcache geleert",
+  "cacheUnavailable": "Dauerhafter Cache nicht verfügbar"
 };
