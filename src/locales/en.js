@@ -195,5 +195,11 @@ window.VeyloLocales.en={
   "matchMovie": "Film",
   "matchSeries": "Series",
   "matchChoose": "Select the correct title",
-  "matchEmpty": "No matching artwork found"
+  "matchEmpty": "No matching artwork found",
+  "metaYear": "Year",
+  "metaRating": "Rating",
+  "metaRuntime": "Runtime",
+  "metaGenres": "Genres",
+  "metaCast": "Cast",
+  "metaOverview": "TMDB overview"
 };

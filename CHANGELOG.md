@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.6
+
+- TMDB film and series details in programme and recording actions: year, rating, runtime, genres, cast and localized overview.
+- Reuse manual match identity and retain automatic match identity in a versioned cache. Cache compact details for 30 days.
+- Preserve original EPG descriptions and recording controls. Device validation pending.
+
 ## 0.6.5
 
 - Manual TMDB artwork matching in programme actions and recording details with editable search, title/year/type selection and reset.

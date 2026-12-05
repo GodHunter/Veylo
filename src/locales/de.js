@@ -195,5 +195,11 @@ window.VeyloLocales.de={
   "matchMovie": "Film",
   "matchSeries": "Serie",
   "matchChoose": "Passenden Titel auswählen",
-  "matchEmpty": "Keine passenden Bilder gefunden"
+  "matchEmpty": "Keine passenden Bilder gefunden",
+  "metaYear": "Erscheinungsjahr",
+  "metaRating": "Bewertung",
+  "metaRuntime": "Laufzeit",
+  "metaGenres": "Genres",
+  "metaCast": "Besetzung",
+  "metaOverview": "TMDB-Beschreibung"
 };
