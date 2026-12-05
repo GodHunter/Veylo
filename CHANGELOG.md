@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.3
+
+- Synchronize service package version with application release and report running service version in the existing HTSP probe.
+- Add build-time check for matching service/app version and required sync commands in the manifest.
+- If webOS retains an old service process, restart the TV before retesting. No HTTP playback changes.
+
 ## 0.9.2
 
 - Experimental persistent HTSP metadata synchronization with a 24-hour initial EPG request, bounded caches, add/update/delete processing and diagnostic counters.

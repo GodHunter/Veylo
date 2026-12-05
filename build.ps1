@@ -50,6 +50,13 @@ try {
     }
 
     $app = Get-Content src/appinfo.json -Raw | ConvertFrom-Json
+    $service = Get-Content service/package.json -Raw | ConvertFrom-Json
+    $manifest = Get-Content service/services.json -Raw | ConvertFrom-Json
+    if ( $service.version -ne $app.version ){ throw "App and HTSP service versions do not match" }
+    foreach ( $method in @( 'probe', 'syncStart', 'syncStatus', 'syncStop' ) ){
+        if ( $manifest.services[0].commands.name -notcontains $method ){ throw "HTSP method missing: $method" }
+    }
+    Write-Host "HTSP service version: $($service.version)"
     $dist = Join-Path $PSScriptRoot "dist"
     New-Item -ItemType Directory -Path $dist -Force | Out-Null
     $ipk = Join-Path $dist "$($app.id)_$($app.version)_all.ipk"
