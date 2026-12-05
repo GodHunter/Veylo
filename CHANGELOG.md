@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.11
+
+- Restore optional TMDB trailer selection and webOS browser launch on the verified 0.8.10 startup baseline.
+- Retain ES5 storage fix and startup diagnostics; resume live channel only after a real visibility transition.
+- Browser launch and playback still need device validation.
+
 ## 0.8.10
 
 - Fix ES5 strict-mode syntax error: replace block-level function declaration inside DVR storage polling loop with a function expression. Retain boot diagnostics. Physical device verification pending.
