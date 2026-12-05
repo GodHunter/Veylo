@@ -177,5 +177,10 @@ window.VeyloLocales.en={
   "advancedRecording": "Advanced options",
   "paddingUseDefaults": "Use defaults",
   "paddingExistingHint": "Empty values mean inherited or unknown padding. Enter explicit minutes.",
-  "paddingPartial": "Recording created, but padding update failed: {error}. Edit the recording in the library; do not create it again."
+  "paddingPartial": "Recording created, but padding update failed: {error}. Edit the recording in the library; do not create it again.",
+  "metadata": "Metadata",
+  "tmdbEnable": "Enable TMDB artwork",
+  "tmdbKey": "TMDB API key (v3)",
+  "tmdbInvalid": "Enter a valid 32-character v3 API key.",
+  "tmdbPrivacy": "When enabled, programme titles are sent to TMDB. The API key is stored locally without encryption."
 };

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.2
+
+- Optional TMDB artwork preview: user-supplied v3 key, language selection, conservative exact-title matching for movie/series EPG events, bounded lookup queue and session cache.
+- Native programme artwork preferred; TMDB when absent, then channel logo and typography.
+- Local plaintext API key disclosure and TMDB credit text; official brand asset and release compliance pending.
+- Legacy webOS TLS/CORS and real API key validation pending.
+
 ## 0.6.1
 
 - Fall back to the actual channel logo when native programme artwork is absent or fails to load.

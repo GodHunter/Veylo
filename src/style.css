@@ -77,3 +77,5 @@ body.light #guideList.detail .guideRow.airing .detailTime{color:#087d70}
 
 /* Channel artwork is intentionally smaller than real programme artwork. */
 .programmeArtwork.channelArtwork img{box-sizing:border-box;padding:2vh 2vw;object-fit:contain}.programmeArtwork.channelArtwork{background:#e2e8ea}.programmeArtwork.channelArtwork img{background:transparent}#actionArtwork .channelArtwork img,#dvrManageArtwork .channelArtwork img{padding:1vh 1vw}.dvrRow .dvrArtwork{display:inline-block;width:10vw;vertical-align:middle;margin-right:1.5vw}.dvrArtwork .programmeArtwork{height:8vh;margin:0}.dvrArtwork .programmeArtworkFallback{font-size:4vh;line-height:8vh}.dvrArtwork .channelArtwork img{padding:.7vh .7vw}.dvrRowInfo{display:inline-block;width:calc(100% - 12vw);vertical-align:middle}#dvrManageArtwork{float:right;width:10vw;margin:0 0 1vh 1vw}#dvrManageArtwork .programmeArtwork{height:12vh;margin:0}#dvrManageArtwork .programmeArtworkFallback{line-height:12vh;font-size:6vh}
+
+.tmdbCredits{margin-top:2vh;padding-top:1vh;border-top:1px solid #52636d}.tmdbCredits strong{color:#75e0ca;font-size:3vh}.tmdbCredits p{font-size:2vh}

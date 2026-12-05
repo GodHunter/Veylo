@@ -177,5 +177,10 @@ window.VeyloLocales.de={
   "advancedRecording": "Erweiterte Optionen",
   "paddingUseDefaults": "Standardwerte übernehmen",
   "paddingExistingHint": "Leere Werte bedeuten geerbten oder unbekannten Vor-/Nachlauf. Minuten explizit eingeben.",
-  "paddingPartial": "Aufnahme erstellt, aber Vor-/Nachlauf nicht gesetzt: {error}. In der Aufnahmebibliothek bearbeiten, nicht erneut erstellen."
+  "paddingPartial": "Aufnahme erstellt, aber Vor-/Nachlauf nicht gesetzt: {error}. In der Aufnahmebibliothek bearbeiten, nicht erneut erstellen.",
+  "metadata": "Metadaten",
+  "tmdbEnable": "TMDB-Bilder aktivieren",
+  "tmdbKey": "TMDB API-Schlüssel (v3)",
+  "tmdbInvalid": "Gültigen v3 API-Schlüssel mit 32 Zeichen eingeben.",
+  "tmdbPrivacy": "Wenn aktiviert, werden Sendungstitel an TMDB übermittelt. Der API-Schlüssel wird lokal unverschlüsselt gespeichert."
 };
