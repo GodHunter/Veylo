@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.2
+
+- Discover title search with remote-friendly on-screen keyboard.
+- Seven-day evening browsing with green/yellow day shortcuts.
+- Programme actions show description and date before recording.
+- Hardware and server validation pending.
+
 ## 0.5.1
 
 - Discover preview: server-wide EPG browsing, tonight, now, movies, series metadata, sports, documentaries and all programmes.

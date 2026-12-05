@@ -130,5 +130,15 @@ window.VeyloLocales.en={
   "discoverLimit": "Search limit reached",
   "previousPage": "Previous page",
   "nextPage": "Next page",
-  "discoverHint": "▲ ▼ ◀ ▶ Browse · OK / Red Recording options"
+  "discoverHint": "Arrow keys Browse · OK Details · Blue Search",
+  "discoverSearch": "Search",
+  "searchPrompt": "Press OK to search programmes",
+  "tomorrow": "Tomorrow",
+  "dayPrev": "Green · Previous day",
+  "dayNext": "Yellow · Next day",
+  "keyspace": "Space",
+  "keydelete": "Delete",
+  "keyclear": "Clear",
+  "keysearch": "Search",
+  "searchHint": "Arrow keys · OK · Back"
 };

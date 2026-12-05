@@ -130,5 +130,15 @@ window.VeyloLocales.de={
   "discoverLimit": "Suchlimit erreicht",
   "previousPage": "Vorherige Seite",
   "nextPage": "Nächste Seite",
-  "discoverHint": "▲ ▼ ◀ ▶ Durchstöbern · OK / Rot Aufnahmeoptionen"
+  "discoverHint": "Pfeiltasten Durchstöbern · OK Details · Blau Suche",
+  "discoverSearch": "Suche",
+  "searchPrompt": "OK drücken, um Sendungen zu suchen",
+  "tomorrow": "Morgen",
+  "dayPrev": "Grün · Vortag",
+  "dayNext": "Gelb · Nächster Tag",
+  "keyspace": "Leerzeichen",
+  "keydelete": "Löschen",
+  "keyclear": "Leeren",
+  "keysearch": "Suchen",
+  "searchHint": "Pfeiltasten · OK · Zurück"
 };
