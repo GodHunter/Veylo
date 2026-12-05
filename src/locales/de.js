@@ -201,5 +201,9 @@ window.VeyloLocales.de={
   "metaRuntime": "Laufzeit",
   "metaGenres": "Genres",
   "metaCast": "Besetzung",
-  "metaOverview": "TMDB-Beschreibung"
+  "metaOverview": "TMDB-Beschreibung",
+  "dvrRecordingNow": "Läuft gerade",
+  "dvrEnabled": "Aktiv",
+  "dvrDisabled": "Deaktiviert",
+  "dvrBrowseHint": "Pfeile Durchstöbern · OK Optionen · Rot Timer"
 };

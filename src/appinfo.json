@@ -1,6 +1,6 @@
 {
   "id": "com.veylo.tv",
-  "version": "0.7.3",
+  "version": "0.8.0",
   "vendor": "Veylo",
   "type": "web",
   "main": "index.html",

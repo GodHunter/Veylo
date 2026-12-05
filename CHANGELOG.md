@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0
+
+- Cinematic recording library with focused hero, artwork cards, channel logos, recording status and resume progress.
+- Visible scheduled, currently recording, completed and series-rule categories, remote navigation and paginated library.
+- Existing recording management and playback actions retained. Progress uses actual saved playback position and available duration; device validation pending.
+
 ## 0.7.3
 
 - Expand native TVHeadend artwork fields and nested image references; fall back to TMDB when native image decoding fails.

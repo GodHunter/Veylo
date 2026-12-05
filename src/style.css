@@ -136,3 +136,31 @@ body.light #discoverGrid .discoverRecord{color:#75e0ca}
 
 /* Hide the badge until a real logo is decoded; never show browser alt-text. */
 .discoverLogo{visibility:hidden}.discoverLogo.hasLogo{visibility:visible}.discoverLogo img{background:transparent}#discoverGrid .programmeArtwork.channelArtwork.hasLogo .programmeArtworkFallback,#discoverHero .programmeArtwork.channelArtwork.hasLogo .programmeArtworkFallback{visibility:hidden}
+
+/* Recording library shares Discover's cinematic visual language. */
+#dvrPanel{padding:2.5vh 2.8vw;background:#071821;overflow:hidden}
+#dvrPanel .settingsHeader{height:6vh}#dvrPanel .settingsHeader h2{display:table-cell;font-size:4.1vh}
+#dvrTabs{white-space:nowrap;margin:.5vh 0}#dvrTabs button{font-size:2.7vh;background:transparent;color:#aec0cb;border:0;border-bottom:2px solid transparent;border-radius:0;padding:1vh 1.4vw;margin:0 .4vw 0 0}
+#dvrTabs button.active{background:#75e0ca;color:#101820}#dvrTabs button:focus{outline:2px solid #75e0ca;background:#243940;color:#fff}
+.dvrShelfHeader{height:5vh;position:relative}#dvrCategory{display:inline-block;font-size:2.5vh;margin:0 1.3vw 0 0;line-height:4vh}#dvrStatus{display:inline-block;font-size:1.9vh;color:#aec0cb}#dvrNewTimer{float:right;font-size:2vh;padding:.4vh .8vw;margin:0}
+#dvrHero{position:relative;height:31vh;overflow:hidden;background:#102832;border:2px solid #41616c;margin:0 0 1.5vh}
+#dvrHero .programmeArtwork{position:absolute;top:0;right:0;width:67%;height:100%;margin:0;background:#102832}
+#dvrHero:after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(to right,#071821 24%,rgba(7,24,33,.93) 36%,rgba(7,24,33,.12) 76%,transparent);pointer-events:none}
+#dvrHero .programmeArtwork.hasLogo:not(.channelArtwork) img,#dvrList .programmeArtwork.hasLogo:not(.channelArtwork) img{width:100%;height:auto;min-height:100%;top:50%;left:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);object-fit:cover}
+#dvrHero .programmeArtwork.channelArtwork,#dvrList .programmeArtwork.channelArtwork{background:#e2e8ea}#dvrHero .programmeArtwork.channelArtwork img{width:60%;height:65%;left:20%;top:17%;padding:0;object-fit:contain}
+#dvrList{position:relative;height:31vh;overflow-y:auto;overflow-x:hidden;margin:0;font-size:0;outline:none}
+#dvrList .dvrRow{position:relative;display:inline-block;vertical-align:top;width:24%;height:29.5vh;margin:0 1% 1.5vh 0;padding:0;text-align:left;background:#102832;color:#f1f5f6;border:2px solid #37515a;border-radius:0;overflow:hidden;white-space:normal}
+#dvrList .dvrRow:focus{border:3px solid #75e0ca;outline:none;background:#102832}
+#dvrList .programmeArtwork{position:absolute;top:0;left:0;right:0;height:100%;margin:0;background:#102832}
+#dvrList .programmeArtwork.channelArtwork img{width:72%;height:52%;left:14%;top:9%;padding:0;object-fit:contain}
+#dvrList .programmeArtworkFallback{line-height:20vh;color:#79919d}
+#dvrList .dvrRow strong{display:block;color:#f1f5f6;font-size:2.8vh;line-height:1.15;max-height:6.5vh;overflow:hidden;margin:.3vh 0}
+#dvrList .discoverMeta{font-size:1.85vh;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#cad9e0}
+#dvrList .discoverRecord{font-size:1.8vh;color:#75e0ca}
+#dvrList .dvrRuleCard .discoverCardCopy{top:0;padding:2vh 1vw;background:#102832}
+.dvrCardProgress{height:.6vh;margin-top:.7vh;display:block;background:#52636d;overflow:hidden}
+.dvrCardProgress span{display:block;height:100%;background:#75e0ca}
+#dvrPanel .discoverFooter{position:absolute;bottom:1.4vh;left:2.8vw;right:2.8vw;width:94.4vw;display:block;text-align:center;border-top:1px solid #36515c;padding-top:.7vh;height:4vh}
+#dvrPanel .discoverFooter button{display:inline-block;width:15vw;font-size:1.95vh;white-space:nowrap;padding:.4vh .7vw;vertical-align:middle}
+#dvrPanel .discoverFooter span{display:inline-block;width:60vw;font-size:2vh;vertical-align:middle}
+body.light #dvrPanel{background:#eff3f5;color:#202b35}body.light #dvrTabs button{color:#40545c}body.light #dvrTabs button.active{background:#087d70;color:white}body.light #dvrTabs button:focus{color:white;background:#243940}

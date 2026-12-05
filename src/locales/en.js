@@ -201,5 +201,9 @@ window.VeyloLocales.en={
   "metaRuntime": "Runtime",
   "metaGenres": "Genres",
   "metaCast": "Cast",
-  "metaOverview": "TMDB overview"
+  "metaOverview": "TMDB overview",
+  "dvrRecordingNow": "Recording now",
+  "dvrEnabled": "Enabled",
+  "dvrDisabled": "Disabled",
+  "dvrBrowseHint": "Arrows Browse · OK Options · Red Timer"
 };
