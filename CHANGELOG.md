@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.8
+
+- Revert the experimental 0.8.7 trailer integration to the 0.8.6 code baseline after a reported black screen on startup.
+- Add independent early startup error display to help diagnose initialization failures.
+- No settings migration or deletion; physical TV startup still requires verification.
+
 ## 0.8.7
 
 - Discover and EPG details offer a YouTube trailer when TMDB supplies a valid trailer key. Prefer selected language and official trailers.

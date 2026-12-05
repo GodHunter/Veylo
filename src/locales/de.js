@@ -218,8 +218,5 @@ window.VeyloLocales.de={
   "dvrSeriesFolder": "Serie",
   "dvrSeasonFolder": "Staffel",
   "dvrLibraryCount": "{count} Einträge",
-  "dvrStorageFree": "{free} frei / {total}",
-  "watchTrailer": "Trailer ansehen (YouTube)",
-  "trailerOpening": "YouTube wird im TV-Browser geöffnet…",
-  "trailerUnavailable": "Der Trailer konnte auf diesem TV nicht geöffnet werden."
+  "dvrStorageFree": "{free} frei / {total}"
 };
