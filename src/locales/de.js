@@ -211,5 +211,6 @@ window.VeyloLocales.de={
   "osdRemaining": "Noch {minutes} Min.",
   "categoryShort": "Kategorie",
   "discoverHighlights": "Highlights",
-  "highlightWindow": "Highlights · nächste 24 Stunden"
+  "highlightWindow": "Highlights · nächste 24 Stunden",
+  "programmeScrollHint": "CH ± Details scrollen"
 };

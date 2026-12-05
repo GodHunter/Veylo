@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.5
+
+- Refresh EPG timeline with channel logos, programme times, recording markers and consistent theme.
+- OK on a selected programme opens a large shared programme detail view with artwork, EPG description, TMDB rating, genres, cast portraits and recording actions.
+- CH +/- scrolls programme details; Back returns to the selected guide cell. Existing channel schedule remains available through channel labels. Device validation pending.
+
 ## 0.8.4
 
 - Consistent Arctic-inspired light palette across Discover, recording library, EPG, settings, live TV and recording dialogs.

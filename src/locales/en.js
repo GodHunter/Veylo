@@ -211,5 +211,6 @@ window.VeyloLocales.en={
   "osdRemaining": "{minutes} min remaining",
   "categoryShort": "Category",
   "discoverHighlights": "Highlights",
-  "highlightWindow": "Highlights · next 24 hours"
+  "highlightWindow": "Highlights · next 24 hours",
+  "programmeScrollHint": "CH ± Scroll details"
 };
