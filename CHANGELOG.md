@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.2
+
+- Experimental persistent HTSP metadata synchronization with a 24-hour initial EPG request, bounded caches, add/update/delete processing and diagnostic counters.
+- Manual start/stop in Diagnostics; stop on app suspension. Existing HTTP playback and UI data remain unchanged.
+- Physical device and service lifetime validation pending.
+
 ## 0.9.1
 
 - Add explicit top-level service ID to services.json matching LG service template and package name.

@@ -9,6 +9,18 @@
         {
           "name": "probe",
           "public": false
+        },
+        {
+          "name": "syncStart",
+          "public": false
+        },
+        {
+          "name": "syncStatus",
+          "public": false
+        },
+        {
+          "name": "syncStop",
+          "public": false
         }
       ]
     }

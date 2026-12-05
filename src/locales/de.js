@@ -230,5 +230,11 @@ window.VeyloLocales.de={
   "htspServiceUnavailable": "HTSP-Dienst nicht verfügbar",
   "htspAdvertised": "vom Server unterstützt",
   "htspNotAdvertised": "nicht gemeldet",
-  "htspFailed": "HTSP-Test fehlgeschlagen"
+  "htspFailed": "HTSP-Test fehlgeschlagen",
+  "htspSyncStart": "HTSP-Metadaten synchronisieren",
+  "htspSyncStop": "Synchronisierung stoppen",
+  "htspSyncStopped": "Synchronisierung beendet",
+  "htspChannels": "Sender",
+  "htspEvents": "Sendungen",
+  "htspUpdates": "Änderungen"
 };

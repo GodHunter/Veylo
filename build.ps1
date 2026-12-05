@@ -20,7 +20,7 @@ try {
     & node --check src/app.js
     if ( $LASTEXITCODE -ne 0 ){ throw "JavaScript validation failed" }
 
-    foreach ( $script in @( 'service/codec.js', 'service/probe.js', 'service/index.js' ) ){
+    foreach ( $script in @( 'service/codec.js', 'service/probe.js', 'service/sync.js', 'service/index.js' ) ){
         & node --check $script
         if ( $LASTEXITCODE -ne 0 ){ throw "HTSP service syntax validation failed: $script" }
     }

@@ -230,5 +230,11 @@ window.VeyloLocales.en={
   "htspServiceUnavailable": "HTSP service unavailable",
   "htspAdvertised": "supported by server",
   "htspNotAdvertised": "not advertised",
-  "htspFailed": "HTSP test failed"
+  "htspFailed": "HTSP test failed",
+  "htspSyncStart": "Start metadata sync",
+  "htspSyncStop": "Stop metadata sync",
+  "htspSyncStopped": "Synchronization stopped",
+  "htspChannels": "channels",
+  "htspEvents": "programmes",
+  "htspUpdates": "updates"
 };
