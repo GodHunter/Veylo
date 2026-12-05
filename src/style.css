@@ -86,3 +86,50 @@ body.light #guideList.detail .guideRow.airing .detailTime{color:#087d70}
 #matchPanel{z-index:90}#matchPanel .actionCard{max-height:88vh;overflow-y:auto}#matchQuery{display:block;width:100%;font-size:3vh}#matchResults{max-height:36vh;overflow-y:auto}#matchResults button{display:block;width:100%;text-align:left;white-space:normal;font-size:2.6vh;padding:1vh 1vw;margin:.5vh 0}#matchResults button:focus{outline:2px solid #75e0ca}#actionPanel .actionCard{max-height:90vh;overflow-y:auto}
 
 .metadataDetails{display:none;border-top:1px solid #52636d;padding:1vh 0;margin:1vh 0;max-height:23vh;overflow-y:auto}.metadataDetails strong{font-size:2.5vh;color:inherit}.metadataDetails p{font-size:2.1vh;line-height:1.3;margin:.4vh 0}#dvrManagePanel .actionCard{max-height:90vh;overflow-y:auto}
+
+/* Veylo cinematic Discover: legacy Chromium 38, no CSS grid or object-fit dependency. */
+#discoverPanel{padding:2.5vh 2.8vw;background:#071821;overflow:hidden}
+#discoverPanel .settingsHeader h2{display:table-cell;font-size:4.1vh;margin:0;color:inherit}
+#discoverPanel .settingsHeader{height:6vh}
+#discoverTabs{margin:.5vh 0;overflow:hidden}
+#discoverTabs button{font-size:2.55vh;padding:1vh .85vw;margin:0 .2vw 0 0}
+#discoverTabs button.active{background:#75e0ca;color:#101820;border-color:transparent}
+#discoverDayBar{margin:0;height:4vh;line-height:3.7vh}
+#discoverDayBar button{font-size:1.9vh;padding:.2vh .8vw;margin:0 .8vw}
+#discoverStatus{height:2.7vh;margin:0;font-size:1.85vh;line-height:2.7vh}
+#discoverHero{position:relative;height:31vh;overflow:hidden;background:#102832;border:2px solid #41616c;margin:0 0 1.5vh}
+#discoverHero .programmeArtwork{position:absolute;top:0;right:0;width:67%;height:100%;margin:0;background:#102832}
+#discoverHero .programmeArtwork.hasLogo:not(.channelArtwork) img,#discoverGrid .programmeArtwork.hasLogo:not(.channelArtwork) img{width:100%;height:auto;min-height:100%;top:50%;left:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);object-fit:cover}
+#discoverHero .programmeArtwork.channelArtwork img{width:60%;height:65%;left:20%;top:17%;padding:0;object-fit:contain}
+#discoverHero .programmeArtwork.channelArtwork{background:#e2e8ea}
+#discoverHero:after{content:'';position:absolute;inset:0;top:0;right:0;bottom:0;left:0;background:linear-gradient(to right,#071821 24%,rgba(7,24,33,.93) 36%,rgba(7,24,33,.12) 76%,transparent);pointer-events:none}
+.discoverHeroCopy{position:relative;z-index:2;width:56%;padding:2vh 2vw;color:#f1f5f6}
+.discoverHeroWhen{font-size:2.25vh;line-height:3.7vh}
+.discoverHeroCopy strong{display:block;font-size:4.6vh;line-height:1.12;max-height:10.4vh;overflow:hidden;margin:.6vh 0}
+.discoverHeroMeta{font-size:2.1vh;color:#c5d6dd}
+.discoverHeroCopy p{font-size:2.2vh;line-height:1.35;max-height:6vh;overflow:hidden;margin:.8vh 0}
+.discoverHeroState{font-size:2vh;color:#75e0ca}
+.discoverLogo{position:absolute;top:1vh;left:.8vw;width:4.9vw;height:4.1vh;z-index:3;display:block;background:rgba(7,24,33,.82);padding:.35vh .35vw}
+.discoverLogo img{width:100%;height:100%;object-fit:contain;display:block}
+.discoverHeroWhen .discoverLogo{position:relative;display:inline-block;vertical-align:middle;top:auto;left:auto;margin-left:1vw}
+#discoverPanel #discoverGrid{position:relative;height:31vh;overflow-y:auto;overflow-x:hidden;font-size:0}
+#discoverGrid .discoverCard{position:relative;display:inline-block;width:24%;height:29.5vh;margin:0 1% 1.5vh 0;padding:0;background:#102832;border:2px solid #37515a;border-radius:0;color:#f1f5f6;overflow:hidden}
+#discoverGrid .discoverCard:focus{border:3px solid #75e0ca;outline:none;background:#102832}
+#discoverGrid .discoverCard .programmeArtwork{position:absolute;top:0;left:0;right:0;height:100%;margin:0;background:#102832}
+#discoverGrid .programmeArtwork.channelArtwork{background:#e2e8ea}
+#discoverGrid .programmeArtwork.channelArtwork img{width:72%;height:52%;left:14%;top:9%;padding:0;object-fit:contain}
+#discoverGrid .programmeArtworkFallback{line-height:20vh;color:#79919d}
+.discoverCardCopy{position:absolute;z-index:2;bottom:0;left:0;right:0;display:block;padding:3.6vh .8vw .9vh;background:linear-gradient(to bottom,transparent,#071821 40%);text-align:left;color:#f1f5f6}
+#discoverGrid .discoverCard strong{font-size:2.8vh;color:#f1f5f6;line-height:1.15;max-height:6.5vh;margin:.3vh 0}
+#discoverGrid .discoverWhen,#discoverGrid .discoverMeta{font-size:1.85vh;color:#cad9e0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#discoverGrid .discoverRecord{font-size:1.8vh;color:#75e0ca}
+#discoverGrid .discoverRecord:empty{display:none}
+#discoverPanel .discoverFooter{position:absolute;bottom:1.4vh;left:2.8vw;right:2.8vw;width:94.4vw;display:block;text-align:center;border-top:1px solid #36515c;padding-top:.7vh;height:4vh}
+#discoverPanel .discoverFooter button{display:inline-block;width:15vw;font-size:1.95vh;white-space:nowrap;padding:.4vh .7vw;vertical-align:middle}
+#discoverPanel .discoverFooter span{display:inline-block;width:60vw;font-size:2vh;vertical-align:middle}
+body.light #discoverPanel{background:#eff3f5;color:#202b35}
+body.light #discoverTabs button.active{background:#087d70;color:white}
+body.light #discoverGrid .discoverCard,body.light #discoverGrid .discoverCard:focus{background:#102832;color:white}
+body.light #discoverGrid .discoverCard strong{color:white}
+body.light #discoverGrid .discoverWhen,body.light #discoverGrid .discoverMeta{color:#cad9e0}
+body.light #discoverGrid .discoverRecord{color:#75e0ca}

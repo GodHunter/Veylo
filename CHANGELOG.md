@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0
+
+- Cinematic Discover redesign: focused-event hero, four-column artwork shelf, channel logos, compact information and recording status.
+- Full-bleed programme images, contained channel-logo fallback, legacy CSS and remote navigation.
+- Existing EPG categories, date navigation, search and recording actions retained. Device validation pending.
+
 ## 0.6.6
 
 - TMDB film and series details in programme and recording actions: year, rating, runtime, genres, cast and localized overview.
