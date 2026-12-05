@@ -205,5 +205,7 @@ window.VeyloLocales.de={
   "dvrRecordingNow": "Läuft gerade",
   "dvrEnabled": "Aktiv",
   "dvrDisabled": "Deaktiviert",
-  "dvrBrowseHint": "Pfeile Durchstöbern · OK Optionen · Rot Timer"
+  "dvrBrowseHint": "Pfeile Durchstöbern · OK Optionen · Rot Timer",
+  "settingsRemoteHint": "Pfeile Navigieren · OK Auswählen · Zurück Schließen",
+  "settingsChoiceHint": "Hoch / Runter Auswählen · OK Übernehmen · Zurück Abbrechen"
 };

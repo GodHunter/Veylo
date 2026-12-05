@@ -205,5 +205,7 @@ window.VeyloLocales.en={
   "dvrRecordingNow": "Recording now",
   "dvrEnabled": "Enabled",
   "dvrDisabled": "Disabled",
-  "dvrBrowseHint": "Arrows Browse · OK Options · Red Timer"
+  "dvrBrowseHint": "Arrows Browse · OK Options · Red Timer",
+  "settingsRemoteHint": "Arrows Navigate · OK Select · Back Close",
+  "settingsChoiceHint": "Up / Down Select · OK Apply · Back Cancel"
 };

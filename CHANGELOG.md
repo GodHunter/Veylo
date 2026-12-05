@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.1
+
+- Flat settings redesign matching Discover and recording library, with consistent focus, fields and light/dark styling.
+- Custom remote-controlled selection dialogs for language, theme, MIME and TMDB language; retain underlying select values and existing change handlers.
+- Up/down navigation, confirm/cancel, keyboard field focus and localized remote hints. Physical webOS validation pending.
+
 ## 0.8.0
 
 - Cinematic recording library with focused hero, artwork cards, channel logos, recording status and resume progress.
