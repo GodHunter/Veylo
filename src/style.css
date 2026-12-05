@@ -259,3 +259,55 @@ body.light .channelMenu .channelRow:focus .channelTiming,body.light .channelMenu
 body.light #osdNumber,body.light #fullNotice .next b,body.light .remoteArrows{color:#087d70}body.light #fullNotice .progress>div{background:#087d70}body.light #fullNotice .progress{background:#b9c9cf}
 body.light .channelMenu #guideButton,body.light .channelMenu #discoverButton,body.light .channelMenu #dvrButton,body.light .channelMenu #settingsButton{background:#e0e9eb;color:#202b35;border-color:#aabdc2}
 body.light .channelMenu #guideButton:focus,body.light .channelMenu #discoverButton:focus,body.light .channelMenu #dvrButton:focus,body.light .channelMenu #settingsButton:focus{background:#087d70;color:white;border-color:#087d70}
+
+/* 0.8.4: Arctic-inspired light palette. Keep artwork readable without dark card chrome.
+   Literal colours intentionally used for Chromium 38 (no CSS custom properties). */
+body.light #discoverPanel,body.light #dvrPanel,body.light #settingsPanel,body.light #guidePanel,body.light #guidePanel[data-detail="true"]{background:#eff3f5;color:#202b35}
+body.light .settingsHeader,body.light #discoverPanel .discoverFooter,body.light #dvrPanel .discoverFooter,body.light .settingsFooter,body.light #settingsPanel #settingsNav{border-color:#b9c9cf}
+body.light #discoverTabs button,body.light #dvrTabs button{color:#40545c;background:transparent}
+body.light #discoverTabs button.active,body.light #dvrTabs button.active{background:#d4e5e6;color:#087067;border-bottom:2px solid #087d70}
+body.light #discoverTabs button:focus,body.light #dvrTabs button:focus{background:#087d70;color:#fff;border-color:#087d70;outline:0}
+body.light #discoverHero,body.light #dvrHero{background:#e1e9ec;border-color:#aabdc2}
+body.light #discoverHero:after,body.light #dvrHero:after{background:linear-gradient(to right,#eff3f5 24%,rgba(239,243,245,.97) 36%,rgba(239,243,245,.18) 76%,transparent)}
+body.light #discoverHero .discoverHeroCopy,body.light #dvrHero .discoverHeroCopy{color:#202b35}
+body.light #discoverHero .discoverHeroMeta,body.light #dvrHero .discoverHeroMeta{color:#40545c}
+body.light #discoverHero .discoverHeroState,body.light #dvrHero .discoverHeroState{color:#087067}
+body.light #discoverHero .programmeArtwork,body.light #dvrHero .programmeArtwork{background:#dce7e9}
+body.light #discoverGrid .discoverCard,body.light #dvrList .dvrRow{background:#e1e9ec;border-color:#bac8cc;color:#202b35}
+body.light #discoverGrid .discoverCard:focus,body.light #dvrList .dvrRow:focus{background:#e1e9ec;border:3px solid #087d70;outline:0}
+body.light #discoverGrid .discoverCard .programmeArtwork,body.light #dvrList .programmeArtwork{background:#dce7e9}
+body.light #discoverGrid .discoverCardCopy,body.light #dvrList .discoverCardCopy{background:linear-gradient(to bottom,transparent,rgba(239,243,245,.98) 39%,#eff3f5);color:#202b35}
+body.light #discoverGrid .discoverCard strong,body.light #dvrList .dvrRow strong{color:#202b35}
+body.light #discoverGrid .discoverWhen,body.light #discoverGrid .discoverMeta,body.light #dvrList .discoverMeta{color:#40545c}
+body.light #discoverGrid .discoverRecord,body.light #dvrList .discoverRecord{color:#087067}
+body.light #dvrList .dvrRuleCard .discoverCardCopy{background:#e1e9ec}
+body.light #discoverGrid .programmeArtworkFallback,body.light #dvrList .programmeArtworkFallback{color:#78919b}
+body.light .discoverLogo{background:rgba(239,243,245,.95)}
+body.light .dvrCardProgress{background:#b9c9cf}body.light .dvrCardProgress span{background:#087d70}
+body.light #guideAxis,body.light .timelineRow,body.light #guideList.detail .guideRow{border-color:#b9c9cf}
+body.light .timelineTrack{background:#e2eaed}
+body.light .timelineChannel,body.light .timelineEvent{background:#f7f9fa;color:#202b35;border-color:#b9c9cf}
+body.light .timelineEvent.airing{background:#d4e5e6;color:#202b35}
+body.light .timelineEvent.chosen,body.light .timelineRow.selected .timelineChannel{background:#087d70;color:#fff;border:2px solid #087d70}
+body.light .timelineEmpty{color:#40545c}
+body.light #guideList.detail{background:#eff3f5}
+body.light #guideList.detail .guideRow.selectedDetail{background:#d4e5e6}
+body.light .actionCard{background:#eff3f5;color:#202b35;border-top-color:#087d70}
+body.light .actionCard h2,body.light .actionCard h3,body.light .tmdbCredits strong{color:#087067}
+body.light .actionCard button,body.light .actionCard input,body.light .actionCard select{background:#e0e9eb;color:#202b35;border:1px solid #aabdc2;border-radius:0}
+body.light .actionCard button:focus,body.light #matchResults button:focus{background:#087d70;color:#fff;border-color:#087d70;outline:2px solid #087d70}
+body.light .actionCard input:focus,body.light .actionCard select:focus,body.light .searchCard input:focus{background:#fff;color:#202b35;border-color:#087d70;outline:2px solid #087d70}
+body.light .metadataDetails,body.light .tmdbCredits{border-color:#b9c9cf}
+body.light .settings .remember input[type=checkbox]:focus{outline-color:#087d70}
+body.light .recordingHud{background:rgba(239,243,245,.96);border:1px solid #aabdc2;border-left:4px solid #087d70}
+body.light .recordingHud .progress{background:#b9c9cf}body.light .recordingHud .progress div{background:#087d70}
+body.light #osdRecording{color:#b72c38}
+body.light .logoFallback{background:#dce7e9;color:#40545c}
+body.light .channelMenu .channelRow:focus .logoFallback{background:#dce7e9;color:#40545c}
+body.light #fullNotice .next span{color:#202b35}
+body.light .settingsHeader button,body.light .discoverFooter button,body.light #discoverDayBar button,body.light #dvrNewTimer{border-radius:0;background:#e0e9eb;color:#202b35;border-color:#aabdc2}
+body.light .settingsHeader button:focus,body.light .discoverFooter button:focus,body.light #discoverDayBar button:focus,body.light #dvrNewTimer:focus{background:#087d70;color:white;border-color:#087d70}
+body.light .recordingMarked{color:#b72c38!important}
+body.light .channelRow:focus .recordingMarked{color:#ffb5b9!important}
+/* Keep all ten Discover categories visible, including the new Highlights tab. */
+#discoverTabs button{font-size:2.4vh;padding:1vh .65vw;margin:0 .12vw 0 0}

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.4
+
+- Consistent Arctic-inspired light palette across Discover, recording library, EPG, settings, live TV and recording dialogs.
+- Light hero and card gradients, teal focus indicators, readable text and consistent borders; preserve full-bleed artwork and channel-logo containment.
+- Compact Discover tabs to accommodate Highlights. No playback or data changes. Physical display validation pending.
+
 ## 0.8.3
 
 - Discover opens on Highlights: ranked film, series, sport and documentary suggestions from the next 24 hours, with prime-time, HD, favorites and channel diversity weighting.
