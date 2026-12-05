@@ -212,5 +212,11 @@ window.VeyloLocales.de={
   "categoryShort": "Kategorie",
   "discoverHighlights": "Highlights",
   "highlightWindow": "Highlights · nächste 24 Stunden",
-  "programmeScrollHint": "CH ± Details scrollen"
+  "programmeScrollHint": "CH ± Details scrollen",
+  "dvrSeason": "Staffel {number}",
+  "dvrEpisodeCount": "{count} Folgen",
+  "dvrSeriesFolder": "Serie",
+  "dvrSeasonFolder": "Staffel",
+  "dvrLibraryCount": "{count} Einträge",
+  "dvrStorageFree": "{free} frei / {total}"
 };

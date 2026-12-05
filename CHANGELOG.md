@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.6
+
+- Virtual series folders across completed recordings, optional season folders when explicit season information exists, episode sorting and Back navigation. No server files or recording rules modified.
+- Read actual recorder filesystem free/total capacity from TVHeadend comet/poll; hide when unavailable.
+- Recognize documented native DVR image_backdrop, image_poster, image_still and fanart_image fields.
+- Load recording metadata in batches; render only 12 cards at a time. Device validation pending.
+
 ## 0.8.5
 
 - Refresh EPG timeline with channel logos, programme times, recording markers and consistent theme.

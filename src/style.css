@@ -371,3 +371,12 @@ body.light #actionArtwork .programmeArtwork,body.light .castPortrait{background:
 body.light #actionPanel .programmeActions{border-color:#b9c9cf}
 body.light #actionPanel .programmeActions button{background:#e0e9eb;color:#202b35;border-color:#aabdc2}
 body.light #actionPanel .programmeActions button:focus{background:#087d70;color:white;border-color:#087d70}
+
+/* Virtual series folders and actual recording storage information. */
+#dvrStorage{display:none;position:absolute;right:13vw;top:3vh;width:24vw;text-align:right;font-size:1.9vh;color:#c5d6dd}
+.dvrStorageBar{height:.55vh;background:#36515c;margin-top:.6vh}
+.dvrStorageBar span{display:block;height:100%;width:0;background:#75e0ca}
+.dvrFolderBadge{position:absolute;left:.8vw;top:1vh;z-index:3;font-size:1.85vh;padding:.5vh .7vw;background:#102832;color:#75e0ca;border:1px solid #41616c}
+#dvrList .dvrFolderCard .discoverRecord{font-weight:bold}
+body.light #dvrStorage{color:#40545c}body.light .dvrStorageBar{background:#b9c9cf}body.light .dvrStorageBar span{background:#087d70}body.light .dvrFolderBadge{background:#eff3f5;color:#087067;border-color:#aabdc2}
+#dvrCategory{max-width:48vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:middle}

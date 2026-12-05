@@ -212,5 +212,11 @@ window.VeyloLocales.en={
   "categoryShort": "Category",
   "discoverHighlights": "Highlights",
   "highlightWindow": "Highlights · next 24 hours",
-  "programmeScrollHint": "CH ± Scroll details"
+  "programmeScrollHint": "CH ± Scroll details",
+  "dvrSeason": "Season {number}",
+  "dvrEpisodeCount": "{count} episodes",
+  "dvrSeriesFolder": "Series",
+  "dvrSeasonFolder": "Season",
+  "dvrLibraryCount": "{count} items",
+  "dvrStorageFree": "{free} free / {total}"
 };
