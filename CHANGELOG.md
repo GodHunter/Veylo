@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.2
+
+- Discover series detection recognizes DVB soap/drama subtype and explicit series/episode hints in EPG text, not just optional series-link fields.
+- TMDB search retries punctuation variants of full titles and supports unclassified EPG events. Retain conservative exact normalized matching and use year to resolve ambiguity.
+- Invalidate previous automatic match cache keys; preserve manual assignments. Add unmatched-title diagnostics.
+- Device and real EPG validation pending.
+
 ## 0.7.1
 
 - Discover logo badges prefer EPG imagecache URLs and use Live TV logo candidates as fallback.
