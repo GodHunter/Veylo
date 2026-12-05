@@ -105,7 +105,7 @@ window.VeyloLocales.de={
   "scheduled": "Geplant / laufend",
   "completedRecordings": "Abgeschlossene Aufnahmen",
   "seriesRules": "Serienregeln",
-  "dvrHint": "◀ ▶ Kategorie · ▲ ▼ Auswahl · Zurück",
+  "dvrHint": "Links/Rechts Kategorie · Hoch/Runter Auswahl · OK Aktionen · Zurück",
   "recordingCount": "{count} Einträge",
   "noRecordings": "Keine Aufnahmen",
   "dvrError": "DVR nicht verfügbar: {error}",
@@ -142,5 +142,13 @@ window.VeyloLocales.de={
   "discoverFavorites": "Favoriten",
   "alternativeTimes": "Alternative Sendezeiten",
   "alternateFound": "{count} mögliche Wiederholungen",
-  "alternateEmpty": "Keine zuverlässig passenden Wiederholungen gefunden"
+  "alternateEmpty": "Keine zuverlässig passenden Wiederholungen gefunden",
+  "playRecording": "Aufnahme ansehen",
+  "deleteRecording": "Aufnahme löschen",
+  "stopRecording": "Aufnahme beenden",
+  "cancelRecording": "Timer abbrechen",
+  "confirmDelete": "Datei endgültig löschen? Erneut OK drücken.",
+  "confirmChange": "Erneut OK drücken zum Bestätigen.",
+  "recordingPlaybackError": "Aufnahmewiedergabe nicht verfügbar. Zugriff und Playlist prüfen.",
+  "recordingHint": "OK Wiedergabe/Pause · Links/Rechts 30s · Zurück"
 };

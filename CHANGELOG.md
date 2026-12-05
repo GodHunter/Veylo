@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.5
+
+- Completed recording playback using validated same-origin DVR ticket playlist URLs.
+- Recording pause/resume and 30-second seek where supported by native player.
+- Confirmed cancellation, graceful stop and completed-file deletion through DVR API.
+- Series rules remain read-only. Device/server tests pending.
+
 ## 0.5.4
 
 - Discover favorites category based on locally saved channel favorites.

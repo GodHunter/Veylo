@@ -105,7 +105,7 @@ window.VeyloLocales.en={
   "scheduled": "Scheduled / running",
   "completedRecordings": "Completed recordings",
   "seriesRules": "Series rules",
-  "dvrHint": "◀ ▶ Category · ▲ ▼ Select · Back",
+  "dvrHint": "Left/Right Category · Up/Down Select · OK Actions · Back",
   "recordingCount": "{count} entries",
   "noRecordings": "No recordings",
   "dvrError": "DVR unavailable: {error}",
@@ -142,5 +142,13 @@ window.VeyloLocales.en={
   "discoverFavorites": "Favorites",
   "alternativeTimes": "Alternative airings",
   "alternateFound": "{count} possible repeats",
-  "alternateEmpty": "No reliably matching repeats found"
+  "alternateEmpty": "No reliably matching repeats found",
+  "playRecording": "Play recording",
+  "deleteRecording": "Delete recording",
+  "stopRecording": "Stop recording",
+  "cancelRecording": "Cancel timer",
+  "confirmDelete": "Permanently delete the file? Press OK again.",
+  "confirmChange": "Press OK again to confirm.",
+  "recordingPlaybackError": "Recording playback unavailable. Check access and playlist.",
+  "recordingHint": "OK Play/Pause · Left/Right 30s · Back"
 };
