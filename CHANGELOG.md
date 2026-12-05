@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.9
+
+- Preserve the original boot error instead of overwriting it with the watchdog timeout. Report script loading failures and initialization checkpoints, including saved settings and playback startup.
+- Catch synchronous initialization exceptions. No data migration. Physical device diagnostic pending.
+
 ## 0.8.8
 
 - Revert the experimental 0.8.7 trailer integration to the 0.8.6 code baseline after a reported black screen on startup.
