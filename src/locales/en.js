@@ -164,5 +164,18 @@ window.VeyloLocales.en={
   "disableSeries": "Disable series rule",
   "enableSeries": "Enable series rule",
   "deleteSeries": "Delete series rule",
-  "confirmSeriesDelete": "Delete this rule and its pending timers? Press OK again."
+  "confirmSeriesDelete": "Delete this rule and its pending timers? Press OK again.",
+  "paddingDefaults": "Recording defaults",
+  "paddingPre": "Pre-recording (minutes)",
+  "paddingPost": "Post-recording (minutes)",
+  "savePadding": "Save",
+  "paddingGlobalHint": "Applies to new recordings created with Veylo. Existing recordings are unchanged.",
+  "paddingInvalid": "Enter whole minutes from 0 to 240.",
+  "paddingSaved": "Saved",
+  "paddingSaveError": "Could not save defaults",
+  "paddingSummary": "Pre: {pre} min · Post: {post} min",
+  "advancedRecording": "Advanced options",
+  "paddingUseDefaults": "Use defaults",
+  "paddingExistingHint": "Empty values mean inherited or unknown padding. Enter explicit minutes.",
+  "paddingPartial": "Recording created, but padding update failed: {error}. Edit the recording in the library; do not create it again."
 };

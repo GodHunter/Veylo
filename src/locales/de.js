@@ -164,5 +164,18 @@ window.VeyloLocales.de={
   "disableSeries": "Serienregel deaktivieren",
   "enableSeries": "Serienregel aktivieren",
   "deleteSeries": "Serienregel löschen",
-  "confirmSeriesDelete": "Regel und ausstehende Timer löschen? Erneut OK drücken."
+  "confirmSeriesDelete": "Regel und ausstehende Timer löschen? Erneut OK drücken.",
+  "paddingDefaults": "Aufnahmestandard",
+  "paddingPre": "Vorlaufzeit (Minuten)",
+  "paddingPost": "Nachlaufzeit (Minuten)",
+  "savePadding": "Speichern",
+  "paddingGlobalHint": "Gilt für neue Aufnahmen über Veylo. Bestehende Aufnahmen bleiben unverändert.",
+  "paddingInvalid": "Ganze Minuten von 0 bis 240 eingeben.",
+  "paddingSaved": "Gespeichert",
+  "paddingSaveError": "Standardwerte konnten nicht gespeichert werden",
+  "paddingSummary": "Vorlauf: {pre} Min. · Nachlauf: {post} Min.",
+  "advancedRecording": "Erweiterte Optionen",
+  "paddingUseDefaults": "Standardwerte übernehmen",
+  "paddingExistingHint": "Leere Werte bedeuten geerbten oder unbekannten Vor-/Nachlauf. Minuten explizit eingeben.",
+  "paddingPartial": "Aufnahme erstellt, aber Vor-/Nachlauf nicht gesetzt: {error}. In der Aufnahmebibliothek bearbeiten, nicht erneut erstellen."
 };

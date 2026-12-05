@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.8
+
+- Per-server/account recording padding defaults (5 min pre, 10 min post), settings page, per-event advanced overrides and manual timer padding.
+- EPG recording creation followed by UUID-specific padding update; partial failure explicitly reported.
+- Edit padding for scheduled recordings and series rules; existing timers are not bulk modified.
+- Explicit zero uses negative sentinel according to current TVHeadend implementation; compatibility and effective padding require server testing.
+
 ## 0.5.7
 
 - Manual one-off DVR timers with native text inputs, channel and explicit start/end dates, including overnight recordings.
