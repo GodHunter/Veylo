@@ -136,9 +136,7 @@ window.VeyloLocales.en={
   "tomorrow": "Tomorrow",
   "dayPrev": "Green · Previous day",
   "dayNext": "Yellow · Next day",
-  "keyspace": "Space",
-  "keydelete": "Delete",
-  "keyclear": "Clear",
   "keysearch": "Search",
-  "searchHint": "Arrow keys · OK · Back"
+  "searchLabel": "Programme title",
+  "nativeSearchHint": "Enter a title using the TV keyboard."
 };

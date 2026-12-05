@@ -136,9 +136,7 @@ window.VeyloLocales.de={
   "tomorrow": "Morgen",
   "dayPrev": "Grün · Vortag",
   "dayNext": "Gelb · Nächster Tag",
-  "keyspace": "Leerzeichen",
-  "keydelete": "Löschen",
-  "keyclear": "Leeren",
   "keysearch": "Suchen",
-  "searchHint": "Pfeiltasten · OK · Zurück"
+  "searchLabel": "Sendungstitel",
+  "nativeSearchHint": "Gib einen Titel über die TV-Tastatur ein."
 };

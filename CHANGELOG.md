@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.3
+
+- Replace custom Discover keyboard with native HTML text input for webOS system keyboard integration.
+- Preserve search, remote focus navigation and German/English labels.
+- Native keyboard behavior on hardware pending verification.
+
 ## 0.5.2
 
 - Discover title search with remote-friendly on-screen keyboard.
