@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0
+
+- Experimental integrated HTSP diagnostic service packaged in the same IPK. TCP hello, challenge authentication, getSysTime permission check and server capability reporting.
+- Existing HTTP playback remains unchanged. No additional server, no HTSP media playback yet.
+- Node 0.12-compatible built-in modules; physical device and Luna service packaging validation pending.
+
 ## 0.8.12
 
 - Persistent 30-day cache for TVHeadend channel logos and logo artwork fallbacks, with separate 250-entry/8 MB budget and server/account keys. External logos without authenticated binary download continue to use browser loading.

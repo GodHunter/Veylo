@@ -380,3 +380,5 @@ body.light #actionPanel .programmeActions button:focus{background:#087d70;color:
 #dvrList .dvrFolderCard .discoverRecord{font-weight:bold}
 body.light #dvrStorage{color:#40545c}body.light .dvrStorageBar{background:#b9c9cf}body.light .dvrStorageBar span{background:#087d70}body.light .dvrFolderBadge{background:#eff3f5;color:#087067;border-color:#aabdc2}
 #dvrCategory{max-width:48vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:middle}
+
+#pageInfo #log{height:30vh}#htspPort{max-width:16vw}#htspResult{word-wrap:break-word;min-height:3vh}

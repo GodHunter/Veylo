@@ -20,6 +20,11 @@ try {
     & node --check src/app.js
     if ( $LASTEXITCODE -ne 0 ){ throw "JavaScript validation failed" }
 
+    foreach ( $script in @( 'service/codec.js', 'service/probe.js', 'service/index.js' ) ){
+        & node --check $script
+        if ( $LASTEXITCODE -ne 0 ){ throw "HTSP service syntax validation failed: $script" }
+    }
+
     # Generate the icon using Windows PowerShell / System.Drawing.
     Add-Type -AssemblyName System.Drawing
     $bitmap = New-Object System.Drawing.Bitmap 80, 80
@@ -51,7 +56,7 @@ try {
     if ( Test-Path $ipk ){ Remove-Item $ipk -Force }
 
     Write-Host "Building $($app.title) $($app.version)..."
-    & ares-package src -o $dist
+    & ares-package src service -o $dist
     if ( $LASTEXITCODE -ne 0 -or !(Test-Path $ipk) ){ throw "IPK build failed" }
 
     Write-Host "IPK: $ipk" -ForegroundColor Green

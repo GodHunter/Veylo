@@ -221,5 +221,14 @@ window.VeyloLocales.de={
   "dvrStorageFree": "{free} frei / {total}",
   "watchTrailer": "Trailer ansehen (YouTube)",
   "trailerOpening": "YouTube wird im TV-Browser geöffnet…",
-  "trailerUnavailable": "Der Trailer konnte auf diesem TV nicht geöffnet werden."
+  "trailerUnavailable": "Der Trailer konnte auf diesem TV nicht geöffnet werden.",
+  "htspExperimental": "HTSP (experimentell)",
+  "htspPort": "HTSP-Port",
+  "htspTest": "HTSP-Verbindung testen",
+  "htspNote": "Nutzt den konfigurierten TVHeadend-Server und die Zugangsdaten. Live-TV bleibt bei HTTP.",
+  "htspInvalidPort": "Ungültiger HTSP-Port",
+  "htspServiceUnavailable": "HTSP-Dienst nicht verfügbar",
+  "htspAdvertised": "vom Server unterstützt",
+  "htspNotAdvertised": "nicht gemeldet",
+  "htspFailed": "HTSP-Test fehlgeschlagen"
 };

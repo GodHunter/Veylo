@@ -1,0 +1,14 @@
+{
+  "services": [
+    {
+      "name": "com.veylo.tv.htsp",
+      "description": "Veylo HTSP connection diagnostic",
+      "commands": [
+        {
+          "name": "probe",
+          "public": false
+        }
+      ]
+    }
+  ]
+}
