@@ -150,5 +150,9 @@ window.VeyloLocales.en={
   "confirmDelete": "Permanently delete the file? Press OK again.",
   "confirmChange": "Press OK again to confirm.",
   "recordingPlaybackError": "Recording playback unavailable. Check access and playlist.",
-  "recordingHint": "OK Play/Pause · Left/Right 30s · Back"
+  "recordingHint": "OK Play/Pause · Left/Right 30s · Back",
+  "resumeRecording": "Continue watching",
+  "restartRecording": "Play from beginning",
+  "recordingRunning": "Recording",
+  "recordingPlanned": "Scheduled for recording"
 };

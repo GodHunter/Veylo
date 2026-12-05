@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.6
+
+- Local per-server/account recording resume, continue or restart, position persistence and live recording HUD progress.
+- Periodic upcoming DVR status lookup and indicators in Discover, mini EPG and EPG details when event identifiers are available; existing EPG DVR markers retained.
+- Hardware and API field validation pending; manual timers and series rule management remain open.
+
 ## 0.5.5
 
 - Completed recording playback using validated same-origin DVR ticket playlist URLs.

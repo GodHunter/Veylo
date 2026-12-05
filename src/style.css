@@ -65,3 +65,5 @@ body.light #guideList.detail .guideRow.airing .detailTime{color:#087d70}
 .alternateCard{left:15vw;width:66vw;top:10vh;max-height:76vh;overflow-y:auto}#alternateTitle{color:#75e0ca;font-size:3.2vh}#alternateList{max-height:45vh;overflow-y:auto;outline:none}#alternateList button{display:block;width:100%;text-align:left;white-space:normal;font-size:2.7vh;margin:.7vh 0;padding:1.2vh 1vw}body.light #alternateTitle{color:#087d70}
 
 .recordingHud{display:none;position:fixed;left:8vw;right:8vw;bottom:5vh;padding:2vh 2vw;background:#101820;color:#edf2f7;z-index:45}.recordingHud.visible{display:block}.recordingHud h2{color:#75e0ca;font-size:4vh;margin:0}.recordingHud p{font-size:2.5vh;margin:1vh 0}.recordingHud .progress{height:5px;background:#35444e}.recordingHud .progress div{height:5px;background:#75e0ca}body.light .recordingHud{background:#eff3f5;color:#202b35}body.light .recordingHud h2{color:#087d70}#dvrManageDescription{max-height:18vh;overflow:auto}#dvrManageButtons button{display:block;width:100%;margin:1vh 0}
+
+.recordingMarked{color:#ee6269!important}body.light .recordingMarked{color:#b72c38!important}

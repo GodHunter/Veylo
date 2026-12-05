@@ -150,5 +150,9 @@ window.VeyloLocales.de={
   "confirmDelete": "Datei endgültig löschen? Erneut OK drücken.",
   "confirmChange": "Erneut OK drücken zum Bestätigen.",
   "recordingPlaybackError": "Aufnahmewiedergabe nicht verfügbar. Zugriff und Playlist prüfen.",
-  "recordingHint": "OK Wiedergabe/Pause · Links/Rechts 30s · Zurück"
+  "recordingHint": "OK Wiedergabe/Pause · Links/Rechts 30s · Zurück",
+  "resumeRecording": "Weiterschauen",
+  "restartRecording": "Von Anfang ansehen",
+  "recordingRunning": "Aufnahme läuft",
+  "recordingPlanned": "Zur Aufnahme geplant"
 };
