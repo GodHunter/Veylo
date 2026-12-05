@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0
+
+- Native TVHeadend programme artwork in Discover and programme actions, typographic fallback.
+- Rework channel image loading: multiple URL candidates, authenticated arraybuffer retrieval, image signature detection and data URLs.
+- Shared bounded in-memory image cache, two concurrent requests; no third-party metadata provider.
+- Actual artwork availability and legacy webOS decoding require device validation.
+
 ## 0.5.8
 
 - Per-server/account recording padding defaults (5 min pre, 10 min post), settings page, per-event advanced overrides and manual timer padding.
