@@ -1,4 +1,6 @@
 {
+  "id": "com.veylo.tv.htsp",
+  "description": "Veylo integrated HTSP diagnostic service",
   "services": [
     {
       "name": "com.veylo.tv.htsp",

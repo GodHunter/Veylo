@@ -56,10 +56,15 @@ try {
     if ( Test-Path $ipk ){ Remove-Item $ipk -Force }
 
     Write-Host "Building $($app.title) $($app.version)..."
-    & ares-package src service -o $dist
+    & ares-package --no-minify src service -o $dist
     if ( $LASTEXITCODE -ne 0 -or !(Test-Path $ipk) ){ throw "IPK build failed" }
 
     Write-Host "IPK: $ipk" -ForegroundColor Green
+    Write-Host "Checking package contents..."
+    $packageInfo = & ares-package --info-detail $ipk 2>&1
+    if ( $LASTEXITCODE -ne 0 ){ throw "IPK inspection failed" }
+    $packageInfo | Write-Host
+    if ( ($packageInfo | Out-String) -notmatch 'com\.veylo\.tv\.htsp' ){ throw "HTSP service missing from IPK" }
 
     if ( $Install ){
         & ares-install --device $Device $ipk

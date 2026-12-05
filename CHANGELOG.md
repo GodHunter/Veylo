@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.1
+
+- Add explicit top-level service ID to services.json matching LG service template and package name.
+- Disable minification for legacy webOS compatibility and inspect built IPK for HTSP service before installation.
+- Keep probe private to the application. Device registration still needs verification.
+
 ## 0.9.0
 
 - Experimental integrated HTSP diagnostic service packaged in the same IPK. TCP hello, challenge authentication, getSysTime permission check and server capability reporting.
