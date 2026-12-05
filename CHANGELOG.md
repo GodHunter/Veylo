@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.10
+
+- Fix ES5 strict-mode syntax error: replace block-level function declaration inside DVR storage polling loop with a function expression. Retain boot diagnostics. Physical device verification pending.
+
 ## 0.8.9
 
 - Preserve the original boot error instead of overwriting it with the watchdog timeout. Report script loading failures and initialization checkpoints, including saved settings and playback startup.
