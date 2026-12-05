@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.3
+
+- Expand native TVHeadend artwork fields and nested image references; fall back to TMDB when native image decoding fails.
+- Opportunistic background TMDB metadata prefetch from already cached EPG events for the next 36 hours, up to 120 titles per connection; foreground requests prioritized and background work suspended during tuning, menus, hidden app and recording playback.
+- Existing persistent metadata cache reused; image files still loaded when needed. Device validation pending.
+
 ## 0.7.2
 
 - Discover series detection recognizes DVB soap/drama subtype and explicit series/episode hints in EPG text, not just optional series-link fields.
