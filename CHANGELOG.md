@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.5
+
+- Extract production years from EPG subtitles and film headers (including multiple countries).
+- Require an exact year match when a year is known; invalidate previous automatic match cache keys while retaining manual mappings.
+- Include EPG subtitles in movie detection. HTTP playback and HTSP service logic unchanged.
+
 ## 0.9.4
 
 - Route HTSP sync operations through the working private Luna probe endpoint instead of registering additional methods.
