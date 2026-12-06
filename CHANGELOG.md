@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.5
+
+- Split diagnostics into Overview, Performance, HTSP and Logs with warm/cold summary, comparison bars and session statistics reset.
+
 ## 0.10.4
 
 - Add session-local warm/cold channel switch timing at the first native playing event, including median, average and player time (last 100 completed samples per class).
