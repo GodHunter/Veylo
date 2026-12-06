@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.13.5
+
+- Remove custom black screensaver; native LG screensaver confirmed by device test.
+- Make passive OSD action buttons clickable, invoke pause directly from focused OK and retry initial timeshift readiness within bounded deadline.
+- Auto-dismiss timeshift notices after 3.5 seconds and on OSD close/new command.
+- Omit absolute field for relative skips, constrain known buffer boundaries and use subscriptionLive at live edge. Preserve actual server rejection code and skip reply for diagnostics.
+
 ## 0.13.4
 
 - Queue initial pause during tuning instead of silently ignoring it. Add experimental signed relative HTSP seeks (±30 seconds) from timeline while playing, server-confirmed skip and remux reconnect on the existing subscription, and status-based live delay display.
