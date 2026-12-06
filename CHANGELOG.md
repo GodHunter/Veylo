@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.12
+
+- Require ES5 parsing of all frontend JavaScript and inline scripts before packaging; retain Node syntax checks for the service. Install the pinned build-only Acorn parser on first use.
+
 ## 0.10.11
 
 - Fix legacy webOS JavaScript parsing by moving the Discover channel preference helper out of a conditional block.

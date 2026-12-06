@@ -11,14 +11,19 @@ try {
     Write-Host "-== VEYLO BUILD ==-"
     Write-Host ""
 
-    foreach ( $command in @( "node", "ares-package" ) ){
+    foreach ( $command in @( "node", "npm.cmd", "ares-package" ) ){
         if ( !(Get-Command $command -ErrorAction SilentlyContinue) ){
             throw "Missing command: $command"
         }
     }
 
-    & node --check src/app.js
-    if ( $LASTEXITCODE -ne 0 ){ throw "JavaScript validation failed" }
+    Write-Host "Checking webOS ES5 compatibility..."
+    if ( !(Test-Path "tools/node_modules/acorn/package.json") ){
+        & npm.cmd install --prefix tools --ignore-scripts --no-audit --no-fund --no-package-lock
+        if ( $LASTEXITCODE -ne 0 ){ throw "Build parser installation failed" }
+    }
+    & node tools/check-es5.js
+    if ( $LASTEXITCODE -ne 0 ){ throw "webOS ES5 validation failed" }
 
     foreach ( $script in @( 'service/codec.js', 'service/probe.js', 'service/sync.js', 'service/index.js' ) ){
         & node --check $script
