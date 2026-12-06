@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.3
+
+- Avoid duplicate prewarm subscriptions during an active lease when the native player emits repeated playing events.
+- Keep existing prewarm lease limits, low priority and HTTP playback unchanged.
+
 ## 0.10.2
 
 - Optional experimental fast channel switching, off by default. Prepare one adjacent channel in the last switching direction via a low-weight HTTP pass stream in the service, discard incoming bytes and release after 20 seconds or on navigation/lifecycle changes.
