@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.4
+
+- Add session-local warm/cold channel switch timing at the first native playing event, including median, average and player time (last 100 completed samples per class).
+- Add prewarm request, readiness, observed expiry and hit counters plus aborted/failed switch counters to existing diagnostics. Initial playback, recording playback and reconnects are excluded from switch timing.
+- Keep stream selection, priorities and prewarm lease unchanged.
+
 ## 0.10.3
 
 - Avoid duplicate prewarm subscriptions during an active lease when the native player emits repeated playing events.
