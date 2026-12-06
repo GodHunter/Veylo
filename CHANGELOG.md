@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.1
+
+- Remote-first interactive live OSD: OK opens programme controls, left/right focus actions, OK activates, Back closes the interactive OSD or opens the channel list from live TV; Guide retains direct EPG access.
+- Pause/resume, recording, programme guide and playback options accessible without dedicated media buttons; passive tune OSD remains non-interactive and does not steal focus. Interactive OSD auto-closes after 15 seconds of inactivity.
+- Timeshift protocol and live playback remain unchanged.
+
 ## 0.13.0
 
 - Opt-in experimental server-side HTSP timeshift pause/resume, with explicit subscription negotiation, asynchronous speed confirmation and pause-aware stream watchdog. No signed seeks or live-edge jumps yet.

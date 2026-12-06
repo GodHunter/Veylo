@@ -39,7 +39,7 @@ window.VeyloLocales.en={
   "series": "Series",
   "timer": "Timer",
   "soon": "Coming soon",
-  "osdHint": "CH ± Switch · OK Channels · Red Record · Info / ▶ Options",
+  "osdHint": "CH ± Switch · OK OSD/Select · ◀ ▶ Actions · Back Channels · Guide EPG",
   "recordPreview": "Recording preview",
   "chooseChannel": "Choose a channel",
   "connectToServer": "Connect to TVHeadend",
