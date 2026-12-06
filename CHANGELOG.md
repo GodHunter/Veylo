@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.3
+
+- Remove successful pause notification; OSD button indicates pause state.
+- Suppress native player error/ended fallback during an intentional timeshift pause or speed transition, cancel pending reconnect, send sparse MPEG-TS null packets during pause, and preserve the HTSP subscription if the loopback player disconnects while paused. Reattach to the same loopback URL on resume if needed.
+- Actual webOS pause/resume behavior still requires device testing.
+
 ## 0.13.2
 
 - Unify automatic and interactive live OSD visuals; OK or video click activates controls instead of opening the channel list.
