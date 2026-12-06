@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.6
+
+- Detect repeated A/B channel switching from completed live playback and predict the alternate channel; otherwise retain adjacent-channel prediction in the last zap direction.
+- Keep history session-local and bounded; preserve one low-priority prewarm and existing lease limits. Expose prediction mode in diagnostics and logs.
+
 ## 0.10.5
 
 - Split diagnostics into Overview, Performance, HTSP and Logs with warm/cold summary, comparison bars and session statistics reset.
