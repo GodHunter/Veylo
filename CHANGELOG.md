@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.9
+
+- Separate optional rapid-zap coalescing from implicit player loading; coalescing defaults off and only delays subsequent commands while tuning or while a zap is pending.
+- Show active modes, average pre-player time and last ten measured completed channel switches; reset measurements on mode changes.
+
 ## 0.10.8
 
 - Optional experimental player fast mode (off by default): omit explicit redundant load for automatic MIME live pass streams, retain full stop/reset and explicit play, and coalesce rapid channel key presses for 120 ms.
