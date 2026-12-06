@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.6
+
+- Separate real server-backed timeshift range from EPG programme progress, with buffer duration, playback marker, live edge, pause/delay state and explicit unknown state while waiting for status. Poll only while OSD visible.
+- Up focuses timeshift track, down focuses controls, left/right skips ±30 seconds, OK on track or Live TV button requests subscriptionLive; no channel restart intended. Existing restriction on seeking while paused retained.
+- Keep native LG screensaver and existing normal live mode.
+
 ## 0.13.5
 
 - Remove custom black screensaver; native LG screensaver confirmed by device test.
