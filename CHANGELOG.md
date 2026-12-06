@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.9
+
+- Display actual HTSP/HTTP current-next EPG read counters, average read times, mapping coverage and fallback reasons in Diagnostics.
+- Display HTTP ticket, native player and total tune timings. No playback or data-source behavior change.
+
 ## 0.9.8
 
 - Automatically start experimental HTSP synchronization after HTTP startup; retry on failure, stop on suspension and resume on foreground.
