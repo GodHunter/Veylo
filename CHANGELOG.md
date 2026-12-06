@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.7
+
+- Give channel logos a separate bounded RAM cache, hydrate existing persistent logos in the background after playback starts, and bypass the artwork queue on cached OSD/list logo hits even during tuning.
+- Keep uncached downloads on the existing throttled artwork queue.
+
 ## 0.10.6
 
 - Detect repeated A/B channel switching from completed live playback and predict the alternate channel; otherwise retain adjacent-channel prediction in the last zap direction.
