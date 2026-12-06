@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.10
+
+- Consolidate simultaneous identical programmes across distinct channels in Discover before pagination for HTSP and HTTP results; require matching start/end and existing programme identity checks.
+- Prefer scheduled/recorded entries, favorites and HD; show channel count and retain existing alternative-airing selection. Channel list and guide remain unchanged.
+
 ## 0.10.9
 
 - Separate optional rapid-zap coalescing from implicit player loading; coalescing defaults off and only delays subsequent commands while tuning or while a zap is pending.
