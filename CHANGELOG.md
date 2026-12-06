@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.8
+
+- Automatically start experimental HTSP synchronization after HTTP startup; retry on failure, stop on suspension and resume on foreground.
+- Read per-channel current/next EPG from HTSP when channel mapping and event coverage are valid, otherwise use existing HTTP EPG reads.
+- Preserve HTTP channel UUID inventory, full guide, Discover, DVR and playback. Manual diagnostic stop disables automatic sync for the current app session.
+- Device validation pending.
+
 ## 0.9.7
 
 - Do not interpret asynchronous HTSP metadata error fields (e.g. DVR entry errors) as RPC failures.
