@@ -236,5 +236,7 @@ window.VeyloLocales.en={
   "htspSyncStopped": "Synchronization stopped",
   "htspChannels": "channels",
   "htspEvents": "programmes",
-  "htspUpdates": "updates"
+  "htspUpdates": "updates",
+  "fastSwitch": "Fast channel switching (experimental)",
+  "fastSwitchHint": "Prepares one adjacent channel for up to 20 seconds using a low priority stream."
 };

@@ -1,8 +1,10 @@
 'use strict';
-var Service=require('webos-service'),probe=require('./probe'),sync=require('./sync'),service=new Service('com.veylo.tv.htsp'),busy=false,activeSync=null;
+var Service=require('webos-service'),probe=require('./probe'),sync=require('./sync'),service=new Service('com.veylo.tv.htsp'),busy=false,activeSync=null,activeWarm=null,warm=require('./warm');
 service.register('probe',function(message){
     var payload=message.payload||{},operation=payload.operation||'probe',replied=false;
     function reply(result){if(replied){return;}replied=true;result.serviceVersion=require('./package.json').version;result.operation=operation;message.respond(result);}
+    if(operation==='warmStop'){if(activeWarm&&activeWarm.stop){activeWarm.stop();}activeWarm=null;reply({returnValue:true});return;}
+    if(operation==='warmStart'){if(activeWarm&&activeWarm.stop){activeWarm.stop();}var w={stop:null};activeWarm=w;try{w.stop=warm(payload,function(r){if(r.closed&&activeWarm===w){activeWarm=null;}reply(r);});}catch(e){activeWarm=null;reply({returnValue:false,errorText:'Warm failed'});}return;}
     if(operation==='probe'){
         if(busy){reply({returnValue:false,errorText:'Probe already running'});return;}
         busy=true;try{probe(payload,function(result){busy=false;reply(result);});}catch(e){busy=false;reply({returnValue:false,errorText:'HTSP service error'});}return;

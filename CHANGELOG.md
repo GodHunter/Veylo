@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.2
+
+- Optional experimental fast channel switching, off by default. Prepare one adjacent channel in the last switching direction via a low-weight HTTP pass stream in the service, discard incoming bytes and release after 20 seconds or on navigation/lifecycle changes.
+- Hold the prepared stream until native playback begins when switching to its target. Existing HTTP playback remains unchanged. Verify server weight and device behavior before relying on tuner priority.
+
 ## 0.10.1
 
 - Request seven days of HTSP EPG, bounded to 18,000 events; fall back on overflow or missing coverage.

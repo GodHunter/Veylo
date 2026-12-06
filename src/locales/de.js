@@ -236,5 +236,7 @@ window.VeyloLocales.de={
   "htspSyncStopped": "Synchronisierung beendet",
   "htspChannels": "Sender",
   "htspEvents": "Sendungen",
-  "htspUpdates": "Änderungen"
+  "htspUpdates": "Änderungen",
+  "fastSwitch": "Schneller Senderwechsel (experimentell)",
+  "fastSwitchHint": "Bereitet einen benachbarten Sender bis zu 20 Sekunden mit niedriger Priorität vor."
 };
