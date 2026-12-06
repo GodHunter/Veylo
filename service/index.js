@@ -13,7 +13,7 @@ service.register('probe',function(message){
         try{state.stop=sync(payload,function(result){state.latest=result;if(result.closed){if(activeSync===state){activeSync=null;}reply({returnValue:false,stage:result.stage,errorText:result.errorText||'Synchronization stopped'});}else{reply(result);}});}catch(e){activeSync=null;reply({returnValue:false,errorText:'Synchronization failed'});}return;
     }
     if(operation==='syncStatus'){var current=activeSync?(activeSync.latest||{returnValue:true,stage:'Synchronizing',initial:false}):{returnValue:false,errorText:'No active synchronization'};var copy={};Object.keys(current).forEach(function(k){copy[k]=current[k];});reply(copy);return;}
-    if(operation==='syncRead'||operation==='syncEpg'){var handle=activeSync&&activeSync.stop;if(!handle||!handle.read){reply({returnValue:false,errorText:'No active synchronization'});return;}reply(operation==='syncRead'?handle.read():handle.epg(payload.channelId));return;}
+    if(operation==='syncRead'||operation==='syncEpg'||operation==='syncBatch'){var handle=activeSync&&activeSync.stop;if(!handle||!handle.read){reply({returnValue:false,errorText:'No active synchronization'});return;}reply(operation==='syncRead'?handle.read():operation==='syncBatch'?handle.batch(payload.ids):handle.epg(payload.channelId));return;}
     if(operation==='syncStop'){if(activeSync&&activeSync.stop){activeSync.stop();}activeSync=null;reply({returnValue:true});return;}
     reply({returnValue:false,errorText:'Unsupported HTSP operation'});
 });

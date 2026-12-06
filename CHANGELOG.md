@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.0
+
+- Transfer HTSP EPG into a bounded per-channel app RAM cache in small four-channel batches, refresh on metadata revisions, and avoid transfers during tuning.
+- Prefer fresh RAM data for now/next and covered programme guide windows, with HTTP fallback for missing coverage.
+- Reduce repetitive EPG warming and expose RAM hit counters. Discover, seven-day horizon and video prewarming remain unchanged pending device validation.
+
 ## 0.9.9
 
 - Display actual HTSP/HTTP current-next EPG read counters, average read times, mapping coverage and fallback reasons in Diagnostics.
