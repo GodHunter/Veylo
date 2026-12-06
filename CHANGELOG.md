@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.3
+
+- Retain up to two GOPs in the existing 4 MiB prewarm budget, preserve continuous mux timestamps and continuity counters, repeat tables/PCR at keyframes. Prefer the previous GOP when the newest is younger than 350 ms, subject to the 2.5-second age limit.
+- Log promoted buffer size and age; estimate stable startup from one second of media-clock progress and report startup stalls. No artificial pacing added until measurements justify it.
+
 ## 0.11.2
 
 - Experimental HTSP prewarm subscription (weight 10), bounded 4 MiB latest-keyframe MPEG-TS buffer, 20-second lease and promotion to weight 125 on matching channel selection.
