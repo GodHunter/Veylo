@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.2
+
+- Experimental HTSP prewarm subscription (weight 10), bounded 4 MiB latest-keyframe MPEG-TS buffer, 20-second lease and promotion to weight 125 on matching channel selection.
+- Reuse adaptive prediction and report actual promoted switches separately. Fall back to cold HTSP if the buffer is absent or stale.
+
 ## 0.11.1
 
 - Reuse an authenticated HTSP playback socket across channel switches; allocate unique subscription IDs and send unsubscribe on stream release. Keep a 30-second bounded idle lease, close on explicit stop/suspend or connection change.
