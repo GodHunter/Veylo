@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.13.8
+
+- Replace unsupported Live TV glyph with inline SVG skip-to-live icon; preserve icon across OSD refreshes and theme changes. No change to timeshift buffering policy.
+
 ## 0.13.7
 
 - Merge programme progress and timeshift buffer into one common time-axis bar. Teal elapsed programme, amber available buffer, playback marker and live edge. Extend axis to include buffered previous programmes if necessary; keep compact status text and existing seek controls.
