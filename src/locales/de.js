@@ -39,7 +39,7 @@ window.VeyloLocales.de={
   "series": "Serie",
   "timer": "Timer",
   "soon": "Demnächst",
-  "osdHint": "CH ± Umschalten · OK OSD/Auswahl · ◀ ▶ Aktionen · Zurück Senderliste · Guide EPG",
+  "osdHint": "CH ± Sender · OK Auswahl · ◀ ▶ Aktionen · ▲ ▼ Zeitleiste/Aktionen · Zurück Senderliste · Guide EPG",
   "recordPreview": "Aufnahmevorschau",
   "chooseChannel": "Sender auswählen",
   "connectToServer": "Mit TVHeadend verbinden",

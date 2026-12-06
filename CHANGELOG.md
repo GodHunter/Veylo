@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.2
+
+- Unify automatic and interactive live OSD visuals; OK or video click activates controls instead of opening the channel list.
+- Back opens channel list from live OSD; reserve up/down for timeline/action focus and only dedicated channel keys switch channels. Guide unchanged.
+- Timeline focus is preparatory only; seeking is not implemented.
+
 ## 0.13.1
 
 - Remote-first interactive live OSD: OK opens programme controls, left/right focus actions, OK activates, Back closes the interactive OSD or opens the channel list from live TV; Guide retains direct EPG access.

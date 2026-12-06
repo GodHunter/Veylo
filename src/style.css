@@ -387,3 +387,5 @@ body.light #dvrStorage{color:#40545c}body.light .dvrStorageBar{background:#b9c9c
 
 /* Interactive live programme OSD: passive tune notices never take focus. */
 #fullNotice[data-interactive="true"]{pointer-events:auto}#osdActions{margin:1.5vh 0 .4vh;white-space:nowrap}#osdActions button{display:inline-block;vertical-align:middle;min-width:15vw;margin:0 .7vw 0 0;padding:1.1vh 1.2vw;font-size:2.6vh;line-height:1.25;border:1px solid #526b76;border-radius:0;background:#203740;color:#edf2f7;text-align:center}#osdActions button:focus{outline:2px solid #75e0ca;background:#75e0ca;color:#101820;border-color:#75e0ca}body.light #osdActions button{background:#dce4e7;color:#202b35;border-color:#aabdc2}body.light #osdActions button:focus{background:#087d70;color:#fff;border-color:#087d70;outline:2px solid #087d70}
+
+#fullNotice[data-interactive="true"] #osdTimeline:focus{outline:2px solid #75e0ca;outline-offset:3px}body.light #fullNotice[data-interactive="true"] #osdTimeline:focus{outline-color:#087d70}
