@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.1
+
+- Request seven days of HTSP EPG, bounded to 18,000 events; fall back on overflow or missing coverage.
+- Transfer only channels with changed revisions, in one-channel batches to limit Luna payload size.
+- Use local Discover cache for covered Now, Tonight, All, Favorites and Highlights views; retain HTTP for genre filters, search and incomplete coverage.
+- Add Discover RAM and batch counters. Playback unchanged; device validation pending.
+
 ## 0.10.0
 
 - Transfer HTSP EPG into a bounded per-channel app RAM cache in small four-channel batches, refresh on metadata revisions, and avoid transfers during tuning.
