@@ -1,8 +1,11 @@
 'use strict';
-var Service=require('webos-service'),probe=require('./probe'),sync=require('./sync'),service=new Service('com.veylo.tv.htsp'),busy=false,activeSync=null,activeWarm=null,warm=require('./warm');
+var Service=require('webos-service'),probe=require('./probe'),sync=require('./sync'),service=new Service('com.veylo.tv.htsp'),busy=false,activeSync=null,activeWarm=null,warm=require('./warm'),playback=require('./playback'),activePlayback=null;
 service.register('probe',function(message){
     var payload=message.payload||{},operation=payload.operation||'probe',replied=false;
     function reply(result){if(replied){return;}replied=true;result.serviceVersion=require('./package.json').version;result.operation=operation;message.respond(result);}
+    if(operation==='playbackStop'){if(activePlayback&&(!payload.session||activePlayback.session===payload.session)){activePlayback.stop();activePlayback=null;}reply({returnValue:true});return;}
+    if(operation==='playbackStatus'){reply(activePlayback?activePlayback.stop.status():{returnValue:false,errorText:'No active playback'});return;}
+    if(operation==='playbackStart'){if(activePlayback){activePlayback.stop();activePlayback=null;}if(activeWarm&&activeWarm.stop){activeWarm.stop();activeWarm=null;}try{var handle=playback(payload,reply);activePlayback={session:payload.session,stop:handle};}catch(e){reply({returnValue:false,errorText:'Playback initialization failed'});}return;}
     if(operation==='warmStop'){if(activeWarm&&activeWarm.stop){activeWarm.stop();}activeWarm=null;reply({returnValue:true});return;}
     if(operation==='warmStart'){if(activeWarm&&activeWarm.stop){activeWarm.stop();}var w={stop:null};activeWarm=w;try{w.stop=warm(payload,function(r){if(r.closed&&activeWarm===w){activeWarm=null;}reply(r);});}catch(e){activeWarm=null;reply({returnValue:false,errorText:'Warm failed'});}return;}
     if(operation==='probe'){

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.0
+
+- Experimental HTSP live playback via a loopback-only tokenized HTTP MPEG-TS remuxer. Supports a single H.264/MPEG-2 video and MP2/ADTS AAC audio pair; direct HTTP remains default and fallback.
+- Uses existing HTSP channel mapping. Disables HTTP prewarm while HTSP mode is selected. Timeshift and multiple tracks are not yet implemented.
+
 ## 0.10.12
 
 - Require ES5 parsing of all frontend JavaScript and inline scripts before packaging; retain Node syntax checks for the service. Install the pinned build-only Acorn parser on first use.
