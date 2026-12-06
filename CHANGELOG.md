@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.11
+
+- Fix legacy webOS JavaScript parsing by moving the Discover channel preference helper out of a conditional block.
+
 ## 0.10.10
 
 - Consolidate simultaneous identical programmes across distinct channels in Discover before pagination for HTSP and HTTP results; require matching start/end and existing programme identity checks.
