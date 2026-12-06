@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.2
+
+- Clear the recording hero unconditionally on empty lists and category reloads; prevent stale hero reuse when the selected index is -1.
+- Resume the selected live channel when leaving the recording library after recording playback; retain the completed library as the intermediate return screen. Do not restart live when selecting another recording.
+- Keep live playback and Luna implementation unchanged.
+
 ## 0.12.1
 
 - Bypass browser caching for DVR reads; hide confirmed stopped/cancelled/deleted entries from stale server results for 60 seconds and update local list after mutation.
