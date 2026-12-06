@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.8
+
+- Optional experimental player fast mode (off by default): omit explicit redundant load for automatic MIME live pass streams, retain full stop/reset and explicit play, and coalesce rapid channel key presses for 120 ms.
+- Include final key debounce in switch timing; reset statistics on mode change. Add localized timing labels and measured time savings.
+
 ## 0.10.7
 
 - Give channel logos a separate bounded RAM cache, hydrate existing persistent logos in the background after playback starts, and bypass the artwork queue on cached OSD/list logo hits even during tuning.
