@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.4
+
+- Queue initial pause during tuning instead of silently ignoring it. Add experimental signed relative HTSP seeks (±30 seconds) from timeline while playing, server-confirmed skip and remux reconnect on the existing subscription, and status-based live delay display.
+- Allow native pause screensaver policy; add black OLED protection after three minutes of pause if app stays visible. First key wakes the overlay without resuming.
+- Seeking while paused and native screensaver lifecycle require further testing.
+
 ## 0.13.3
 
 - Remove successful pause notification; OSD button indicates pause state.
