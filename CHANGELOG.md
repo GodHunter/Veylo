@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.5
+
+- Optional experimental MPEG-TS decoder clock lead (700 ms vs baseline 100 ms; initial timestamp offset 2 s vs 1 s). Preserve packet ordering and A/V relative timestamps. Reject promotion across clock modes.
+- Log codec and PCR/DTS statistics; enable native startup waiting/playing measurements for HTTP as well as HTSP. No change to HTTP streaming, initial channel mapping or pacing defaults.
+
 ## 0.11.4
 
 - Replace media-clock stall inference with native waiting/playing event measurement, split by actual warm/cold promotion; report media clock progress separately.
