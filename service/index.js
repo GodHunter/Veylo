@@ -4,6 +4,7 @@ service.register('probe',function(message){
     var payload=message.payload||{},operation=payload.operation||'probe',replied=false;
     function reply(result){if(replied){return;}replied=true;result.serviceVersion=require('./package.json').version;result.operation=operation;message.respond(result);}
     if(operation==='playbackStop'){if(activePlayback&&(!payload.session||activePlayback.session===payload.session)){activePlayback.stop();activePlayback=null;}reply({returnValue:true});return;}
+    if(operation==='playbackDisconnect'){if(activePlayback&&(!payload.session||activePlayback.session===payload.session)){activePlayback.stop();activePlayback=null;playback.disconnect();}else if(!activePlayback){playback.disconnect();}reply({returnValue:true});return;}
     if(operation==='playbackStatus'){reply(activePlayback?activePlayback.stop.status():{returnValue:false,errorText:'No active playback'});return;}
     if(operation==='playbackStart'){if(activePlayback){activePlayback.stop();activePlayback=null;}if(activeWarm&&activeWarm.stop){activeWarm.stop();activeWarm=null;}try{var handle=playback(payload,reply);activePlayback={session:payload.session,stop:handle};}catch(e){reply({returnValue:false,errorText:'Playback initialization failed'});}return;}
     if(operation==='warmStop'){if(activeWarm&&activeWarm.stop){activeWarm.stop();}activeWarm=null;reply({returnValue:true});return;}

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.1
+
+- Reuse an authenticated HTSP playback socket across channel switches; allocate unique subscription IDs and send unsubscribe on stream release. Keep a 30-second bounded idle lease, close on explicit stop/suspend or connection change.
+- Log new/reused playback session and subscription ID. Keep the existing remuxer and HTTP fallback unchanged. Prewarming remains a later milestone.
+
 ## 0.11.0
 
 - Experimental HTSP live playback via a loopback-only tokenized HTTP MPEG-TS remuxer. Supports a single H.264/MPEG-2 video and MP2/ADTS AAC audio pair; direct HTTP remains default and fallback.
