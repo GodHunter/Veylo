@@ -10,7 +10,7 @@ service.register('probe',function(message){
     if(operation==='syncStart'){
         if(activeSync){reply({returnValue:false,errorText:'Synchronization already running'});return;}
         var state={stop:null,latest:null};activeSync=state;
-        try{state.stop=sync(payload,function(result){state.latest=result;if(result.closed){if(activeSync===state){activeSync=null;}reply({returnValue:false,errorText:result.errorText||'Synchronization stopped'});}else{reply(result);}});}catch(e){activeSync=null;reply({returnValue:false,errorText:'Synchronization failed'});}return;
+        try{state.stop=sync(payload,function(result){state.latest=result;if(result.closed){if(activeSync===state){activeSync=null;}reply({returnValue:false,stage:result.stage,errorText:result.errorText||'Synchronization stopped'});}else{reply(result);}});}catch(e){activeSync=null;reply({returnValue:false,errorText:'Synchronization failed'});}return;
     }
     if(operation==='syncStatus'){var current=activeSync?(activeSync.latest||{returnValue:true,stage:'Synchronizing',initial:false}):{returnValue:false,errorText:'No active synchronization'};var copy={};Object.keys(current).forEach(function(k){copy[k]=current[k];});reply(copy);return;}
     if(operation==='syncStop'){if(activeSync&&activeSync.stop){activeSync.stop();}activeSync=null;reply({returnValue:true});return;}

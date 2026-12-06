@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.7
+
+- Do not interpret asynchronous HTSP metadata error fields (e.g. DVR entry errors) as RPC failures.
+- Report failed RPC stage, sequence and server error text in sync diagnostics. HTTP playback unchanged.
+
 ## 0.9.6
 
 - Align programme artwork to the top in Discover, recording library and programme details while keeping horizontal centering and legacy Chromium fallback.
