@@ -1,19 +1,8 @@
 # Changelog
 
-## 0.11.8
+## 0.11.9
 
-- Split capture export into immediate Luna acknowledgement and polled status; retain pending PalmServiceBridge instances independently of concurrent metadata requests.
-- Report HTTP export stage and socket errors, disable HTTP agent for one-shot export, log receiver TCP and HTTP arrivals.
-
-## 0.11.7
-
-- Explicit one-shot diagnostic capture export to a local PC receiver. No TV listener, private IPv4 only, six-digit one-use receiver code, 15-second send timeout; capture remains in RAM until explicitly cleared.
-- Add Node.js receiver tool restricted to the specified TV address, capped at 8 MiB, exits after one successful transfer or five minutes. Correct outdated HTSP playback hint.
-
-## 0.11.6
-
-- Opt-in bounded capture of the next actual HTSP startup output, including promoted MPEG-TS bytes, for up to 8 seconds or 8 MiB. Stored in service RAM only, private Luna chunk export and explicit clear. No additional network listener or playback changes.
-- Web Inspector export helper and capture controls in HTSP diagnostics.
+- Restore the tested 0.11.5 playback and Luna service implementation; remove experimental stream capture and export changes from 0.11.6–0.11.8. Pause further playback performance experiments.
 
 ## 0.11.5
 

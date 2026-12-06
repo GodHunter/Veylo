@@ -1,15 +1,8 @@
 'use strict';
 var Service=require('webos-service'),probe=require('./probe'),sync=require('./sync'),service=new Service('com.veylo.tv.htsp'),busy=false,activeSync=null,activeWarm=null,warm=require('./warm'),playback=require('./playback'),activePlayback=null;
-var captureExport={returnValue:true,state:'idle',finished:true};
 service.register('probe',function(message){
     var payload=message.payload||{},operation=payload.operation||'probe',replied=false;
     function reply(result){if(replied){return;}replied=true;result.serviceVersion=require('./package.json').version;result.operation=operation;message.respond(result);}
-    if(operation==='captureSend'){if(!captureExport.finished){reply({returnValue:false,errorText:'Export already running'});return;}captureExport={returnValue:true,state:'sending',finished:false};reply({returnValue:true,state:'accepted'});setTimeout(function(){try{playback.captureSend(payload,function(r){captureExport=r;captureExport.finished=true;});}catch(e){captureExport={returnValue:false,finished:true,errorText:'Export exception: '+String(e.message||e)};}},0);return;}
-    if(operation==='captureSendStatus'){var status={};Object.keys(captureExport).forEach(function(k){status[k]=captureExport[k];});if(!status.finished){status.stage=playback.captureSendStage();}reply(status);return;}
-    if(operation==='captureArm'){reply(playback.captureArm());return;}
-    if(operation==='captureStatus'){reply(playback.captureStatus());return;}
-    if(operation==='captureRead'){reply(playback.captureRead(payload));return;}
-    if(operation==='captureClear'){reply(playback.captureClear());return;}
     if(operation==='playbackWarmStart'){playback.warmStart(payload,reply);return;}
     if(operation==='playbackWarmStop'){playback.warmStop();reply({returnValue:true});return;}
     if(operation==='playbackStop'){if(activePlayback&&(!payload.session||activePlayback.session===payload.session)){activePlayback.stop();activePlayback=null;}reply({returnValue:true});return;}
