@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.9
+
+- Add off, on-demand and always-active timeshift settings with migration from previous checkbox. On-demand runs ordinary HTSP until first pause, then retunes same channel with timeshift and queues pause. Explicit Live TV action releases on-demand buffer by retuning without timeshift; switching channels also releases it. Existing always-active users retain their preference.
+- On-demand retune introduces a short interruption; no historical buffer exists before activation. Requires device validation.
+
 ## 0.13.8
 
 - Replace unsupported Live TV glyph with inline SVG skip-to-live icon; preserve icon across OSD refreshes and theme changes. No change to timeshift buffering policy.
