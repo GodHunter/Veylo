@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.0
+
+- Separate scheduled and active DVR tabs using TVHeadend schedule state, with filtered pagination.
+- Refresh upcoming/active tabs every 15 seconds while tab focus is idle, without interrupting card or dialog navigation.
+- Reconcile recording badges with successful server snapshots, including empty snapshots; exact channel/title/time fallback for entries without an EPG event ID.
+- Preserve existing timer, padding, library, recording playback and live playback implementations.
+
 ## 0.11.9
 
 - Restore the tested 0.11.5 playback and Luna service implementation; remove experimental stream capture and export changes from 0.11.6–0.11.8. Pause further playback performance experiments.
