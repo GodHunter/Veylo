@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.0
+
+- Rework channel EPG detail into large programme hero, artwork with existing channel fallback, compact horizontal 24-hour schedule, live progress and prominent watch/record/series/alternative/options controls.
+- Remote left/right selects programmes or actions; up/down switches focus rows. Reuse existing recording confirmation, metadata and alternative-airing flows. No playback engine changes.
+
 ## 0.13.9
 
 - Add off, on-demand and always-active timeshift settings with migration from previous checkbox. On-demand runs ordinary HTSP until first pause, then retunes same channel with timeshift and queues pause. Explicit Live TV action releases on-demand buffer by retuning without timeshift; switching channels also releases it. Existing always-active users retain their preference.
