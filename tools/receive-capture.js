@@ -8,6 +8,7 @@ var code=('000000'+(crypto.randomBytes(4).readUInt32BE(0)%1000000)).slice(-6),bu
 function close(){clearTimeout(timer);server.close();}
 server=http.createServer(function(req,res){
 var remote=(req.socket.remoteAddress||'').replace(/^::ffff:/,'');
+console.log('HTTP request from '+remote+' · '+req.method+' · '+String(req.headers['content-length']||0)+' bytes');
 function deny(status){res.writeHead(status,{'Connection':'close'});res.end();}
 if(remote!==tv||req.method!=='POST'||req.url!=='/capture/'+code){deny(403);return;}
 if(busy||complete){deny(409);return;}
@@ -18,5 +19,6 @@ req.on('data',function(b){bytes+=b.length;if(bytes>len||bytes>limit){cleanup();r
 req.on('aborted',cleanup);req.on('error',cleanup);req.on('close',function(){if(!req.complete){cleanup();}});
 req.on('end',function(){if(ended){return;}cleanup();if(bytes!==len){deny(400);return;}var data=Buffer.concat(chunks,bytes);for(var i=0;i<data.length;i+=188){if(data[i]!==0x47){deny(422);return;}}var filename=path.resolve('veylo-htsp-'+new Date().toISOString().replace(/[:.]/g,'-')+'.ts');try{fs.writeFileSync(filename,data,{flag:'wx'});}catch(e){console.error('Write failed:',e.message);deny(500);return;}complete=true;res.writeHead(201,{'Connection':'close'});res.end('Saved');console.log('Saved '+bytes+' bytes: '+filename);close();});
 });
+server.on('connection',function(socket){console.log('TCP connection from '+socket.remoteAddress);});
 server.on('error',function(e){console.error(e.message);process.exitCode=1;clearTimeout(timer);});
 server.listen(port,host,function(){console.log('Veylo capture receiver');console.log('PC IPv4: '+host+' | TV IPv4: '+tv+' | port: '+port);console.log('Receiver code: '+code);console.log('One capture only; expires in 5 minutes.');timer=setTimeout(function(){console.log('Receiver expired');close();},300000);});

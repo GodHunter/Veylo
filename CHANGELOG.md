@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.8
+
+- Split capture export into immediate Luna acknowledgement and polled status; retain pending PalmServiceBridge instances independently of concurrent metadata requests.
+- Report HTTP export stage and socket errors, disable HTTP agent for one-shot export, log receiver TCP and HTTP arrivals.
+
 ## 0.11.7
 
 - Explicit one-shot diagnostic capture export to a local PC receiver. No TV listener, private IPv4 only, six-digit one-use receiver code, 15-second send timeout; capture remains in RAM until explicitly cleared.
