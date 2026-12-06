@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.4
+
+- Replace media-clock stall inference with native waiting/playing event measurement, split by actual warm/cold promotion; report media clock progress separately.
+- Optional experimental warm-buffer pacing (off by default), approximately 2.5 times estimated buffered data rate, bounded FIFO with backpressure and automatic return to live output. Keep existing cold path and startup mapping behavior.
+
 ## 0.11.3
 
 - Retain up to two GOPs in the existing 4 MiB prewarm budget, preserve continuous mux timestamps and continuity counters, repeat tables/PCR at keyframes. Prefer the previous GOP when the newest is younger than 350 ms, subject to the 2.5-second age limit.
