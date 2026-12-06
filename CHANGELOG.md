@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.1
+
+- Bypass browser caching for DVR reads; hide confirmed stopped/cancelled/deleted entries from stale server results for 60 seconds and update local list after mutation.
+- Open active recordings by default when known, rename scheduled tab, and replace EPG recording underline with red record dot before title.
+- Preserve live playback and Luna implementation.
+
 ## 0.12.0
 
 - Separate scheduled and active DVR tabs using TVHeadend schedule state, with filtered pagination.

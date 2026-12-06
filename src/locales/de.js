@@ -102,7 +102,7 @@ window.VeyloLocales.de={
   "reconnecting": "Erneuter Verbindungsversuch ({attempt}/3)…",
   "reconnectFailed": "Wiederverbindung fehlgeschlagen",
   "recordings": "Aufnahmen",
-  "scheduled": "Geplant / laufend",
+  "scheduled": "Geplant",
   "completedRecordings": "Abgeschlossene Aufnahmen",
   "seriesRules": "Serienregeln",
   "dvrHint": "Links/Rechts Kategorie · Hoch/Runter Auswahl · OK Aktionen · Zurück",

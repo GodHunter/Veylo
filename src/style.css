@@ -331,7 +331,7 @@ body.light .channelRow:focus .recordingMarked{color:#ffb5b9!important}
 .timelineEvent.airing{background:#21444a}
 .timelineEvent.chosen,.timelineRow.selected .timelineChannel{background:#75e0ca;border:2px solid #75e0ca;color:#071821}
 .timelineEvent.chosen .guideCellTime{color:#233b43}
-.timelineEvent.guideRecording{border-bottom:3px solid #ee6269}
+.guideRecordIcon{display:inline-block;color:#ee6269;font-size:2.1vh;line-height:1;margin-right:.45vw;vertical-align:baseline}body.light .guideRecordIcon{color:#b72c38}.timelineEvent.chosen .guideRecordIcon{color:#b72c38}
 .nowLine{width:2px;background:#75e0ca;opacity:.85}
 .guideHint{font-size:2vh;color:#aec0cb;border-top:1px solid #36515c;padding-top:1vh}
 #actionPanel .programmeDetail{left:3vw;top:3vh;width:94vw;height:94vh;max-height:94vh;overflow:hidden;padding:2.5vh 2.2vw;background:#071821;border:1px solid #41616c;border-top:4px solid #75e0ca}

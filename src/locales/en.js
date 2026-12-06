@@ -102,7 +102,7 @@ window.VeyloLocales.en={
   "reconnecting": "Reconnecting ({attempt}/3)…",
   "reconnectFailed": "Reconnection failed",
   "recordings": "Recordings",
-  "scheduled": "Scheduled / running",
+  "scheduled": "Scheduled",
   "completedRecordings": "Completed recordings",
   "seriesRules": "Series rules",
   "dvrHint": "Left/Right Category · Up/Down Select · OK Actions · Back",
