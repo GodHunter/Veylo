@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.7
+
+- Merge programme progress and timeshift buffer into one common time-axis bar. Teal elapsed programme, amber available buffer, playback marker and live edge. Extend axis to include buffered previous programmes if necessary; keep compact status text and existing seek controls.
+- Remove separate timeshift bar. No functional changes to HTSP service.
+
 ## 0.13.6
 
 - Separate real server-backed timeshift range from EPG programme progress, with buffer duration, playback marker, live edge, pause/delay state and explicit unknown state while waiting for status. Poll only while OSD visible.
