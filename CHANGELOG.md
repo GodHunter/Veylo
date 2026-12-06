@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.7
+
+- Explicit one-shot diagnostic capture export to a local PC receiver. No TV listener, private IPv4 only, six-digit one-use receiver code, 15-second send timeout; capture remains in RAM until explicitly cleared.
+- Add Node.js receiver tool restricted to the specified TV address, capped at 8 MiB, exits after one successful transfer or five minutes. Correct outdated HTSP playback hint.
+
 ## 0.11.6
 
 - Opt-in bounded capture of the next actual HTSP startup output, including promoted MPEG-TS bytes, for up to 8 seconds or 8 MiB. Stored in service RAM only, private Luna chunk export and explicit clear. No additional network listener or playback changes.
