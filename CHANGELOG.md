@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.6
+
+- Opt-in bounded capture of the next actual HTSP startup output, including promoted MPEG-TS bytes, for up to 8 seconds or 8 MiB. Stored in service RAM only, private Luna chunk export and explicit clear. No additional network listener or playback changes.
+- Web Inspector export helper and capture controls in HTSP diagnostics.
+
 ## 0.11.5
 
 - Optional experimental MPEG-TS decoder clock lead (700 ms vs baseline 100 ms; initial timestamp offset 2 s vs 1 s). Preserve packet ordering and A/V relative timestamps. Reject promotion across clock modes.

@@ -3,6 +3,10 @@ var Service=require('webos-service'),probe=require('./probe'),sync=require('./sy
 service.register('probe',function(message){
     var payload=message.payload||{},operation=payload.operation||'probe',replied=false;
     function reply(result){if(replied){return;}replied=true;result.serviceVersion=require('./package.json').version;result.operation=operation;message.respond(result);}
+    if(operation==='captureArm'){reply(playback.captureArm());return;}
+    if(operation==='captureStatus'){reply(playback.captureStatus());return;}
+    if(operation==='captureRead'){reply(playback.captureRead(payload));return;}
+    if(operation==='captureClear'){reply(playback.captureClear());return;}
     if(operation==='playbackWarmStart'){playback.warmStart(payload,reply);return;}
     if(operation==='playbackWarmStop'){playback.warmStop();reply({returnValue:true});return;}
     if(operation==='playbackStop'){if(activePlayback&&(!payload.session||activePlayback.session===payload.session)){activePlayback.stop();activePlayback=null;}reply({returnValue:true});return;}
