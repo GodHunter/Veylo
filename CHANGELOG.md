@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.0
+
+- Opt-in experimental server-side HTSP timeshift pause/resume, with explicit subscription negotiation, asynchronous speed confirmation and pause-aware stream watchdog. No signed seeks or live-edge jumps yet.
+- Disable prewarm promotion/pacing for timeshift subscriptions; normal live mode remains default. Add media keys and playback menu controls.
+
 ## 0.12.2
 
 - Clear the recording hero unconditionally on empty lists and category reloads; prevent stale hero reuse when the selected index is -1.
