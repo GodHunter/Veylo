@@ -1,3 +1,9 @@
+## 0.15.18 – Timeshift transport diagnostics
+
+- Request a 2 MB HTSP server queue for Timeshift subscriptions only (previously default 500 KB).
+- Expose TVHeadend queueStatus frame drops, queue peak, local backpressure and remux timestamp diagnostics in stream information.
+- Leave video timestamp generation and DVB scheduling unchanged pending real-device measurements.
+
 ## 0.15.17 – Seamless DVB subtitle visibility
 
 - Prepare one preferred DVB track (German or first available as fallback) even when subtitles are hidden.
