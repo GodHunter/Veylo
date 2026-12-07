@@ -1,3 +1,10 @@
+## 0.99.1 – Veylo 1.0 Release Candidate 1
+
+- Add a dedicated, always visible Support settings page with GitHub repository and issue links, version and privacy guidance in German and English.
+- Launch the TV browser on request; retain a readable URL if launch fails.
+- Add five synthetic HTSP codec, MPEG-TS and DVB decoder regression tests to Windows and GitHub builds.
+- Use a numeric pre-release package version below 1.0.0 for webOS; stable release and hardware validation remain pending.
+
 ## 0.19.0 – Release preparation
 
 - Replace the prototype README and testing instructions with current installation, configuration, architecture and release validation documentation.
