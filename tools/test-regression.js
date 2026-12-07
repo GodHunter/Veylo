@@ -1,0 +1,38 @@
+'use strict';
+var assert=require('assert'),codec=require('../service/codec'),Mux=require('../service/tsmux'),Decoder=require('../service/dvbsub');
+var count=0;
+function test(name,fn){fn();count++;console.log('[OK] '+name);}
+test('HTSP round trip and fragmented frames',function(){
+ var payload={method:'subscribe',seq:42,zero:0,negative:-90000,raw:Buffer.from([0,255]),label:'Grüße'},messages=[],read=codec.reader(function(m){messages.push(m);}),encoded=codec.encode(payload);
+ for(var i=0;i<encoded.length;i++){read(encoded.slice(i,i+1));}
+ read(Buffer.concat([encoded,encoded]));
+ assert.strictEqual(messages.length,3);Object.keys(payload).forEach(function(k){assert.deepStrictEqual(messages[0][k],payload[k]);});
+});
+test('HTSP malformed lengths rejected',function(){
+ assert.throws(function(){codec.reader(function(){})(Buffer.from([0,16,0,1]));},/limit/);
+ assert.throws(function(){codec.decode(Buffer.from([3,1,0,0,0,9,65]),false,0);},/length/);
+});
+test('MPEG-TS waits for keyframe and emits PAT, PMT and media',function(){
+ var chunks=[],mux=new Mux([{index:1,type:'MPEG2VIDEO'},{index:2,type:'MPEG2AUDIO',language:'eng'},{index:3,type:'AC3',language:'deu'}],function(b){chunks.push(b);},false,{language:'de'});
+ assert.strictEqual(mux.audio.index,3);
+ mux.push({stream:1,frametype:'P',dts:0,pts:0,payload:Buffer.alloc(500,1)});assert.strictEqual(chunks.length,0);
+ mux.push({stream:1,frametype:'I',dts:3600,pts:3600,payload:Buffer.alloc(500,1)});
+ mux.push({stream:3,dts:3600,pts:3600,payload:Buffer.alloc(40,2)});
+ var data=Buffer.concat(chunks),pids={},last={};
+ assert.strictEqual(data.length%188,0);
+ for(var i=0;i<data.length;i+=188){assert.strictEqual(data[i],0x47);var pid=((data[i+1]&31)<<8)|data[i+2],cc=data[i+3]&15;pids[pid]=true;if(last[pid]!==undefined){assert.strictEqual(cc,(last[pid]+1)&15);}last[pid]=cc;}
+ [0,4096,256,257].forEach(function(pid){assert(pids[pid]);});
+});
+function segment(type,page,bytes){return Buffer.concat([Buffer.from([15,type,page>>8,page&255,bytes.length>>8,bytes.length&255]),Buffer.from(bytes)]);}
+test('DVB empty display sets retain PTS and bounded queue',function(){
+ var d=new Decoder({composition:1,ancillary:2});
+ for(var i=0;i<20;i++){d.feed(Buffer.concat([segment(16,1,[5,0]),segment(128,1,[])]),i*90000);}
+ assert.strictEqual(d.stats.errors,0);assert.strictEqual(d.frames.length,12);assert.strictEqual(d.frame.pts,19*90000);assert.strictEqual(d.frame.regions.length,0);
+});
+test('DVB region fill and malformed segment handling',function(){
+ var d=new Decoder({composition:1,ancillary:2});
+ d.feed(Buffer.concat([segment(16,1,[5,0,1,0,0,0,0,0]),segment(17,1,[1,8,0,2,0,2,12,0,1,0]),segment(128,1,[])]),90000);
+ assert.strictEqual(d.stats.errors,0);assert.strictEqual(d.frame.regions.length,1);assert.deepStrictEqual(Buffer.from(d.frame.regions[0].pixels,'base64'),Buffer.from([1,1,1,1]));
+ d.feed(Buffer.from([15,17,0,1,0,20,1]),0);assert.strictEqual(d.stats.errors,1);
+});
+console.log(count+' regression tests passed');
