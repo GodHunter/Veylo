@@ -1,3 +1,10 @@
+## 0.15.17 – Seamless DVB subtitle visibility
+
+- Prepare one preferred DVB track (German or first available as fallback) even when subtitles are hidden.
+- Toggle canvas visibility without restarting the HTSP stream or Timeshift buffer; preserve decoder and playback clock.
+- Other subtitle tracks may still require a retune. Hidden decoding continues; performance requires TV validation.
+- Timeshift video artifacts remain a separate investigation.
+
 ## 0.15.16 – DVB renderer resource optimization
 
 - Stop snapshot requests when the service confirms subtitles are disabled or Timeshift is paused.
