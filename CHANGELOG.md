@@ -1,3 +1,10 @@
+## 0.16.0 – Timeshift subtitle synchronization
+
+- Use player media time for subtitle expiration and clear frames.
+- Reset subtitle timeline on timeshift player reload; reject stale asynchronous replies.
+- Coalesce overdue display sets to the latest due frame.
+- Streaming transport unchanged; hardware validation pending.
+
 ## 0.15.21 – Optional diagnostic tools
 
 - Add a persistent, default-off diagnostics switch in Advanced settings.
