@@ -1,3 +1,8 @@
+## 0.99.4 – Initial connection feedback
+
+- Show a readable localized error on the existing server settings page when the initial channel request fails.
+- Focus Connect for manual retry. Keep successful startup, first-run flow and playback unchanged; no new timers.
+
 ## 0.99.3 – Startup regression isolation
 
 - Restore the RC2 frontend before the initial connection retry and first-run changes to isolate the reported indefinite loading screen.
