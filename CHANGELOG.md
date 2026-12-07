@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.3
+
+- Active live health monitor every three seconds after playback starts; detect consecutive failed HTSP service status checks, lack of HTSP output bytes, or stalled HTTP media clock independently of native error events. Pause/seek/tuning and hidden app excluded.
+- Route native HTSP failures through visible recovery backoff instead of immediate silent retune. Move recovery notice above OSD. Preserve user HTSP preference.
+
 ## 0.14.2
 
 - Recover from HTTP playlist failures, native startup timeouts and stalled playback with bounded exponential retry delays (2, 4, 8, 16, 30 seconds; thereafter 30 seconds) while live playback is requested and auto-reconnect enabled. Preserve channel selection and HTSP preference.
