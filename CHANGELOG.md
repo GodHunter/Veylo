@@ -1,3 +1,10 @@
+## 0.19.0 – Release preparation
+
+- Replace the prototype README and testing instructions with current installation, configuration, architecture and release validation documentation.
+- Align GitHub IPK packaging with the local build: include the HTSP service, check all frontend ES5 sources and service syntax, verify version parity and inspect the resulting package.
+- Document Timeshift storage findings, security constraints and supported deployment workflow.
+- No runtime code removed or changed; no licence selected or public release created.
+
 ## 0.18.0 – Background resource optimization
 
 - Render diagnostic logs and EPG performance statistics only when their UI is needed; retain bounded history.
