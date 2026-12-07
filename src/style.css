@@ -455,10 +455,10 @@ body.light #recoveryNotice.initialRecovery .initialRecoveryDetail,body.light #re
 
 /* OSD: icon-first actions, separated transport and context groups. */
 #osdActions{margin:1vh 0 .5vh;white-space:nowrap;position:relative}
-#osdActions .osdActionGroup{display:inline-block;vertical-align:middle;white-space:nowrap;width:48%;box-sizing:border-box}
-#osdActions .osdContext{border-left:1px solid rgba(174,192,203,.35);padding-left:1.5vw;margin-left:1.5vw}
-#osdActions[data-transport="false"] .osdTransport{display:none}
-#osdActions[data-transport="false"] .osdContext{border-left:0;padding-left:0;margin-left:0}
+#osdActions .osdActionGroup{display:inline-block;vertical-align:middle;white-space:nowrap;width:50%;box-sizing:border-box}
+#osdActions .osdContext{border-left:1px solid rgba(174,192,203,.35);padding-left:1.5vw;text-align:right}
+#osdActions[data-transport="false"] .osdTransport{display:inline-block}
+#osdActions[data-transport="false"] .osdContext{padding-left:1.5vw}
 #osdActions button,body.light #osdActions button{display:inline-block;vertical-align:middle;width:11vw;min-width:0;margin:0 .6vw 0 0;padding:.65vh .5vw .7vh;border:1px solid transparent;border-radius:1vh;background:transparent;color:inherit;text-align:center;font-size:2.35vh;line-height:1.2;box-shadow:none;outline:none}
 #osdActions button svg,#osdActions #osdPause .osdPauseIcon,#osdActions #osdLive .osdLiveIcon{display:block;width:3.5vh;height:3.5vh;margin:0 auto .45vh;vertical-align:middle}
 #osdActions button span{display:block}
@@ -467,3 +467,6 @@ body.light #recoveryNotice.initialRecovery .initialRecoveryDetail,body.light #re
 body.light #osdActions .osdContext{border-color:rgba(64,84,92,.35)}
 body.light #osdActions button:focus{background:rgba(8,125,112,.13);color:#087d70;border-color:transparent;outline:none;box-shadow:inset 0 0 0 2px #087d70}
 body.light #osdActions .osdRecordIcon{color:#b72c38}
+
+#osdActions .osdTransport{text-align:left}
+#osdActions .osdContext button:last-child{margin-right:0}
