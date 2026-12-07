@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.2
+
+- Recover from HTTP playlist failures, native startup timeouts and stalled playback with bounded exponential retry delays (2, 4, 8, 16, 30 seconds; thereafter 30 seconds) while live playback is requested and auto-reconnect enabled. Preserve channel selection and HTSP preference.
+- Show unobtrusive recovery status, clear on playback or cancellation, reset retry count after 30 seconds of stable playback. Do not retry paused timeshift or recordings. Startup timeout 20 seconds for HTTP; existing HTSP startup fallback retained.
+- Recovery after server restart needs real device testing; initial connection failure before channels load is not covered.
+
 ## 0.14.1
 
 - Preserve the user's HTSP preference when native playback or service startup fails. Temporarily fall back to HTTP for the current channel with a 60-second retry cooldown; retry HTSP on next channel, explicit reconnect or next tune after cooldown, without interrupting working HTTP playback.
