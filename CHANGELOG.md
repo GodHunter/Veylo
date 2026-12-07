@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.8
+
+- Experimental DVB indexed bitmap decoder with page, region, CLUT, object and 2/4/8-bit RLE parsing. Diagnostic only: display-set, nonzero pixel, missing object and error counters. No Canvas, RGBA output or timing integration yet. Synthetic tests only.
+
 ## 0.15.7
 
 - Add selected DVB subtitle packet counters, segment framing validation, segment/page IDs, PTS and forwarded counts in playback options. Refresh diagnostics without retuning. No subtitle renderer or playback behavior changes.
