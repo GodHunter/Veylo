@@ -1,3 +1,11 @@
+## 0.18.0 – Background resource optimization
+
+- Render diagnostic logs and EPG performance statistics only when their UI is needed; retain bounded history.
+- Stop metadata prefetch scans at the existing session budget and correctly release cancelled timer handles.
+- Do not start new artwork or TMDB jobs while the app is hidden.
+- Limit periodic EPG DOM updates to visible live overlays and refresh the channel menu on opening.
+- Keep existing cache limits, playback transport and timeshift engine unchanged.
+
 ## 0.17.0 – Remote navigation and UI polish
 
 - Back closes the interactive live OSD before opening the channel menu on a subsequent press.
