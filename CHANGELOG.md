@@ -1,3 +1,10 @@
+## 0.15.19 – Local transport backpressure
+
+- Queue HTTP output locally while the player is blocked; pause HTSP only at 512 KiB and resume below 128 KiB.
+- Bound local pending output at 2 MiB; preserve packet order and invalidate stale drain callbacks on reconnect.
+- Expose local queue peak, HTTP drain duration and socket pause count/duration separately from the requested TVHeadend queue size.
+- Keep subtitle decoding, clocks, and Timeshift server queue settings unchanged for controlled comparison.
+
 ## 0.15.18 – Timeshift transport diagnostics
 
 - Request a 2 MB HTSP server queue for Timeshift subscriptions only (previously default 500 KB).
