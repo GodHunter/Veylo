@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.5
+
+- Preserve HTSP subscription error codes/text and distinguish confirmed no-free-tuner errors from network outages. Retry tuner contention at 15–30 second intervals without switching to HTTP; keep recording priority and never stop recordings automatically.
+- Read service error before releasing native playback session. Display tuner-specific errors in existing recording cards when server supplies matching error text. No predictive recording conflict detection.
+
 ## 0.14.4
 
 - Start HTSP sync before initial live tune and wait up to ten seconds for selected channel mapping, then fall back to HTTP if unavailable. Request mapping immediately when sync starts. Apply same startup sequence after app resume so timeshift can work on first channel.
