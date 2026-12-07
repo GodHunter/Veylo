@@ -449,12 +449,4 @@ body.light #recoveryNotice.initialRecovery{background:#eff3f5;color:#202b35;bord
 body.light #recoveryNotice.initialRecovery .startupBrand{color:#087d70}
 body.light #recoveryNotice.initialRecovery .initialRecoveryDetail,body.light #recoveryNotice.initialRecovery .initialRecoveryHint{color:#40545c}
 
-/* Experimental embedded trailer: preserve YouTube controls and a separate return action. */
-#embeddedTrailer{position:fixed;top:0;left:0;right:0;bottom:0;background:#000;z-index:1000}
-#embeddedTrailer .embeddedTrailerBar{position:absolute;top:0;left:0;right:0;height:8vh;background:#101820;padding:1vh 2vw;box-sizing:border-box}
-#embeddedTrailer .embeddedTrailerBar button{font-size:2.6vh;min-height:5vh}
-#embeddedTrailer iframe{position:absolute;top:8vh;left:0;width:100%;height:92vh;border:0;background:#000}
 
-#embeddedTrailer .embeddedTrailerBar{height:13vh}
-#embeddedTrailer iframe{top:13vh;height:87vh}
-#embeddedTrailer .embeddedTrailerStatus{display:block;color:#aec0cb;font-size:2.1vh;line-height:1.2;margin-top:.5vh;white-space:normal;overflow-wrap:break-word}
