@@ -1,3 +1,9 @@
+## 0.15.13 – DVB subtitle display duration
+
+- Carry normalized 90 kHz subtitle PTS into bitmap snapshots.
+- Delay empty display-set clearing using the PTS interval relative to the preceding displayed bitmap, with bounded fallback duration.
+- Add PTS interval and remaining clear delay diagnostics. This is relative timing, not yet native-player clock synchronization.
+
 ## 0.15.12 – DVB captured bitmap test
 
 - Retain the last non-transparent DVB bitmap in the client per playback session.
