@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.1
+
+- Preserve the user's HTSP preference when native playback or service startup fails. Temporarily fall back to HTTP for the current channel with a 60-second retry cooldown; retry HTSP on next channel, explicit reconnect or next tune after cooldown, without interrupting working HTTP playback.
+- Show temporary fallback in diagnostics and log reason. No automatic changes to persisted playback preferences.
+
 ## 0.14.0
 
 - Rework channel EPG detail into large programme hero, artwork with existing channel fallback, compact horizontal 24-hour schedule, live progress and prominent watch/record/series/alternative/options controls.
