@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.4
+
+- Start HTSP sync before initial live tune and wait up to ten seconds for selected channel mapping, then fall back to HTTP if unavailable. Request mapping immediately when sync starts. Apply same startup sequence after app resume so timeshift can work on first channel.
+- Cancel pending startup on user tune, disconnect or suspend. Release background timers and requests on suspend; restart DVR sync and metadata prefetch on resume. Native screensaver policy unchanged; visibility events from actual device need validation.
+
 ## 0.14.3
 
 - Active live health monitor every three seconds after playback starts; detect consecutive failed HTSP service status checks, lack of HTSP output bytes, or stalled HTTP media clock independently of native error events. Pause/seek/tuning and hidden app excluded.
