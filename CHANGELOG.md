@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.3
+
+- Replace browser confirm for HTSP audio selection with remote-compatible two-step OK confirmation when timeshift is active. Clear pending selection on navigation or closing. Show feedback for already selected tracks. No codec changes; LG validation pending.
+
 ## 0.15.2
 
 - Add DVB AC3 (Dolby Digital) to HTSP audio selection. Emit private data stream type 0x06, AC3 descriptor 0x6a and private_stream_1 PES ID 0xbd. Preserve legacy MPEG/AAC automatic and preferred-language choices when available; AC3-only channels use AC3. No transcoding. E-AC3 and DVB subtitles remain unsupported; real LG decoder compatibility unverified.
