@@ -30,6 +30,9 @@ try {
         if ( $LASTEXITCODE -ne 0 ){ throw "HTSP service syntax validation failed: $script" }
     }
 
+    & node tools/test-regression.js
+    if ( $LASTEXITCODE -ne 0 ){ throw "Regression tests failed" }
+
     # Generate the icon using Windows PowerShell / System.Drawing.
     Add-Type -AssemblyName System.Drawing
     $bitmap = New-Object System.Drawing.Bitmap 80, 80
