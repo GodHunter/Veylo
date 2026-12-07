@@ -1,3 +1,10 @@
+## 0.15.15 – DVB Timeshift pause/resume
+
+- Preserve subtitle session, queue and playback clock on pause.
+- Freeze subtitle expiration while paused and resume relative timers on playback.
+- Identify native stream reconnects with a remux epoch and discard stale subtitle state.
+- Add pause/resume/reset counters. Seek synchronization remains experimental and requires TV testing.
+
 ## 0.15.14 – Experimental player-clock subtitle scheduling
 
 - Express subtitle timestamps relative to first video PTS.
