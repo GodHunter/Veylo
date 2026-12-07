@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.6
+
+- Fix strict ES5 syntax in DVB subtitle menu: replace block-level function declaration with function expression for webOS 3 compatibility.
+
 ## 0.15.5
 
 - Show actual selected HTSP audio language, format and known channel count in OSD; clear on retune, use native audio metadata for HTTP when exposed.
