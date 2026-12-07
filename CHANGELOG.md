@@ -1,3 +1,9 @@
+## 0.15.9 – DVB canvas overlay (experimental)
+
+- HTSP exposes bounded decoded DVB region snapshots.
+- Canvas draws subtitle regions independently of the native video player.
+- Renderer clears expired overlays. Precise PTS and Timeshift synchronization remain future work.
+
 # Changelog
 
 ## 0.15.8
