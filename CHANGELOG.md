@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.9
+
+- Enumerate compatible HTSP MPEG audio/AAC tracks in playback options and select a track by retuning. Warn before discarding active timeshift buffer. Save preferred audio language for future tunes, preserve default first-track behavior and check prewarm preference compatibility.
+- Native HTTP/recording audio and subtitle selection retained. HTSP DVB subtitles and AC3 are not implemented; device validation required.
+
 ## 0.14.8
 
 - Center Loading word independently of animated dots; compensate brand letter spacing.
