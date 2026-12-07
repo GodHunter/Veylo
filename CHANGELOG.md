@@ -1,3 +1,8 @@
+## 0.99.5 – Release candidate cleanup
+
+- Withdraw experimental internal and external YouTube trailers until reliable playback is available. Stop fetching trailer metadata.
+- Schedule single and series recordings immediately on selection, preserving duplicate checks, in-flight protection and padding. Destructive actions still require confirmation.
+
 ## 0.99.5 – Initial connection recovery
 
 - Restore automatic initial connection retry for remembered credentials and transient network failures, including recovery across app visibility changes.
