@@ -13,16 +13,22 @@ jobs:
           node-version: '22'
       - name: Validate JavaScript syntax
         run: |
-          node --check src/app.js
-          npx --yes --package=acorn@8.15.0 acorn --ecma5 --silent src/app.js
+          npm install --prefix tools --ignore-scripts --no-audit --no-fund --no-package-lock
+          node tools/check-es5.js
+          for script in service/*.js; do node --check "$script" || exit 1; done
+          node -e "const a=require('./src/appinfo.json'),s=require('./service/package.json'),m=require('./service/services.json'); if(a.version!==s.version || !m.services[0].commands.some(c=>c.name==='probe')) process.exit(1)"
       - name: Generate application icon
         run: python3 tools/icon.py
       - name: Package
         run: |
           npm install -g @webos-tools/cli
           mkdir -p dist
-          ares-package src -o dist
-          ls -l dist
+          ares-package --no-minify src service -o dist
+          ipk="dist/com.veylo.tv_$(node -p "require('./src/appinfo.json').version")_all.ipk"
+          test -f "$ipk"
+          ares-package --info-detail "$ipk" > package-info.txt
+          cat package-info.txt
+          grep -F 'com.veylo.tv.htsp' package-info.txt
       - uses: actions/upload-artifact@v4
         with:
           name: Veylo-IPK
