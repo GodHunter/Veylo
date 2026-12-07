@@ -1,13 +1,50 @@
-# Playback lab
+# Release validation checklist
 
-Build: install Node.js 20+ and the LG CLI with npm install -g @webos-tools/cli. Run python3 tools/icon.py and ares-package src -o dist (create dist first). Install the IPK with webOS Dev Manager or ares-install -d LG-TV dist/com.veylo.tv_0.1.0_all.ipk.
+Record app version, webOS model/version, TVHeadend version, stream profile, connection type, Timeshift configuration and observed results. Syntax/build checks do not replace device tests.
 
-Use the TVHeadend LAN origin (port 9981). Try a dedicated account with streaming and web interface permissions. The prototype uses Basic auth for API requests and attempts a TVHeadend stream ticket for media playback; TVHeadend version, authentication and CORS may affect these requests. A direct authorized HTTP stream URL is provided as a diagnostic fallback. Do not expose TVHeadend or relax network permissions globally. Passwords are not persisted; the server and username are stored locally. HTTP is unencrypted; use a trusted LAN.
+## Build and installation
 
-1. Connect and verify channel count.
-2. Select Das Erste HD; use profile pass and automatic MIME.
-3. Play for 5 minutes, stop and check subscription release in TVHeadend.
-4. Repeat with MPEG-TS MIME hint, ZDF HD and SD channels. Use the direct URL field for an existing HLS stream if available; this app does not generate HLS.
-5. Capture the on-screen diagnostics, video error code, and server subscription state. The first milestone is native playback, not full EPG/DVR.
+- [ ] Run the local build or GitHub Build IPK workflow.
+- [ ] Verify matching app and service versions and both package IDs.
+- [ ] Install on the TV, launch with remembered login and verify the last channel.
+- [ ] Verify a fresh setup or clean device without remembered settings.
 
-Remote: up/down moves between controls except on selects (native option navigation); right leaves a select; OK activates buttons; Back exits fullscreen or stops. Actual remote behavior, file-origin CORS and native stream playback require hardware verification.
+## Live TV and remote navigation
+
+- [ ] Play HD and SD channels over HTTP and HTSP; verify picture and sound.
+- [ ] Zap repeatedly using CH+/CH-, categories, favourites and numeric entry.
+- [ ] Check prewarming and subscription release without exhausting tuners.
+- [ ] Test OK, Back, arrow keys and scrolling in channel list, OSD, EPG, Discover, recordings and settings.
+- [ ] Verify light/dark theme, German/English, optional diagnostics and readable focus indicators.
+- [ ] Check channel logo fallback and current/next programme information.
+
+## EPG, Discover and recordings
+
+- [ ] Browse the EPG and programme detail view; search programmes and alternative airings.
+- [ ] Create, inspect and cancel a test recording and series rule; check padding.
+- [ ] Play a completed recording, pause, seek and resume from a saved position.
+- [ ] Check TMDB enabled/disabled, missing artwork and manual matching.
+
+## Audio, DVB subtitles and Timeshift
+
+- [ ] Select an alternate audio track and verify preferred language/format fallback.
+- [ ] Toggle DVB subtitles, check timing and verify no unnecessary restart for the prepared track.
+- [ ] With Timeshift enabled, pause 30 seconds, resume, seek backwards/forwards and return to live.
+- [ ] Repeat with DVB subtitles enabled and check picture, sound and subtitle alignment.
+- [ ] Test long pause and buffer limits. Compare RAM-only and mixed/disk-backed storage separately.
+
+## Recovery and endurance
+
+- [ ] Interrupt LAN connectivity briefly and verify reconnect.
+- [ ] Restart TVHeadend during live playback and during a Timeshift pause; verify recovery and lost-buffer notice.
+- [ ] Test unavailable tuner and automatic reconnection disabled.
+- [ ] Suspend/reopen the app and confirm subscriptions are released and live TV restored.
+- [ ] Run several hours with repeated channel changes; check responsiveness, memory if available and server subscriptions.
+
+## Troubleshooting
+
+Enable Settings → Advanced → Show diagnostic tools. Open playback options for stream diagnostics and Settings → Diagnostics for logs and performance statistics. Record TVH queue bytes and B/P/I drops, local queue peak, HTTP drain, socket pauses, clock gaps and subtitle counters as relevant. Requested queue depth is a configuration value, not actual utilization.
+
+For Timeshift-only stutter, test RAM-only storage before modifying client buffer settings. For black screen, compare HTTP and HTSP, check codecs and profile pass, account permissions and server subscriptions. Never publish credentials, stream tickets, API keys or private network details in bug reports.
+
+For development, `ares-inspect --device LG-TV --app com.veylo.tv` can be used if supported by the installed CLI and device. Logs and hardware results should accompany reproducible issues.
