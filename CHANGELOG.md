@@ -1,3 +1,9 @@
+## 0.15.10 – DVB overlay diagnostics
+
+- Fix renderer gating for source-element playback and bind requests to active HTSP session.
+- Add canvas test and transport/pixel diagnostics to playback options.
+- Replace unsupported CSS inset shorthand with explicit positioning for older webOS.
+
 ## 0.15.9 – DVB canvas overlay (experimental)
 
 - HTSP exposes bounded decoded DVB region snapshots.
