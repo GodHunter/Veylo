@@ -428,3 +428,6 @@ body.light #dvrStorage{color:#40545c}body.light .dvrStorageBar{background:#b9c9c
 #osdAudio{display:inline-block;margin-left:1vw;padding:.2vh .6vw;border:1px solid #526b76;color:#aec0cb;font-size:1.9vh;white-space:nowrap}body.light #osdAudio{color:#40545c;border-color:#aabdc2}
 
 #dvbSubtitleCanvas{position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:5;display:none}
+
+/* 0.17: readable playback section hierarchy and stable remote focus. */
+.playbackCard h3{font-weight:bold;border-bottom:1px solid #41616c;padding-bottom:.6vh;margin:2vh 0 1vh}.playbackCard p{line-height:1.35;overflow-wrap:break-word;word-wrap:break-word}.playbackCard button{margin-bottom:.5vh}.playbackCard button:focus{outline:2px solid #75e0ca;outline-offset:-2px}body.light .playbackCard h3{border-bottom-color:#aabdc2}body.light .playbackCard button:focus{outline-color:#087d70}
