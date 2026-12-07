@@ -442,7 +442,7 @@ body.light #dvrStorage{color:#40545c}body.light .dvrStorageBar{background:#b9c9c
 /* Startup recovery: full-screen only before the initial channel list is available. */
 #recoveryNotice.initialRecovery{top:0;right:0;bottom:0;left:0;max-width:none;box-sizing:border-box;border:0;background:#101820;color:#edf2f7;text-align:center;padding:0;pointer-events:none}
 #recoveryNotice.initialRecovery .startupContent{padding:0 7vw}
-#recoveryNotice.initialRecovery h2{font-size:4.6vh;font-weight:600;margin:3vh 0 2vh}
+#recoveryNotice.initialRecovery h2{display:block;white-space:normal;overflow:visible;font-size:4.6vh;font-weight:600;margin:3vh 0 2vh}
 #recoveryNotice.initialRecovery .initialRecoveryDetail{font-size:3.4vh;color:#c5d6dd;margin:0 0 5vh}
 #recoveryNotice.initialRecovery .initialRecoveryHint{font-size:2.6vh;color:#a6bbc5;margin:0}
 body.light #recoveryNotice.initialRecovery{background:#eff3f5;color:#202b35;border:0}
