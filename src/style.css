@@ -451,4 +451,4 @@ body.light #recoveryNotice.initialRecovery .initialRecoveryDetail,body.light #re
 
 
 
-#actionDetailScroll:focus{outline:2px solid #65c9bc;outline-offset:-2px;}
+#actionDetailScroll:focus{outline:none;}
