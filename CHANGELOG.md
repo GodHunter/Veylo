@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.1
+
+- OSD Programme opens current channel detail directly; Back returns to live TV. Regular EPG entry points retain overview navigation.
+- Discover remote focus scrolls its own container using measured card and viewport coordinates rather than mismatched offset parents. Repeat alignment after focus layout; mouse wheel unchanged.
+- Harmonize shared action dialogs and settings choices with dark/light surfaces, accent edges and focus styles. Device validation required.
+
 ## 0.15.0
 
 - Reorganize settings into everyday playback and dedicated advanced settings. Preserve existing control IDs, stored preferences and remote navigation. Add bilingual section headings, grouped controls and sidebar icons for both themes. No playback engine changes.
