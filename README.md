@@ -54,6 +54,10 @@ Run **Actions → Build IPK → Run workflow** and download the Veylo-IPK artifa
 - [Localization](docs/localization.md)
 - [Changelog](CHANGELOG.md)
 
+## Support Veylo
+
+Veylo is free to use. If you enjoy the app and would like to support continued development, you can make a voluntary contribution via the GitHub Sponsor button or [PayPal](https://www.paypal.com/donate/?business=godhunter%40posteo.de&no_recurring=0&currency_code=EUR&item_name=Veylo). Thank you for your support!
+
 ## Privacy and security
 
 Use a dedicated TVHeadend account with only the permissions you need. HTTP and HTSP are intended for a trusted network; do not expose them directly to the internet. Remembered credentials and optional TMDB settings are stored locally without encryption. TMDB metadata retrieval is optional and contacts an external service.
