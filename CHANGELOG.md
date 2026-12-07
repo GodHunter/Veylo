@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.15.4
+
+- Switch HTSP audio tracks with a single OK, including timeshift (retune resets buffer).
+- Persist preferred audio format (automatic, AC3, MPEG/AAC). Manual selection takes precedence, then preferred language, then format; compatible fallback if unavailable. Prewarm inherits format and checks compatibility. Device validation pending.
+
 ## 0.15.3
 
 - Replace browser confirm for HTSP audio selection with remote-compatible two-step OK confirmation when timeshift is active. Clear pending selection on navigation or closing. Show feedback for already selected tracks. No codec changes; LG validation pending.
