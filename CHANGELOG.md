@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.15.5
+
+- Show actual selected HTSP audio language, format and known channel count in OSD; clear on retune, use native audio metadata for HTTP when exposed.
+- Experimental DVB subtitle passthrough: enumerate DVBSUB streams with page IDs, select one stream, signal DVB subtitle descriptor and packetize timed private PES. Preferred German/English or off; manual selection retunes and resets timeshift. Native bitmap rendering on webOS 3 unverified. No teletext subtitles or custom bitmap renderer.
+
 ## 0.15.4
 
 - Switch HTSP audio tracks with a single OK, including timeshift (retune resets buffer).
