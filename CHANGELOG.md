@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.7
+
+- Show branded cold-start splash with existing app icon and animated Loading dots until native playing; hide on settings, recovery, cancellation and suspend. No artificial startup delay.
+- Keep pause button DOM and SVG icon stable across status updates; preserve label while request pending, avoid rebuilding visible OSD on activation, postpone OSD timeout during timeshift command, ignore concurrent status refresh while busy. Pause native player only if not already paused. Existing resume recovery retained. On-demand timeshift still requires initial retune.
+
 ## 0.14.6
 
 - Select a buffered position while paused, with deferred server seek when resuming; the frozen video frame is intentionally unchanged until resume. Explicit Live TV resumes at live edge. Preserve timeshift subscription and reopen local remux after confirmed seek.
