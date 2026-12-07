@@ -1,3 +1,9 @@
+## 0.99.5 – Initial connection recovery
+
+- Restore automatic initial connection retry for remembered credentials and transient network failures, including recovery across app visibility changes.
+- Present initial connection failure and retry countdown in a centered full-screen status view; preserve compact recovery notices during live playback.
+- Retain manual settings access and existing first-run behavior.
+
 ## 0.99.4 – Initial connection feedback
 
 - Show a readable localized error on the existing server settings page when the initial channel request fails.
