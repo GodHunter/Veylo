@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.6
+
+- Select a buffered position while paused, with deferred server seek when resuming; the frozen video frame is intentionally unchanged until resume. Explicit Live TV resumes at live edge. Preserve timeshift subscription and reopen local remux after confirmed seek.
+- Accelerate repeated timeline direction input from 30 seconds to 2 minutes and 5 minutes, clamp paused preview to buffer bounds, accept bounded integer relative seek requests. Suppress expected boundary messages. Requires LG/TVHeadend validation.
+
 ## 0.14.5
 
 - Preserve HTSP subscription error codes/text and distinguish confirmed no-free-tuner errors from network outages. Retry tuner contention at 15–30 second intervals without switching to HTTP; keep recording priority and never stop recordings automatically.
