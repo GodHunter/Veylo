@@ -1,3 +1,9 @@
+## 0.99.3 – Startup regression isolation
+
+- Restore the RC2 frontend before the initial connection retry and first-run changes to isolate the reported indefinite loading screen.
+- Retain support and funding features. Initial connection retry and welcome panel temporarily withdrawn pending device verification.
+- Bump package version to distinguish installed builds.
+
 ## 0.99.2 – Veylo 1.0 Release Candidate 2
 
 - Add a voluntary project support section in settings and README.
