@@ -427,4 +427,4 @@ body.light #dvrStorage{color:#40545c}body.light .dvrStorageBar{background:#b9c9c
 
 #osdAudio{display:inline-block;margin-left:1vw;padding:.2vh .6vw;border:1px solid #526b76;color:#aec0cb;font-size:1.9vh;white-space:nowrap}body.light #osdAudio{color:#40545c;border-color:#aabdc2}
 
-#dvbSubtitleCanvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:5;display:none}
+#dvbSubtitleCanvas{position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:5;display:none}
