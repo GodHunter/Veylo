@@ -1,3 +1,9 @@
+## 0.15.11 – DVB display-set queue
+
+- Retain a bounded sequence of subtitle display-sets instead of only the latest snapshot.
+- Poll at 150 ms and count visible/empty frames, peak pixels and oversized regions.
+- Experimental live preview; PTS synchronization remains open.
+
 ## 0.15.10 – DVB overlay diagnostics
 
 - Fix renderer gating for source-element playback and bind requests to active HTSP session.
