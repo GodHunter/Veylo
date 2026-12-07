@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.8
+
+- Center Loading word independently of animated dots; compensate brand letter spacing.
+- Optimistically update pause/resume label and icon while waiting for server speed acknowledgement; revert on failure. Replace aria-busy on pause button with internal data-pending state, keep opacity and visibility stable, renew OSD timer during command. Native pause behavior unchanged.
+
 ## 0.14.7
 
 - Show branded cold-start splash with existing app icon and animated Loading dots until native playing; hide on settings, recovery, cancellation and suspend. No artificial startup delay.
