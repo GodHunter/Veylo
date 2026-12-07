@@ -1,3 +1,12 @@
+## 0.17.0 – Remote navigation and UI polish
+
+- Back closes the interactive live OSD before opening the channel menu on a subsequent press.
+- Explicit OK handling and correct first/last item navigation when a channel category is empty.
+- Keep focused recording and playback controls visible inside scrolling containers.
+- Guard empty recording/action lists and missing selected buttons.
+- Refine playback section headings and focus styling in both themes.
+- No changes to playback transport or timeshift engine.
+
 ## 0.16.1 – Recovery edge cases
 
 - Detect stopped HTSP player media clock even while incoming data continues.
