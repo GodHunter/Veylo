@@ -1,3 +1,9 @@
+## 0.99.2 – Veylo 1.0 Release Candidate 2
+
+- Add a voluntary project support section in settings and README.
+- Configure GitHub funding links for PayPal with Veylo as the contribution purpose.
+- Keep all app features free and avoid startup prompts or payment integrations.
+
 ## 0.99.1 – Veylo 1.0 Release Candidate 1
 
 - Add a dedicated, always visible Support settings page with GitHub repository and issue links, version and privacy guidance in German and English.
