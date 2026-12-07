@@ -450,3 +450,5 @@ body.light #recoveryNotice.initialRecovery .startupBrand{color:#087d70}
 body.light #recoveryNotice.initialRecovery .initialRecoveryDetail,body.light #recoveryNotice.initialRecovery .initialRecoveryHint{color:#40545c}
 
 
+
+#actionDetailScroll:focus{outline:2px solid #65c9bc;outline-offset:-2px;}
