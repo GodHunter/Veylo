@@ -1,3 +1,10 @@
+## 0.16.1 – Recovery edge cases
+
+- Detect stopped HTSP player media clock even while incoming data continues.
+- Recheck pause/seek state before acting on asynchronous health responses.
+- Recover confirmed lost timeshift sessions via existing reconnect policy and explain that buffered playback was lost.
+- Preserve valid timeshift sessions on ordinary control failures.
+
 ## 0.16.0 – Timeshift subtitle synchronization
 
 - Use player media time for subtitle expiration and clear frames.
