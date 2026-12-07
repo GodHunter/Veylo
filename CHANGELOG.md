@@ -1,3 +1,10 @@
+## 0.15.16 – DVB renderer resource optimization
+
+- Stop snapshot requests when the service confirms subtitles are disabled or Timeshift is paused.
+- Back off idle snapshot requests to 300 ms; keep presentation clock at 150 ms.
+- Reuse the region canvas, cap queued bitmap data at approximately 8 MiB and expose queue/poll diagnostics.
+- Preserve the existing PTS scheduling algorithm.
+
 ## 0.15.15 – DVB Timeshift pause/resume
 
 - Preserve subtitle session, queue and playback clock on pause.
