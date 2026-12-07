@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.7
+
+- Add selected DVB subtitle packet counters, segment framing validation, segment/page IDs, PTS and forwarded counts in playback options. Refresh diagnostics without retuning. No subtitle renderer or playback behavior changes.
+
 ## 0.15.6
 
 - Fix strict ES5 syntax in DVB subtitle menu: replace block-level function declaration with function expression for webOS 3 compatibility.
