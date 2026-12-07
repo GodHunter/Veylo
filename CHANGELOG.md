@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.0
+
+- Reorganize settings into everyday playback and dedicated advanced settings. Preserve existing control IDs, stored preferences and remote navigation. Add bilingual section headings, grouped controls and sidebar icons for both themes. No playback engine changes.
+
 ## 0.14.9
 
 - Enumerate compatible HTSP MPEG audio/AAC tracks in playback options and select a track by retuning. Warn before discarding active timeshift buffer. Save preferred audio language for future tunes, preserve default first-track behavior and check prewarm preference compatibility.
