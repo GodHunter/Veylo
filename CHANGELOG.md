@@ -1,3 +1,9 @@
+## 0.15.20 – Timeshift resume transport
+
+- Coalesce MPEG-TS writes after confirmed pause/resume, up to 12 ms or approximately 32 KiB.
+- Report video arrival and DTS gaps separately and count HTTP write batches.
+- Initial live playback and prewarm paths unchanged.
+
 ## 0.15.19 – Local transport backpressure
 
 - Queue HTTP output locally while the player is blocked; pause HTSP only at 512 KiB and resume below 128 KiB.
