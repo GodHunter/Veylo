@@ -1,3 +1,9 @@
+## 0.15.14 – Experimental player-clock subtitle scheduling
+
+- Express subtitle timestamps relative to first video PTS.
+- Queue subtitle display sets until the HTML video playback clock reaches their presentation time.
+- Add media clock, target and queue diagnostics. Native clock origin on webOS requires validation; Timeshift is not yet validated.
+
 ## 0.15.13 – DVB subtitle display duration
 
 - Carry normalized 90 kHz subtitle PTS into bitmap snapshots.
