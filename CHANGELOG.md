@@ -1,3 +1,9 @@
+## 0.15.12 – DVB captured bitmap test
+
+- Retain the last non-transparent DVB bitmap in the client per playback session.
+- Replay the actual bitmap for ten seconds without live updates; show region coordinates and dimensions in diagnostics.
+- Prevent in-flight responses from interrupting the preview.
+
 ## 0.15.11 – DVB display-set queue
 
 - Retain a bounded sequence of subtitle display-sets instead of only the latest snapshot.
