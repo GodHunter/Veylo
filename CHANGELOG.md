@@ -1,3 +1,10 @@
+## 0.15.21 – Optional diagnostic tools
+
+- Add a persistent, default-off diagnostics switch in Advanced settings.
+- Hide diagnostics tab and advanced playback diagnostics when disabled; retain normal stream information and controls.
+- Exclude hidden diagnostics tab from remote navigation.
+- No changes to streaming or timeshift processing.
+
 ## 0.15.20 – Timeshift resume transport
 
 - Coalesce MPEG-TS writes after confirmed pause/resume, up to 12 ms or approximately 32 KiB.
