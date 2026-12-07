@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.2
+
+- Add DVB AC3 (Dolby Digital) to HTSP audio selection. Emit private data stream type 0x06, AC3 descriptor 0x6a and private_stream_1 PES ID 0xbd. Preserve legacy MPEG/AAC automatic and preferred-language choices when available; AC3-only channels use AC3. No transcoding. E-AC3 and DVB subtitles remain unsupported; real LG decoder compatibility unverified.
+
 ## 0.15.1
 
 - OSD Programme opens current channel detail directly; Back returns to live TV. Regular EPG entry points retain overview navigation.
