@@ -470,3 +470,7 @@ body.light #osdActions .osdRecordIcon{color:#b72c38}
 
 #osdActions .osdTransport{text-align:left}
 #osdActions .osdContext button:last-child{margin-right:0}
+
+/* Discover uses all remaining vertical space, including on the Tonight tab. */
+#discoverPanel #discoverGrid{height:31vh;box-sizing:border-box}
+#discoverPanel .discoverFooter{box-sizing:border-box}
