@@ -474,3 +474,11 @@ body.light #osdActions .osdRecordIcon{color:#b72c38}
 /* Discover uses all remaining vertical space, including on the Tonight tab. */
 #discoverPanel #discoverGrid{height:31vh;box-sizing:border-box}
 #discoverPanel .discoverFooter{box-sizing:border-box}
+
+/* Compact programme metadata; EPG overview remains the primary description. */
+.tmdbHeader{font-size:2.35vh;line-height:1.55;color:#aec0cb;margin:.6vh 0 1.4vh}
+.tmdbHeader span{display:inline;white-space:normal}
+.tmdbHeader span+span:before{content:' · ';color:#8296a0;margin:0 .25vw}
+.tmdbHeader .tmdbRating{color:#efc56e;font-weight:bold}
+body.light .tmdbHeader{color:#40545c}
+body.light .tmdbHeader .tmdbRating{color:#956216}
