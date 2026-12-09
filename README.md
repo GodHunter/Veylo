@@ -82,4 +82,8 @@ Veylo is free to use. If you enjoy the app and would like to support continued d
 
 Use a dedicated TVHeadend account with only the permissions you need. HTTP and HTSP are intended for a trusted network; do not expose them directly to the internet. Remembered credentials and optional TMDB settings are stored locally without encryption. TMDB metadata retrieval is optional and contacts an external service.
 
-Veylo is independent of LG, TVHeadend and TMDB. No open-source licence has yet been selected; repository access or publication alone does not grant redistribution rights.
+Veylo is independent of LG, TVHeadend and TMDB.
+
+## License
+
+Veylo's original project code is licensed under the [GNU General Public License, version 3 only (GPL-3.0-only)](LICENSE). Copyright © 2026 Veylo contributors. Third-party components retain their own terms; see [third-party notices](docs/third-party.md). Corresponding source and build scripts for distributed releases are available from the matching Git tag. Veylo is provided without warranty.
