@@ -86,9 +86,18 @@ try {
     if ( !(Test-Path -LiteralPath $shaFile -PathType Leaf) -or (Get-Content -LiteralPath $shaFile -Raw).Trim() -ne $shaLine ){ throw "SHA256 creation failed" }
     Write-Host "SHA256 file: $shaFile" -ForegroundColor Green
     Write-Host "Checking package contents..."
-    $packageInfo = & ares-package --info-detail $ipk 2>&1
-    if ( $LASTEXITCODE -ne 0 ){ throw "IPK inspection failed" }
+    # Native tools may write non-fatal warnings to stderr. In Windows PowerShell
+    # 5.1, merging stderr with stdout under ErrorActionPreference Stop can throw.
+    $previousErrorPreference = $ErrorActionPreference
+    try {
+        $ErrorActionPreference = "Continue"
+        $packageInfo = & ares-package --info-detail $ipk 2>&1
+        $packageExitCode = $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $previousErrorPreference
+    }
     $packageInfo | Write-Host
+    if ( $packageExitCode -ne 0 ){ throw "IPK inspection failed (exit code $packageExitCode)" }
     if ( ($packageInfo | Out-String) -notmatch 'com\.veylo\.tv\.htsp' ){ throw "HTSP service missing from IPK" }
 
     if ( !(Test-Path -LiteralPath $shaFile -PathType Leaf) ){ throw "SHA256 file missing" }
