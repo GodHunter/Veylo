@@ -1,3 +1,9 @@
+## 0.99.18 – Safe application exit and service syntax validation
+
+- Restore the exit action using existing HTSP operations only, with bounded sequential cleanup and no new service handlers.
+- Validate application and first-party service JavaScript using strict ES5 parsing before packaging.
+- Keep the proven updater unchanged; automatic update relaunch remains disabled.
+
 ## 0.99.17 – HTSP service recovery
 
 - Restore the known working 0.99.14 application and service implementation, retaining the current build and TLS trust store.
