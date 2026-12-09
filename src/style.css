@@ -433,6 +433,7 @@ body.light #dvrStorage{color:#40545c}body.light .dvrStorageBar{background:#b9c9c
 .playbackCard h3{font-weight:bold;border-bottom:1px solid #41616c;padding-bottom:.6vh;margin:2vh 0 1vh}.playbackCard p{line-height:1.35;overflow-wrap:break-word;word-wrap:break-word}.playbackCard button{margin-bottom:.5vh}.playbackCard button:focus{outline:2px solid #75e0ca;outline-offset:-2px}body.light .playbackCard h3{border-bottom-color:#aabdc2}body.light .playbackCard button:focus{outline-color:#087d70}
 
 /* Support settings */
+#settingsPanel #tabUpdate::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2375e0ca%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%207v5h-5M4%2017v-5h5%22%2F%3E%3Cpath%20d%3D%22M5.5%208a7%207%200%200%201%2011.6-2L20%209M4%2015l2.9%203A7%207%200%200%200%2018.5%2016%22%2F%3E%3C%2Fsvg%3E")}
 #settingsPanel #tabSupport::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%2375e0ca'%20stroke-width='1.7'%3E%3Ccircle%20cx='12'%20cy='12'%20r='9'/%3E%3Cpath%20d='M9%209a3%203%200%201%201%204%203c-1%201-1%202-1%203M12%2018h.1'/%3E%3C/svg%3E")}
 #pageSupport .supportUrl{font-size:2.6vh;word-wrap:break-word;color:#75e0ca}body.light #pageSupport .supportUrl{color:#087d70}#pageSupport #supportVersion{font-weight:bold}
 
