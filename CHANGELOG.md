@@ -1,3 +1,10 @@
+## 0.99.46 – Native media clock capability probe
+
+- Inspect native text tracks and video frame callback availability on the device.
+- Add an optional hidden metadata cue probe to measure native cue dispatch relative to HTML media time. No transport modification or subtitle offset.
+- Reset the probe on timeline changes; retain existing DVB rendering and Timeshift behavior.
+- A synthetic cue only verifies the browser cue scheduler, not in-band MPEG-TS metadata support or actual video presentation time.
+
 ## 0.99.45 – Subtitle timeline investigation and queue safeguards
 
 - Expose native player current time, seekable/buffered ranges, decoded frame count and mux timestamp origin for device-side comparison.
