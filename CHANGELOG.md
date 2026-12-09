@@ -1,3 +1,7 @@
+## 0.99.23 – Fullscreen update countdown test
+
+- Version-only test release for the verified-package fullscreen notice and installation countdown introduced in 0.99.22.
+
 ## 0.99.22 – Fullscreen update installation notice
 
 - Show a fullscreen verified-package notice with a 5-to-0 countdown before requesting installation.
