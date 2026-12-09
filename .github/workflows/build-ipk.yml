@@ -1,8 +1,10 @@
 name: Build IPK
 on:
   workflow_dispatch:
+  release:
+    types: [published]
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,8 +32,20 @@ jobs:
           ares-package --info-detail "$ipk" > package-info.txt
           cat package-info.txt
           grep -F 'com.veylo.tv.htsp' package-info.txt
+          (cd dist && sha256sum "$(basename "$ipk")" > "$(basename "$ipk").sha256")
       - uses: actions/upload-artifact@v4
         with:
           name: Veylo-IPK
-          path: dist/*.ipk
+          path: |
+            dist/*.ipk
+            dist/*.sha256
           if-no-files-found: error
+      - name: Publish release assets
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          version="$(node -p "require('./src/appinfo.json').version")"
+          test "$RELEASE_TAG" = "v$version"
+          gh release upload "$RELEASE_TAG" dist/*.ipk dist/*.sha256 --repo "$GITHUB_REPOSITORY"
