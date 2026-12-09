@@ -5,8 +5,6 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
-  release:
-    types: [published]
 permissions:
   contents: read
 jobs:
@@ -14,10 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
+          package-manager-cache: false
       - name: Validate JavaScript syntax
         run: |
           npm install --prefix tools --ignore-scripts --no-audit --no-fund --no-package-lock
@@ -40,46 +39,10 @@ jobs:
           cat package-info.txt
           grep -F 'com.veylo.tv.htsp' package-info.txt
           (cd dist && sha256sum "$(basename "$ipk")" > "$(basename "$ipk").sha256")
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: Veylo-IPK
           path: |
             dist/*.ipk
             dist/*.sha256
           if-no-files-found: error
-  publish:
-    if: github.event_name == 'release'
-    needs: build
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: Veylo-IPK
-          path: dist
-      - name: Publish release assets
-        env:
-          GH_TOKEN: ${{ github.token }}
-          RELEASE_TAG: ${{ github.event.release.tag_name }}
-        run: |
-          version="$(node -p "require('./src/appinfo.json').version")"
-          test "$RELEASE_TAG" = "v$version"
-          (cd dist && sha256sum --check "com.veylo.tv_${version}_all.ipk.sha256")
-          ipk="com.veylo.tv_${version}_all.ipk"
-          assets="$(gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')"
-          count=0
-          if grep -Fxq "$ipk" <<< "$assets"; then count=$((count+1)); fi
-          if grep -Fxq "$ipk.sha256" <<< "$assets"; then count=$((count+1)); fi
-          if [ "$count" -eq 2 ]; then
-            mkdir -p published
-            gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$ipk" --pattern "$ipk.sha256" --dir published
-            (cd published && sha256sum --check "$ipk.sha256")
-          elif [ "$count" -eq 0 ]; then
-            gh release upload "$RELEASE_TAG" "dist/$ipk" "dist/$ipk.sha256" --repo "$GITHUB_REPOSITORY"
-          else
-            echo "Incomplete existing release assets; resolve manually."
-            exit 1
-          fi
