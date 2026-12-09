@@ -1,3 +1,10 @@
+## 0.99.29 – Channel navigation and LIST key
+
+- Add the confirmed LG LIST key code 1537.
+- Move EPG, Discover, recordings and settings to a fixed four-icon navigation bar above the channel list.
+- Use horizontal arrows for menu navigation when focused on the bar and for categories when focused on channels; move upward from the first channel to the bar and downward back to channels.
+- Remove the temporary setup preview and explicit exit controls from Advanced settings; retain normal lifecycle resource cleanup and the recovery setup wizard.
+
 ## 0.99.28 – Conventional remote support
 
 - Add context-aware physical Play, Pause, Stop, Rewind and Fast-forward handling alongside existing Magic Remote navigation.
