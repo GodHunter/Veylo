@@ -1,3 +1,7 @@
+## 0.99.14 – TLS updater test
+
+- Version-only test release for the bundled CA trust store in 0.99.13.
+
 ## 0.99.13 – Legacy TLS trust store
 
 - Bundle the build-time Node.js Mozilla root certificates for update HTTPS requests, including redirects. Keep TLS verification enabled.
