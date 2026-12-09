@@ -67,4 +67,18 @@ jobs:
           version="$(node -p "require('./src/appinfo.json').version")"
           test "$RELEASE_TAG" = "v$version"
           (cd dist && sha256sum --check "com.veylo.tv_${version}_all.ipk.sha256")
-          gh release upload "$RELEASE_TAG" dist/*.ipk dist/*.sha256 --repo "$GITHUB_REPOSITORY"
+          ipk="com.veylo.tv_${version}_all.ipk"
+          assets="$(gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')"
+          count=0
+          if grep -Fxq "$ipk" <<< "$assets"; then count=$((count+1)); fi
+          if grep -Fxq "$ipk.sha256" <<< "$assets"; then count=$((count+1)); fi
+          if [ "$count" -eq 2 ]; then
+            mkdir -p published
+            gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$ipk" --pattern "$ipk.sha256" --dir published
+            (cd published && sha256sum --check "$ipk.sha256")
+          elif [ "$count" -eq 0 ]; then
+            gh release upload "$RELEASE_TAG" "dist/$ipk" "dist/$ipk.sha256" --repo "$GITHUB_REPOSITORY"
+          else
+            echo "Incomplete existing release assets; resolve manually."
+            exit 1
+          fi
