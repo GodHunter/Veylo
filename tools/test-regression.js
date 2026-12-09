@@ -76,4 +76,11 @@ test('Updater invalid target and probe invalid port rejected',function(){
  probe({host:'localhost',port:'NaN'},function(r){called++;assert.strictEqual(r.returnValue,false);assert.strictEqual(r.errorText,'Invalid HTSP connection settings');});
  assert.strictEqual(called,1);
 });
+test('Remote transport and named key mapping preserves navigation codes',function(){
+ var source=require('fs').readFileSync(require('path').join(__dirname,'../src/app.js'),'utf8'),vm=require('vm'),context={};
+ var line=source.split('\n').filter(function(s){return s.indexOf('function remoteAction(')===0;})[0];assert(line);vm.runInNewContext(line,context);
+ [[415,'play'],[19,'pause'],[413,'stop'],[412,'rewind'],[417,'forward'],[416,'record'],[458,'guide'],[457,'info']].forEach(function(row){assert.strictEqual(context.remoteAction(row[0],''),row[1]);});
+ [13,37,38,39,40,461,403,404,405,406,427,428,48].forEach(function(k){assert.strictEqual(context.remoteAction(k,''),'');});
+ [['MediaPlayPause','toggle'],['ChannelList','list'],['RecordedTV','dvr'],['LiveTV','live']].forEach(function(row){assert.strictEqual(context.remoteAction(0,row[0]),row[1]);});
+});
 console.log(count+' regression tests passed');

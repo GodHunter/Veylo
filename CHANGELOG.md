@@ -1,3 +1,10 @@
+## 0.99.28 – Conventional remote support
+
+- Add context-aware physical Play, Pause, Stop, Rewind and Fast-forward handling alongside existing Magic Remote navigation.
+- Recognize named channel-list, DVR and live-TV events where the platform delivers them; retain existing colour, channel and navigation shortcuts.
+- Keep recording Play/Pause idempotent and Stop local to playback; preserve recording confirmation.
+- Add a remote event tester in diagnostic logs and regression coverage for key mapping.
+
 ## 0.99.27 – Release UI and UX polish
 
 - Refine settings cards, focus states, primary/destructive actions and recovery icons for both themes.
