@@ -225,7 +225,7 @@ window.VeyloLocales.en={
   "htspExperimental": "HTSP (experimental)",
   "htspPort": "HTSP port",
   "htspTest": "Test HTSP connection",
-  "htspNote": "Uses the configured TVHeadend server and credentials. Live TV remains on HTTP.",
+  "htspNote": "Uses the configured TVHeadend server. With HTSP playback enabled, HTTP remains available as fallback.",
   "htspInvalidPort": "Invalid HTSP port",
   "htspServiceUnavailable": "HTSP service unavailable",
   "htspAdvertised": "supported by server",

@@ -1,3 +1,11 @@
+## 0.99.27 – Release UI and UX polish
+
+- Refine settings cards, focus states, primary/destructive actions and recovery icons for both themes.
+- Present installed and available update versions side by side; distinguish incomplete release assets and remove obsolete update hint.
+- Keep focused controls visible while navigating long settings and wizard pages; allow leaving release notes/logs at scroll boundaries.
+- Improve wizard selection controls, translated labels and actual support version display.
+- Keep playback, timeshift, updater and reset service implementations unchanged.
+
 ## 0.99.26 – Technical release audit and hardening
 
 - Tighten server origin and authenticated artwork URL validation; keep external artwork unauthenticated.

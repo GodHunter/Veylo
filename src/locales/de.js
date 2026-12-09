@@ -225,7 +225,7 @@ window.VeyloLocales.de={
   "htspExperimental": "HTSP (experimentell)",
   "htspPort": "HTSP-Port",
   "htspTest": "HTSP-Verbindung testen",
-  "htspNote": "Nutzt den konfigurierten TVHeadend-Server und die Zugangsdaten. Live-TV bleibt bei HTTP.",
+  "htspNote": "Verwendet den konfigurierten TVHeadend-Server. Bei aktiviertem HTSP-Playback bleibt HTTP als Fallback verfügbar.",
   "htspInvalidPort": "Ungültiger HTSP-Port",
   "htspServiceUnavailable": "HTSP-Dienst nicht verfügbar",
   "htspAdvertised": "vom Server unterstützt",

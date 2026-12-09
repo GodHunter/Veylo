@@ -1,6 +1,6 @@
 {
   "name": "com.veylo.tv.htsp",
-  "version": "0.99.26",
+  "version": "0.99.27",
   "main": "index.js",
   "description": "Veylo integrated HTSP diagnostic service"
 }
