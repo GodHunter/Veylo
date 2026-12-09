@@ -14,11 +14,11 @@ gitleaks dir . --redact
 .\build.ps1
 ```
 
-The build checks ES5, service syntax, regression tests, exports the TLS root bundle, generates the icon, builds the IPK and writes its SHA-256 file. Inspect output and ensure a clean source revision. Review build dependencies and select a licence before the public stable release.
+The build checks ES5, service syntax, regression tests, exports the TLS root bundle, generates the icon, builds the IPK and writes its SHA-256 file. Inspect output and ensure a clean source revision. Review build dependencies, packaged GPLv3 license and applicable third-party notices before the public stable release. The local Windows build is the authoritative source of release assets; GitHub Actions provides independent build validation.
 
 ## Publish 1.0.0
 
-The maintainer accepted extended webOS 3.x hardware use on 2026-12-09. Keep unverified platforms explicitly unverified; additional PC compatibility checks are not a blocking requirement for 1.0.0. Review unresolved failures, choose a licence, then bump app/service/UI versions together to 1.0.0, update CHANGELOG and build from the matching commit. Require a successful Build IPK run on the exact release commit. Create tag `v1.0.0` and prepare a draft GitHub release. Download the matching CI artifact and attach `com.veylo.tv_1.0.0_all.ipk` and `com.veylo.tv_1.0.0_all.ipk.sha256` before publishing. Verify the tag points to the built revision and both assets match their checksum before making the release public. The release-published workflow currently also attempts an upload; when assets are already attached, skip that upload after verifying the existing assets instead of overwriting them. Verify download and update from the tested prior version after publication. SHA-256 confirms integrity, not an independent publisher signature.
+The maintainer accepted extended webOS 3.x hardware use on 2026-12-09. Keep unverified platforms explicitly unverified; additional PC compatibility checks are not a blocking requirement for 1.0.0. Review unresolved failures and packaged third-party notices. The app, service and UI versions are now 1.0.0. Require a successful Build IPK run on the exact release commit, then build locally from that clean commit using build.ps1. Create tag `v1.0.0` and prepare a draft GitHub release. Attach the locally generated `com.veylo.tv_1.0.0_all.ipk` and `com.veylo.tv_1.0.0_all.ipk.sha256`. Verify the tag points to the built revision, inspect the package contents and check its checksum before publication. GitHub Actions does not publish or overwrite release assets. Verify download and update from the tested prior version after publication. SHA-256 confirms integrity, not an independent publisher signature.
 
 ## Screenshots and support
 
