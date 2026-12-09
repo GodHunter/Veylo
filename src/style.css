@@ -636,3 +636,15 @@ body.light .channelMenu #channelMenuUpHint{color:#40545c}
 /* Use remaining vertical space and pin hints to the bottom of the panel. */
 #channelMenu #channelList{position:absolute;top:29vh;bottom:5.6vh;left:1.8vw;right:1.8vw;height:auto;margin:0;box-sizing:border-box}
 #channelMenu .favoriteHint{position:absolute;bottom:1.7vh;left:1.8vw;right:1.8vw;margin:0;line-height:2.5vh}
+
+/* EPG: nine readable rows, with footer close to the lower safe area. */
+#guidePanel:not([data-detail="true"]) #guideList{height:74.7vh;overflow:hidden}
+#guidePanel:not([data-detail="true"]) .timelineRow{height:8.25vh;box-sizing:border-box}
+#guidePanel:not([data-detail="true"]) .guideHint{margin:.8vh 0 0;padding-top:.7vh}
+#paddingPanel .paddingCard{top:9vh;max-height:82vh}
+#paddingPanel #padProgramme{font-size:3.2vh;font-weight:bold;line-height:1.25;margin:1vh 0}
+#paddingPanel #padSchedule{font-size:2.3vh;margin:.5vh 0 2vh}
+#paddingPanel #padSave{background:#75e0ca;color:#101820;border-color:#75e0ca;font-weight:bold}
+#paddingPanel #padSave:focus{outline:3px solid #eef2f6;outline-offset:2px}
+body.light #paddingPanel #padSave{background:#087d70;color:white;border-color:#087d70}
+body.light #paddingPanel #padSave:focus{outline-color:#202b35}

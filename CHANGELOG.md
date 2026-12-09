@@ -1,3 +1,10 @@
+## 0.99.34 – EPG density and recording confirmation
+
+- Increase programme guide pages from seven to nine channels without reducing row height.
+- Open pre/post recording settings directly from single and series recording actions; submit only from the final recording button.
+- Remove redundant advanced options from programme actions, preserve existing recording management and manual timer options.
+- Prevent asynchronous guide updates from stealing focus from recording dialogs.
+
 ## 0.99.33 – Channel list layout correction
 
 - Anchor both category chevrons to opposite edges independently of legacy table layout.
