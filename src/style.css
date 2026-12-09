@@ -482,3 +482,5 @@ body.light #osdActions .osdRecordIcon{color:#b72c38}
 .tmdbHeader .tmdbRating{color:#efc56e;font-weight:bold}
 body.light .tmdbHeader{color:#40545c}
 body.light .tmdbHeader .tmdbRating{color:#956216}
+
+#pageUpdate .updateGroup strong{display:block;color:#75e0ca;font-size:4vh;margin:0 0 1.4vh}#updateNotes{white-space:pre-wrap;word-wrap:break-word;max-height:23vh;overflow:auto;font-size:2vh;line-height:1.4}body.light #pageUpdate .updateGroup strong{color:#087d70}
