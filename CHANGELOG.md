@@ -1,3 +1,10 @@
+## 0.99.22 – Fullscreen update installation notice
+
+- Show a fullscreen verified-package notice with a 5-to-0 countdown before requesting installation.
+- Require explicit commit from the app after verification; expire uncommitted packages after two minutes.
+- Remove experimental automatic relaunch; explain manual reopening and remove the test label.
+- Preserve the existing HTSP and application exit implementation.
+
 ## 0.99.21 – Automatic update relaunch test
 
 - Version-only test release for the isolated automatic relaunch implementation in 0.99.20.

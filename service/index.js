@@ -4,6 +4,7 @@ service.register('probe',function(message){
     var payload=message.payload||{},operation=payload.operation||'probe',replied=false;
     function reply(result){if(replied){return;}replied=true;result.serviceVersion=require('./package.json').version;result.operation=operation;message.respond(result);}
     if(operation==='updateStart'){try{reply(require('./updater').start(String(payload.version||''),service));}catch(e){reply({returnValue:false,errorText:'Updater start: '+String(e)});}return;}
+    if(operation==='updateCommit'){try{reply(require('./updater').commit(String(payload.version||'')));}catch(e){reply({returnValue:false,errorText:'Updater commit: '+String(e)});}return;}
     if(operation==='updateStatus'){try{reply(require('./updater').status());}catch(e){reply({returnValue:false,errorText:'Updater status: '+String(e)});}return;}
     if(operation==='timeshiftStatus'||operation==='timeshiftSpeed'||operation==='timeshiftSkip'){if(!activePlayback||payload.session!==activePlayback.session){reply({returnValue:false,errorText:'Playback session changed'});return;}reply(operation==='timeshiftStatus'?playback.timeshiftStatus():operation==='timeshiftSkip'?playback.timeshiftSkip(payload):playback.timeshiftSpeed(payload));return;}
     if(operation==='playbackWarmStart'){playback.warmStart(payload,reply);return;}

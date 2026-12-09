@@ -485,3 +485,19 @@ body.light .tmdbHeader{color:#40545c}
 body.light .tmdbHeader .tmdbRating{color:#956216}
 
 #pageUpdate .updateGroup strong{display:block;color:#75e0ca;font-size:4vh;margin:0 0 1.4vh}#updateNotes{white-space:pre-wrap;word-wrap:break-word;max-height:23vh;overflow:auto;font-size:2vh;line-height:1.4}body.light #pageUpdate .updateGroup strong{color:#087d70}
+
+/* Verified update: full-screen manual restart notice and countdown. */
+#updateFullscreen{position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;z-index:9000;background:#10141c;color:#eef2f6;outline:none;text-align:center;table-layout:fixed}
+#updateFullscreen .updateFullscreenCell{display:table-cell;vertical-align:middle;padding:4vh 8vw}
+#updateFullscreen .updateFullscreenContent{width:62vw;max-width:100%;margin:0 auto}
+#updateFullscreen .updateFullscreenIcon{display:block;width:9vh;height:9vh;margin:0 auto 2vh;color:#75e0ca}
+#updateFullscreen h1{font-size:5.2vh;font-weight:600;margin:0 0 1vh;color:#eef2f6}
+#updateFullscreen p{margin:0;color:#b4becb;font-size:2.7vh;line-height:1.55}
+#updateFullscreen #updateFullscreenVersion{font-size:2.4vh;color:#95a0b0;margin-bottom:3vh}
+#updateFullscreen .updateFullscreenProgress{height:.8vh;background:#303946;border-radius:1vh;overflow:hidden;margin:0 auto 1.5vh;width:100%}
+#updateFullscreen .updateFullscreenProgress span{display:block;width:100%;height:100%;background:#75e0ca}
+#updateFullscreen #updateFullscreenVerified{color:#75e0ca;font-size:2.5vh}
+#updateFullscreen .updateFullscreenDivider{height:1px;background:#303946;margin:3vh 0}
+#updateFullscreen h3{font-size:3.6vh;font-weight:600;margin:0 0 1.4vh;color:#eef2f6}
+#updateFullscreen .updateFullscreenCountdown{margin:3vh auto 0;color:#95a0b0;font-size:2.4vh}
+#updateFullscreenCounter{display:block;color:#75e0ca;font-size:7vh;line-height:1.15;font-weight:600;margin-top:.7vh}
