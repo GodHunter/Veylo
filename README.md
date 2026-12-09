@@ -22,7 +22,7 @@ Veylo is a remote-first television client built without a frontend framework. It
 - Shared remote-friendly selection dialogs, explicit text editing and manual recording date/time picker
 - In-app updates from GitHub Releases with SHA-256 and package identity verification
 
-Availability depends on TVHeadend configuration, account permissions, stream codecs and the native player. Veylo is approaching its first stable release. Compatibility beyond the tested webOS 3 setup is not established.
+Availability depends on TVHeadend configuration, account permissions, stream codecs and the native player. Veylo 1.0.0 is prepared for its first stable release; see [release notes](docs/release-1.0.0.md) and [GitHub Releases](https://github.com/GodHunter/Veylo/releases) for availability. Compatibility beyond the tested webOS 3 setup is not established.
 
 ## webOS compatibility
 
