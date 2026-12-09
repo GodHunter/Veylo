@@ -1,3 +1,7 @@
+## 0.99.31 – LIST key correction
+
+- Map LIST to key code 1056 and ignore 1537, including ambiguous named events. Keep other navigation and diagnostics unchanged.
+
 ## 0.99.30 – Remote pointer transition and LIST diagnostics
 
 - Keep pointer-mode events separate from media actions and prioritize arrow/OK/back key codes over ambiguous named events.
