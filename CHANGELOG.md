@@ -1,3 +1,9 @@
+## 0.99.47 – Experimental in-band ID3 clock probe
+
+- Add a session-only diagnostic switch that restarts HTSP with an experimental timed ID3 metadata PID and PTS markers.
+- Inspect native metadata tracks and report marker counts and cue-to-mux clock mapping when exposed by the device.
+- Default off; disable prewarm promotion for the experimental stream. No automatic subtitle timing correction yet.
+
 ## 0.99.46 – Native media clock capability probe
 
 - Inspect native text tracks and video frame callback availability on the device.
