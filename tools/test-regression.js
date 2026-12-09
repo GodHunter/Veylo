@@ -83,4 +83,16 @@ test('Remote transport and named key mapping preserves navigation codes',functio
  [13,37,38,39,40,461,403,404,405,406,427,428,48].forEach(function(k){assert.strictEqual(context.remoteAction(k,''),'');});
  [['MediaPlayPause','toggle'],['ChannelList','list'],['RecordedTV','dvr'],['LiveTV','live']].forEach(function(row){assert.strictEqual(context.remoteAction(0,row[0]),row[1]);});
 });
+test('Remote pointer transitions and duplicate LIST events',function(){
+ var source=require('fs').readFileSync(require('path').join(__dirname,'../src/app.js'),'utf8'),vm=require('vm'),context={};
+ ['remoteAction','remoteListDuplicate'].forEach(function(name){var line=source.split('\n').filter(function(s){return s.indexOf('function '+name+'(')===0;})[0];assert(line);vm.runInNewContext(line,context);});
+ assert.strictEqual(context.remoteAction(1056,'List'),'');
+ assert.strictEqual(context.remoteAction(1057,'Info'),'');
+ assert.strictEqual(context.remoteAction(40,'List'),'');
+ assert.strictEqual(context.remoteAction(1537,'Unidentified'),'list');
+ assert(!context.remoteListDuplicate(0,100,false));
+ assert(context.remoteListDuplicate(1000,1100,false));
+ assert(context.remoteListDuplicate(1000,2000,true));
+ assert(!context.remoteListDuplicate(1000,1400,false));
+});
 console.log(count+' regression tests passed');

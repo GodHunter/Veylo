@@ -618,3 +618,5 @@ body.light .channelMenu #channelMenuNav button svg{color:#087d70}
 body.light .channelMenu #channelMenuNav button:focus{background:#087d70;color:white;border-color:#087d70}
 body.light .channelMenu #channelMenuNav button:focus svg{color:white}
 body.light .channelMenu #channelMenuUpHint{color:#40545c}
+
+#settingsPanel #remoteKeyResult{height:auto;min-height:8vh;max-height:34vh;overflow:auto;white-space:pre-wrap;font-size:2vh;line-height:1.35;padding:1vh 1vw;border:1px solid #41616c}

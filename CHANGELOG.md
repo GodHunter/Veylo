@@ -1,3 +1,10 @@
+## 0.99.30 – Remote pointer transition and LIST diagnostics
+
+- Keep pointer-mode events separate from media actions and prioritize arrow/OK/back key codes over ambiguous named events.
+- Debounce repeated LIST presses and guard menu opening against immediate duplicate Back and video-click events.
+- Recover channel-menu focus when the pointer leaves focus outside the menu.
+- Extend remote diagnostics with a rolling keydown/keyup history and add regression coverage.
+
 ## 0.99.29 – Channel navigation and LIST key
 
 - Add the confirmed LG LIST key code 1537.
