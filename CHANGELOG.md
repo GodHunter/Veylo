@@ -1,3 +1,8 @@
+## 0.99.19 – Self-update regression test
+
+- Version-only test release to verify the proven self-updater alongside the restored application exit and extended ES5 build validation in 0.99.18.
+- Automatic update relaunch remains disabled.
+
 ## 0.99.18 – Safe application exit and service syntax validation
 
 - Restore the exit action using existing HTSP operations only, with bounded sequential cleanup and no new service handlers.
