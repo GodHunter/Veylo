@@ -1,3 +1,9 @@
+## 0.99.45 – Subtitle timeline investigation and queue safeguards
+
+- Expose native player current time, seekable/buffered ranges, decoded frame count and mux timestamp origin for device-side comparison.
+- Stop rejecting unread subtitle frames solely by wall-clock age when player position is available; prevent stale snapshot replay and sort queued display sets by PTS.
+- No speculative clock offset or changes to audio/video playback. Device measurements required to establish native presentation clock mapping.
+
 ## 0.99.44 – Subtitle synchronization diagnostics
 
 - Expose per-session subtitle rendering lateness, first advancing player position, bridge round-trip, frame age, renderer cost and mux video/subtitle clocks in playback diagnostics.
