@@ -1,3 +1,10 @@
+## 0.99.42 – Subtitle synchronization safeguard
+
+- Temporarily bypass HTSP prewarming when persistent subtitles are enabled, avoiding potentially mismatched time origins after warm GOP trimming.
+- Reset the DVB presentation timeline immediately when stopping/replacing an HTSP session.
+- Preserve global subtitle preferences, cold HTSP tuning, Timeshift and prewarming with subtitles disabled.
+- Device verification required; the precise cause of reported lag is not yet confirmed.
+
 ## 0.99.41 – Persistent subtitles and accessibility
 
 - Separate global DVB subtitle visibility from preferred language; persist activation across channel changes and restarts.
