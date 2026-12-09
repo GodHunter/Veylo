@@ -1,3 +1,7 @@
+## 0.99.16 – Update relaunch test
+
+- Version-only test release for automatic application relaunch after a confirmed update in 0.99.15.
+
 ## 0.99.15 – Update relaunch and application exit
 
 - Attempt to relaunch Veylo after confirmed installer success; manual launch remains the fallback if webOS terminates the service.
