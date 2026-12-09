@@ -1,3 +1,7 @@
+## 0.99.12 – Legacy updater test
+
+- Version-only test release for the legacy HTTPS fix in 0.99.11.
+
 ## 0.99.11 – Legacy updater compatibility
 
 - Use legacy Node.js HTTPS options/callback signature, including redirects.
