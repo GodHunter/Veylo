@@ -30,6 +30,8 @@ try {
         if ( $LASTEXITCODE -ne 0 ){ throw "HTSP service syntax validation failed: $script" }
     }
 
+    & node tools/export-update-ca.js
+    if ( $LASTEXITCODE -ne 0 ){ throw "Update CA export failed" }
     & node tools/test-regression.js
     if ( $LASTEXITCODE -ne 0 ){ throw "Regression tests failed" }
 

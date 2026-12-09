@@ -1,3 +1,9 @@
+## 0.99.13 – Legacy TLS trust store
+
+- Bundle the build-time Node.js Mozilla root certificates for update HTTPS requests, including redirects. Keep TLS verification enabled.
+- Include the failing hostname and TLS error code in update diagnostics.
+- Generate the CA bundle before tests and packaging in local and CI builds.
+
 ## 0.99.12 – Legacy updater test
 
 - Version-only test release for the legacy HTTPS fix in 0.99.11.

@@ -41,6 +41,7 @@ test('Updater legacy HTTPS signature and lock recovery',function(){
  try{
   https.get=function(options,callback){
    calls++;assert.strictEqual(arguments.length,2);assert.strictEqual(typeof callback,'function');
+   assert.strictEqual(options.rejectUnauthorized,true);assert(Array.isArray(options.ca)&&options.ca.length>=50);
    assert.strictEqual(options.hostname,'api.github.com');assert.strictEqual(options.port,443);
    assert.strictEqual(options.path,'/repos/GodHunter/Veylo/releases/latest');
    assert.strictEqual(options.headers['User-Agent'],'Veylo-Updater');

@@ -17,6 +17,7 @@ jobs:
         run: |
           npm install --prefix tools --ignore-scripts --no-audit --no-fund --no-package-lock
           node tools/check-es5.js
+          node tools/export-update-ca.js
           node tools/test-regression.js
           for script in service/*.js; do node --check "$script" || exit 1; done
           node -e "const a=require('./src/appinfo.json'),s=require('./service/package.json'),m=require('./service/services.json'); if(a.version!==s.version || !m.services[0].commands.some(c=>c.name==='probe')) process.exit(1)"
