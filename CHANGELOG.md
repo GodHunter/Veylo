@@ -1,3 +1,10 @@
+## 0.99.15 – Update relaunch and application exit
+
+- Attempt to relaunch Veylo after confirmed installer success; manual launch remains the fallback if webOS terminates the service.
+- Clarify installation progress and possible application closure.
+- Add an Advanced settings exit action that releases live playback, timeshift, warm streams and synchronization without stopping server recordings.
+- No television power-on autostart or root requirement.
+
 ## 0.99.14 – TLS updater test
 
 - Version-only test release for the bundled CA trust store in 0.99.13.
