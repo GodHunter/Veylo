@@ -1,3 +1,7 @@
+## 0.99.10 – Software update test
+
+- Version-only test release for the experimental self-updater and automated release assets.
+
 ## 0.99.9 – Update diagnostics and release automation
 
 - Isolate update Luna calls and expose raw service failures and installer status.
