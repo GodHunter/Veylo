@@ -25,7 +25,7 @@ try {
     & node tools/check-es5.js
     if ( $LASTEXITCODE -ne 0 ){ throw "webOS ES5 validation failed" }
 
-    foreach ( $script in @( 'service/codec.js', 'service/probe.js', 'service/sync.js', 'service/warm.js', 'service/dvbsub.js', 'service/tsmux.js', 'service/playback.js', 'service/index.js' ) ){
+    foreach ( $script in @( 'service/codec.js', 'service/probe.js', 'service/sync.js', 'service/warm.js', 'service/dvbsub.js', 'service/tsmux.js', 'service/playback.js', 'service/index.js', 'service/updater.js' ) ){
         & node --check $script
         if ( $LASTEXITCODE -ne 0 ){ throw "HTSP service syntax validation failed: $script" }
     }
@@ -81,6 +81,9 @@ try {
     if ( $LASTEXITCODE -ne 0 ){ throw "IPK inspection failed" }
     $packageInfo | Write-Host
     if ( ($packageInfo | Out-String) -notmatch 'com\.veylo\.tv\.htsp' ){ throw "HTSP service missing from IPK" }
+
+    $hash = (Get-FileHash $ipk -Algorithm SHA256).Hash.ToLowerInvariant()
+    Set-Content -Path "$ipk.sha256" -Value "$hash  $([IO.Path]::GetFileName($ipk))" -Encoding ASCII
 
     if ( $Install ){
         & ares-install --device $Device $ipk
