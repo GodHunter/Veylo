@@ -1,3 +1,10 @@
+## 0.99.43 – DVB startup and frame catch-up
+
+- Explicitly load native HTSP video when subtitles are enabled, including when experimental player optimization is selected.
+- Pass the advancing native player position to subtitle snapshot requests and prefer the newest due display set over older queued sets.
+- Drop expired display sets instead of rendering them late.
+- Retain previous prewarming safeguard pending device verification. No fixed synchronization offset.
+
 ## 0.99.42 – Subtitle synchronization safeguard
 
 - Temporarily bypass HTSP prewarming when persistent subtitles are enabled, avoiding potentially mismatched time origins after warm GOP trimming.
