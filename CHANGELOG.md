@@ -1,3 +1,8 @@
+## 0.99.44 – Subtitle synchronization diagnostics
+
+- Expose per-session subtitle rendering lateness, first advancing player position, bridge round-trip, frame age, renderer cost and mux video/subtitle clocks in playback diagnostics.
+- No timing offset or playback behavior changes; retain existing prewarming safeguard.
+
 ## 0.99.43 – DVB startup and frame catch-up
 
 - Explicitly load native HTSP video when subtitles are enabled, including when experimental player optimization is selected.
