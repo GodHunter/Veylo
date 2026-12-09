@@ -12,7 +12,7 @@ Record app version, webOS model/version, TVHeadend version, stream profile, conn
 ## Live TV and remote navigation
 
 - [ ] Play HD and SD channels over HTTP and HTSP; verify picture and sound.
-- [ ] Zap repeatedly using CH+/CH-, categories, favourites and numeric entry.
+- [ ] Switch channels through the channel list, categories, favourites and numeric entry; confirm CH+/CH- do not change channels (reserved for Timeshift navigation).
 - [ ] Check prewarming and subscription release without exhausting tuners.
 - [ ] Test OK, Back, arrow keys and scrolling in channel list, OSD, EPG, Discover, recordings and settings.
 - [ ] Verify light/dark theme, German/English, optional diagnostics and readable focus indicators.
@@ -28,7 +28,7 @@ Record app version, webOS model/version, TVHeadend version, stream profile, conn
 ## Audio, DVB subtitles and Timeshift
 
 - [ ] Select an alternate audio track and verify preferred language/format fallback.
-- [ ] Toggle DVB subtitles, check timing and verify no unnecessary restart for the prepared track.
+- [ ] Toggle DVB subtitles, verify persistent visibility across channel changes, check Timeshift alignment and verify no unnecessary restart for the prepared track. Broadcast-specific timing variance is a documented limitation, not a release blocker by itself.
 - [ ] With Timeshift enabled, pause 30 seconds, resume, seek backwards/forwards and return to live.
 - [ ] Repeat with DVB subtitles enabled and check picture, sound and subtitle alignment.
 - [ ] Test long pause and buffer limits. Compare RAM-only and mixed/disk-backed storage separately.
@@ -51,7 +51,7 @@ For development, `ares-inspect --device LG-TV --app com.veylo.tv` can be used if
 
 ## Final release gate
 
-- [ ] Verify all regression checks and ES5 validation in the local build.
+- [ ] Verify all regression checks and ES5 validation in the local build and GitHub Actions; confirm app, HTSP service and UI version markers match.
 - [ ] Run secret scan of tracked history and working tree; review dependencies and licence decision.
 - [ ] Test LIST on the development TV (1056), Magic Remote pointer transitions, top channel navigation and conventional media keys where available.
 - [ ] Test explicit text editing, shared selection dialogs in wizard/settings/timer, and date picker at month/year boundaries.
