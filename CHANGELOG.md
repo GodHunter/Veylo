@@ -1,3 +1,8 @@
+## 0.99.38 – Startup DOM ordering fix
+
+- Move shared selection and series deletion dialogs before app script execution so synchronous event bindings find their elements.
+- Add regression check for static click bindings and shared dialog placement before app initialization.
+
 ## 0.99.37 – Shared dropdowns and series rule management
 
 - Reuse the remote-friendly selection dialog for all visible selects, including manual recording channel and setup wizard. Keep the hidden playback channel selector internal.

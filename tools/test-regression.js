@@ -96,4 +96,10 @@ test('Remote pointer transitions and duplicate LIST events',function(){
  assert(context.remoteListDuplicate(1000,2000,true));
  assert(!context.remoteListDuplicate(1000,1400,false));
 });
+test('All static onclick targets exist before app initialization',function(){
+ var fs=require('fs'),path=require('path'),html=fs.readFileSync(path.join(__dirname,'../src/index.html'),'utf8'),app=fs.readFileSync(path.join(__dirname,'../src/app.js'),'utf8'),boot=html.indexOf('<script src="app.js"'),match,re=/el\('([^']+)'\)\.onclick\s*=/g;
+ assert(boot>=0);
+ while((match=re.exec(app))){assert(html.slice(0,boot).indexOf('id="'+match[1]+'"')>=0,'Missing or late DOM binding: '+match[1]);}
+ ['settingsChoicePanel','settingsChoiceList','seriesDeletePanel'].forEach(function(id){assert(html.slice(0,boot).indexOf('id="'+id+'"')>=0,id);});
+});
 console.log(count+' regression tests passed');
