@@ -18,14 +18,18 @@ Veylo is a remote-first television client built without a frontend framework. It
 - Light and dark themes, German and English interface
 - Automatic reconnection and optional diagnostic tools
 
-Availability depends on TVHeadend configuration, account permissions, stream codecs and the native player. This is a pre-1.0 project; compatibility beyond the tested webOS 3 setup is not established.
+- Guided first setup with connection checks, local recovery and factory reset
+- Shared remote-friendly selection dialogs, explicit text editing and manual recording date/time picker
+- In-app updates from GitHub Releases with SHA-256 and package identity verification
+
+Availability depends on TVHeadend configuration, account permissions, stream codecs and the native player. Veylo is approaching its first stable release. Compatibility beyond the tested webOS 3 setup is not established.
 
 ## Quick start
 
 1. Enable Developer Mode on the TV and configure a device in the webOS CLI or webOS Dev Manager.
-2. Install a package produced by the GitHub **Build IPK** workflow, or build locally.
-3. Open Veylo and enter your TVHeadend HTTP origin (for example `http://192.168.1.10:9981`) and dedicated account credentials.
-4. Start with profile `pass` and automatic MIME detection. Enable HTSP playback under Advanced settings if desired.
+2. Download the matching IPK and SHA-256 file from [GitHub Releases](https://github.com/GodHunter/Veylo/releases), when available, or build locally. Verify the checksum before installing.
+3. Open Veylo and follow the first setup wizard. Enter the TVHeadend host, HTTP/HTSP ports and dedicated account credentials, then run the connection checks.
+4. Start with profile `pass` and automatic MIME detection. The wizard enables HTSP playback if its connection check succeeds; HTTP remains available as fallback.
 5. For Timeshift, enable it in TVHeadend and choose a Timeshift mode in Veylo. See the [setup guide](docs/setup.md).
 
 ### Build on Windows
@@ -46,6 +50,14 @@ The device name must match your configured CLI device. Packages are generated un
 
 Run **Actions → Build IPK → Run workflow** and download the Veylo-IPK artifact after a successful build. Repository access is required where applicable.
 
+## Remote control
+
+OK opens the live programme overlay; Back or LIST opens the channel list. In the channel list, Left/Right changes categories and Up from the first channel reaches the EPG, Discover, recordings and settings navigation bar. GUIDE opens the EPG. Red toggles favourites while a channel row is focused; Yellow opens settings. Text fields enter editing mode only with OK or a pointer click. Conventional media buttons are supported when delivered by webOS; availability varies by remote and TV model.
+
+## Updates
+
+Open Settings → Software update. A release must include the matching IPK and SHA-256 assets. Developer Mode must remain active. After verification, Veylo displays a countdown and installs the package; reopen the app from the TV Home menu afterwards. Automatic relaunch is not required or guaranteed. Only numeric stable release versions are supported by the current updater.
+
 ## Documentation
 
 - [Installation and TVHeadend configuration](docs/setup.md)
@@ -53,6 +65,8 @@ Run **Actions → Build IPK → Run workflow** and download the Veylo-IPK artifa
 - [Architecture and development](docs/architecture.md)
 - [Localization](docs/localization.md)
 - [Changelog](CHANGELOG.md)
+- [Technical audit](docs/release-audit.md)
+- [Release procedure](docs/releasing.md)
 
 ## Support Veylo
 

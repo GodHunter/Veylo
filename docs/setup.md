@@ -18,7 +18,7 @@ Keep Developer Mode valid according to the TV's own settings. The app is not yet
 
 ## First connection
 
-Enter the full HTTP origin including port, username and password. Remember login only on a trusted television: saved passwords are not encrypted. Prefer a reachable LAN address if local DNS resolution is unreliable. Do not disable authentication or expose the server globally to solve connection issues.
+The first setup wizard asks for language, server protocol and hostname/IP, HTTP and HTSP ports, and account credentials. It checks channel access (required), EPG, recording access and HTSP (optional). It then offers audio/subtitle preferences, theme and optional TMDB key. Existing installations skip first setup. In regular settings enter the full HTTP origin including port, username and password. Remember login only on a trusted television: saved passwords are not encrypted. Prefer a reachable LAN address if local DNS resolution is unreliable. Do not disable authentication or expose the server globally to solve connection issues.
 
 Start with automatic MIME detection and profile pass. HTSP playback is an advanced option; the HTTP engine remains a fallback. Enable diagnostic tools under Settings → Advanced only when needed.
 
@@ -47,3 +47,11 @@ Timeshift buffers are session-specific; server restart, channel changes or app s
 ## Optional metadata
 
 Enable TMDB in Metadata settings and provide your own API key. TVHeadend programme metadata and artwork remain the primary sources where available. TMDB matching is best-effort; manual artwork matching is supported. Requests to TMDB leave the local network.
+
+## Recording and remote controls
+
+Choose Record programme from programme actions, adjust pre/post padding and optionally enable series recording. Without a series link, Veylo creates a title-matching rule restricted to the selected channel. Confirm to submit. Series rules can be managed separately under Recordings; deleting a rule is not a request to delete completed recordings. Use the manual timer under scheduled recordings for a custom date and time. The remote date/time picker uses the TV's local time; verify the TV time zone.
+
+## Local recovery
+
+Settings → Advanced → Recovery offers cache clearing, preference reset, setup reconfiguration and factory reset. These are local operations, not deletion of TVHeadend recordings or configuration. Factory reset removes saved credentials and restarts first setup. Keep your credentials and optional TMDB key available.

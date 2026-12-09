@@ -1,3 +1,9 @@
+## 0.99.40 – Release documentation and feature freeze
+
+- Refresh quick start, setup, remote controls, recording, recovery and update documentation.
+- Add release procedure and final validation checklist.
+- No functional playback or UI changes.
+
 ## 0.99.39 – Timer date/time picker and recording artwork
 
 - Replace manual timer date and time inputs with a dedicated remote-controlled picker; preserve validated internal date/time values and local TV time.

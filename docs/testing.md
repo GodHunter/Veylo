@@ -48,3 +48,16 @@ Enable Settings → Advanced → Show diagnostic tools. Open playback options fo
 For Timeshift-only stutter, test RAM-only storage before modifying client buffer settings. For black screen, compare HTTP and HTSP, check codecs and profile pass, account permissions and server subscriptions. Never publish credentials, stream tickets, API keys or private network details in bug reports.
 
 For development, `ares-inspect --device LG-TV --app com.veylo.tv` can be used if supported by the installed CLI and device. Logs and hardware results should accompany reproducible issues.
+
+## Final release gate
+
+- [ ] Verify all regression checks and ES5 validation in the local build.
+- [ ] Run secret scan of tracked history and working tree; review dependencies and licence decision.
+- [ ] Test LIST on the development TV (1056), Magic Remote pointer transitions, top channel navigation and conventional media keys where available.
+- [ ] Test explicit text editing, shared selection dialogs in wizard/settings/timer, and date picker at month/year boundaries.
+- [ ] Test recording padding, optional series checkbox, series rule deletion and completed recording artwork.
+- [ ] Test cache/reset and first setup on an expendable configuration.
+- [ ] Test in-app update from an older numeric version to the candidate using release assets, including countdown, manual reopen and live playback.
+- [ ] Confirm sustained playback, Timeshift, repeated switching and resource release over several hours.
+- [ ] Document failures and supported hardware; do not mark untested devices supported.
+- [ ] Confirm final release IPK and checksum, tag/commit alignment and release notes.
