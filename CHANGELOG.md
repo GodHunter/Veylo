@@ -1,3 +1,9 @@
+## 0.99.36 – Remote-friendly text entry
+
+- Make text, password and numeric fields read-only during remote navigation; OK or pointer click activates editing, Back/OK exits and focus loss relocks the field.
+- Apply to settings, setup wizard, recording options, manual timers, search and artwork matching. Preserve checkbox and select navigation.
+- Remove redundant manual timer shortcut from programme actions; retain manual timer creation in the scheduled recordings library.
+
 ## 0.99.35 – Unified recording options
 
 - Keep programme details visible behind recording options and navigate numeric fields with Up/Down instead of changing values.

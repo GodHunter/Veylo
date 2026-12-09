@@ -659,3 +659,8 @@ body.light #paddingPanel #padSave:focus{outline-color:#202b35}
 #paddingPanel #padSeriesHint{font-size:2.1vh;line-height:1.35;color:#aec0cb;margin:.5vh 0 1vh}
 body.light #paddingPanel #padSeriesHint{color:#40545c}
 body.light #paddingPanel #padSeries:focus{outline-color:#087d70}
+
+/* Remote-friendly input focus: navigation and editing are separate states. */
+input[readonly]:focus{outline:2px solid #75e0ca;outline-offset:2px}
+input[data-editing="true"]:focus{outline:3px solid #75e0ca;outline-offset:3px}
+body.light input[readonly]:focus,body.light input[data-editing="true"]:focus{outline-color:#087d70}
