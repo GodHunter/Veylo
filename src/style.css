@@ -625,3 +625,14 @@ body.light .channelMenu #channelMenuUpHint{color:#40545c}
 #categoryNav #categoryPrev,#categoryNav #categoryNext{width:3.8vw;text-align:center;padding:0;vertical-align:middle}
 #categoryNav #categoryPrev:after,#categoryNav #categoryNext:after{content:none;display:none}
 #categoryNav #categoryPrev svg,#categoryNav #categoryNext svg{display:block;width:2.6vh;height:2.6vh;margin:0 auto}
+
+/* Legacy webOS: anchor category controls explicitly, independent of anonymous table cells. */
+#channelMenu #categoryNav{display:block;position:relative;box-sizing:border-box;height:6.4vh;padding:0 4.6vw;overflow:hidden}
+#channelMenu #categoryNav .categoryCenter{display:block;width:100%;height:100%;padding:.3vh 0 0;box-sizing:border-box;text-align:center}
+#channelMenu #categoryNav #categoryPrev,#channelMenu #categoryNav #categoryNext{display:block;position:absolute;top:0;bottom:0;width:4.2vw;height:100%;margin:0;padding:0;border:0;text-align:center;background:transparent}
+#channelMenu #categoryNav #categoryPrev{left:0;right:auto}
+#channelMenu #categoryNav #categoryNext{right:0;left:auto}
+#channelMenu #categoryNav #categoryPrev svg,#channelMenu #categoryNav #categoryNext svg{position:absolute;top:50%;left:50%;width:2.6vh;height:2.6vh;margin:0;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%)}
+/* Use remaining vertical space and pin hints to the bottom of the panel. */
+#channelMenu #channelList{position:absolute;top:29vh;bottom:5.6vh;left:1.8vw;right:1.8vw;height:auto;margin:0;box-sizing:border-box}
+#channelMenu .favoriteHint{position:absolute;bottom:1.7vh;left:1.8vw;right:1.8vw;margin:0;line-height:2.5vh}

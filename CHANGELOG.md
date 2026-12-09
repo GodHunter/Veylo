@@ -1,3 +1,8 @@
+## 0.99.33 – Channel list layout correction
+
+- Anchor both category chevrons to opposite edges independently of legacy table layout.
+- Extend the channel list toward the bottom of the viewport and anchor remote hints below it.
+
 ## 0.99.32 – Category arrows
 
 - Use explicit left/right SVG chevrons and center both category controls symmetrically. Preserve category switching and remote navigation.
