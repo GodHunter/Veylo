@@ -1,3 +1,9 @@
+## 0.99.20 – Experimental automatic update relaunch
+
+- Request application launch immediately after confirmed installation success, without changing the HTSP service entry point or application exit routine.
+- Preserve manual launch fallback and distinguish accepted launch requests from installation success.
+- Ignore duplicate terminal installer responses and add relaunch regression coverage.
+
 ## 0.99.19 – Self-update regression test
 
 - Version-only test release to verify the proven self-updater alongside the restored application exit and extended ES5 build validation in 0.99.18.

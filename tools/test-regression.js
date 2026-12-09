@@ -55,4 +55,15 @@ test('Updater legacy HTTPS signature and lock recovery',function(){
   assert.strictEqual(updater.status().update.stage,'error');
  }finally{https.get=original;}
 });
+test('Updater relaunch request and manual fallback',function(){
+ var updater=require('../service/updater'),calls=0,results=[];
+ updater.relaunch({call:function(uri,payload,callback){
+  calls++;assert.strictEqual(uri,'luna://com.webos.applicationManager/launch');
+  assert.deepStrictEqual(payload,{id:'com.veylo.tv'});
+  callback({payload:{returnValue:true}});callback({payload:{returnValue:false}});
+ }},function(ok,detail){results.push(ok);});
+ updater.relaunch({call:function(uri,payload,callback){callback({payload:{returnValue:false,errorText:'Denied'}});}},function(ok,detail){results.push(ok);assert.strictEqual(detail,'Denied');});
+ updater.relaunch({call:function(){throw new Error('Unavailable');}},function(ok,detail){results.push(ok);assert(/open Veylo manually/.test(detail));});
+ assert.strictEqual(calls,1);assert.deepStrictEqual(results,[true,false,false]);
+});
 console.log(count+' regression tests passed');
