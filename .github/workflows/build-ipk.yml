@@ -20,7 +20,7 @@ jobs:
           node tools/export-update-ca.js
           node tools/test-regression.js
           for script in service/*.js; do node --check "$script" || exit 1; done
-          node -e "const fs=require('fs'),a=require('./src/appinfo.json'),s=require('./service/package.json'),m=require('./service/services.json'),ui=fs.readFileSync('src/app.js','utf8'); if(a.id!=='com.veylo.tv' || s.name!=='com.veylo.tv.htsp' || a.version!==s.version || !ui.includes('VEYLO_VERSION=\\x27'+a.version+'\\x27') || !m.services[0].commands.some(c=>c.name==='probe')) { console.error('Release identity/version mismatch'); process.exit(1) }"
+          node -e "const fs=require('fs'),a=require('./src/appinfo.json'),s=require('./service/package.json'),m=require('./service/services.json'),ui=fs.readFileSync('src/app.js','utf8'); if(a.id!=='com.veylo.tv' || s.name!=='com.veylo.tv.htsp' || a.version!==s.version || !ui.includes('VEYLO_VERSION='+String.fromCharCode(39)+a.version+String.fromCharCode(39)) || !m.services[0].commands.some(c=>c.name==='probe')) { console.error('Release identity/version mismatch'); process.exit(1) }"
       - name: Generate application icon
         run: python3 tools/icon.py
       - name: Package
