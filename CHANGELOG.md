@@ -1,3 +1,9 @@
+## 0.99.48 – Remove temporary subtitle experiments
+
+- Remove experimental in-band ID3 metadata and synthetic cue probe from app and service.
+- Remove temporary captured-bitmap and canvas display tests; retain read-only stream and subtitle diagnostics.
+- Preserve the tested DVB presentation timing, decoder, queue safeguards, and Timeshift behavior. Reference-stream tests showed a small technical lead; variable broadcast subtitle timing remains uncorrected by design.
+
 ## 0.99.47 – Experimental in-band ID3 clock probe
 
 - Add a session-only diagnostic switch that restarts HTSP with an experimental timed ID3 metadata PID and PTS markers.
