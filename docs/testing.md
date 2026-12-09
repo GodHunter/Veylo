@@ -2,6 +2,12 @@
 
 Record app version, webOS model/version, TVHeadend version, stream profile, connection type, Timeshift configuration and observed results. Syntax/build checks do not replace device tests.
 
+## Maintainer hardware acceptance – 2026-12-09
+
+- [x] Extended everyday use on the maintainer's LG webOS 3.x television accepted for the first stable release, based on the maintainer's report that Veylo runs very well in regular use.
+
+This is overall practical acceptance, not a claim that every individual failure scenario below was separately executed on the final 1.0.0 package. The detailed checklist remains reusable for other models, future regressions and targeted tests. No additional TV purchase is required for the initial release. See the [compatibility matrix](compatibility.md) for verified and unverified platforms.
+
 ## Build and installation
 
 - [ ] Run the local build or GitHub Build IPK workflow.
