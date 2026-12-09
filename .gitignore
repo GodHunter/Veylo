@@ -4,3 +4,9 @@ src/icon.png
 *.ipk
 
 service/update-ca.pem
+
+# Generated package license copies
+/src/LICENSE
+/src/THIRD-PARTY.md
+/service/LICENSE
+/service/THIRD-PARTY.md
