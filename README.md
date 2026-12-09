@@ -24,6 +24,12 @@ Veylo is a remote-first television client built without a frontend framework. It
 
 Availability depends on TVHeadend configuration, account permissions, stream codecs and the native player. Veylo is approaching its first stable release. Compatibility beyond the tested webOS 3 setup is not established.
 
+## webOS compatibility
+
+**Hardware tested:** webOS TV 3.x on the maintainer's LG television, including extended everyday use. Newer versions (4.x–26) are development targets but remain unverified; webOS 1.x–2.x are outside the current target.
+
+See the [webOS compatibility matrix](docs/compatibility.md) for platform versions and emulator/simulator coverage. Using a different LG TV? Please [submit a compatibility report](https://github.com/GodHunter/Veylo/issues/new?template=compatibility.yml), including partial or unsuccessful tests.
+
 ## Quick start
 
 1. Enable Developer Mode on the TV and configure a device in the webOS CLI or webOS Dev Manager.
