@@ -620,3 +620,8 @@ body.light .channelMenu #channelMenuNav button:focus svg{color:white}
 body.light .channelMenu #channelMenuUpHint{color:#40545c}
 
 #settingsPanel #remoteKeyResult{height:auto;min-height:8vh;max-height:34vh;overflow:auto;white-space:pre-wrap;font-size:2vh;line-height:1.35;padding:1vh 1vw;border:1px solid #41616c}
+
+/* Explicit mirrored category arrows; avoid pseudo-element specificity and legacy button layout differences. */
+#categoryNav #categoryPrev,#categoryNav #categoryNext{width:3.8vw;text-align:center;padding:0;vertical-align:middle}
+#categoryNav #categoryPrev:after,#categoryNav #categoryNext:after{content:none;display:none}
+#categoryNav #categoryPrev svg,#categoryNav #categoryNext svg{display:block;width:2.6vh;height:2.6vh;margin:0 auto}

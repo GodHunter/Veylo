@@ -1,3 +1,7 @@
+## 0.99.32 – Category arrows
+
+- Use explicit left/right SVG chevrons and center both category controls symmetrically. Preserve category switching and remote navigation.
+
 ## 0.99.31 – LIST key correction
 
 - Map LIST to key code 1056 and ignore 1537, including ambiguous named events. Keep other navigation and diagnostics unchanged.
