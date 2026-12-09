@@ -18,7 +18,7 @@ The build checks ES5, service syntax, regression tests, exports the TLS root bun
 
 ## Publish 1.0.0
 
-After the final device checklist passes, bump app/service/UI versions together to 1.0.0, update CHANGELOG and build from the matching commit. Create tag `v1.0.0` and a regular GitHub release. Attach `com.veylo.tv_1.0.0_all.ipk` and `com.veylo.tv_1.0.0_all.ipk.sha256` before publishing. Verify both assets are downloadable, the tag points to the built revision, and update from the tested prior version. SHA-256 confirms integrity, not an independent publisher signature.
+The maintainer accepted extended webOS 3.x hardware use on 2026-12-09. Keep unverified platforms explicitly unverified; additional PC compatibility checks are not a blocking requirement for 1.0.0. Review unresolved failures, choose a licence, then bump app/service/UI versions together to 1.0.0, update CHANGELOG and build from the matching commit. Require a successful Build IPK run on the exact release commit. Create tag `v1.0.0` and prepare a draft GitHub release. Download the matching CI artifact and attach `com.veylo.tv_1.0.0_all.ipk` and `com.veylo.tv_1.0.0_all.ipk.sha256` before publishing. Verify the tag points to the built revision and both assets match their checksum before making the release public. The release-published workflow currently also attempts an upload; when assets are already attached, skip that upload after verifying the existing assets instead of overwriting them. Verify download and update from the tested prior version after publication. SHA-256 confirms integrity, not an independent publisher signature.
 
 ## Screenshots and support
 
