@@ -1,3 +1,10 @@
+## 0.99.35 – Unified recording options
+
+- Keep programme details visible behind recording options and navigate numeric fields with Up/Down instead of changing values.
+- Offer optional series recording in the same dialog, unchecked by default; remove separate series actions and genre heuristics from recording eligibility.
+- Use existing TVHeadend series links when available, otherwise exact-title matching on the selected channel, with an explicit explanation.
+- Retain final confirmation, validation, duplicate safeguards and existing recording management.
+
 ## 0.99.34 – EPG density and recording confirmation
 
 - Increase programme guide pages from seven to nine channels without reducing row height.
