@@ -60,4 +60,20 @@ test('Updater rejects installation without a verified pending package',function(
  assert.strictEqual(updater.commit('999.0.0').returnValue,false);
  assert.strictEqual(typeof updater.relaunch,'undefined');
 });
+test('Server origin and authenticated artwork URL boundaries',function(){
+ var source=require('fs').readFileSync(require('path').join(__dirname,'../src/app.js'),'utf8'),vm=require('vm'),context={};
+ ['validServerOrigin','trustedArtworkUrl'].forEach(function(name){var line=source.split('\n').filter(function(s){return s.indexOf('function '+name+'(')===0;})[0];assert(line);vm.runInNewContext(line,context);});
+ var origin='http://tvheadend.home.arpa:9981';
+ assert(context.validServerOrigin(origin));assert(context.validServerOrigin('http://[::1]:9981'));
+ ['http://host:0','http://host:65536','http://host@evil','http://host\\@evil','http://host/path','http://host?x','http://host:abc'].forEach(function(s){assert(!context.validServerOrigin(s),s);});
+ assert(context.trustedArtworkUrl(origin,origin+'/imagecache/1'));
+ [origin+'.evil/imagecache/1',origin+'@evil/imagecache/1',origin+'/\\evil',origin+'/a\nb','https://image.tmdb.org/t/p/w342/a.jpg','//evil/imagecache/1'].forEach(function(s){assert(!context.trustedArtworkUrl(origin,s),s);});
+});
+test('Updater invalid target and probe invalid port rejected',function(){
+ var updater=require('../service/updater'),probe=require('../service/probe'),called=0;
+ assert.strictEqual(updater.start('0.0.0',{}).returnValue,false);
+ assert.strictEqual(updater.start('latest',{}).returnValue,false);
+ probe({host:'localhost',port:'NaN'},function(r){called++;assert.strictEqual(r.returnValue,false);assert.strictEqual(r.errorText,'Invalid HTSP connection settings');});
+ assert.strictEqual(called,1);
+});
 console.log(count+' regression tests passed');

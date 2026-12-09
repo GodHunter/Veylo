@@ -1,7 +1,7 @@
 'use strict';
 var net=require('net'),crypto=require('crypto'),codec=require('./codec');
 module.exports=function(options,done){var host=String(options.host||''),port=Number(options.port),user=String(options.username||''),password=String(options.password||''),socket,finished=false,stage='TCP',started=Date.now(),result={};
-if(!host||host.length>253||!/^([a-zA-Z0-9._:-]+)$/.test(host)||port<1||port>65535||Math.floor(port)!==port||user.length>256||password.length>1024){done({returnValue:false,errorText:'Invalid HTSP connection settings'});return;}
+if(!host||host.length>253||!/^([a-zA-Z0-9._:-]+)$/.test(host)||!isFinite(port)||port<1||port>65535||Math.floor(port)!==port||user.length>256||password.length>1024){done({returnValue:false,errorText:'Invalid HTSP connection settings'});return;}
 var timer=setTimeout(function(){finish('Timeout');},10000);
 function finish(error){if(finished){return;}finished=true;clearTimeout(timer);if(socket){socket.destroy();}password='';result.returnValue=!error;result.stage=stage;result.elapsedMs=Date.now()-started;if(error){result.errorText=error;}done(result);}
 function send(fields){if(!finished){socket.write(codec.encode(fields));}}

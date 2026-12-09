@@ -1,3 +1,11 @@
+## 0.99.26 – Technical release audit and hardening
+
+- Tighten server origin and authenticated artwork URL validation; keep external artwork unauthenticated.
+- Pause artwork/metadata queues during reset and restore suspended playback on cancellation after a failed reset.
+- Support remembered anonymous TVHeadend connections and startup retry.
+- Harden malformed release metadata, IPK archive length and invalid probe port handling; clean up failed temporary writes.
+- Extend regression tests and document release audit findings and outstanding validation.
+
 ## 0.99.25 – Local recovery and reset
 
 - Add cache clearing, preference reset, setup reconfiguration and factory reset to Advanced settings.
