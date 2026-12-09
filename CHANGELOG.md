@@ -1,3 +1,8 @@
+## 0.99.9 – Update diagnostics and release automation
+
+- Isolate update Luna calls and expose raw service failures and installer status.
+- Generate SHA256 and publish release assets through GitHub Actions.
+
 ## 0.99.5 – Release candidate cleanup
 
 - Withdraw experimental internal and external YouTube trailers until reliable playback is available. Stop fetching trailer metadata.
