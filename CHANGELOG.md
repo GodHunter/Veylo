@@ -1,3 +1,8 @@
+## 0.99.21 – Automatic update relaunch test
+
+- Version-only test release for the isolated automatic relaunch implementation in 0.99.20.
+- No playback, HTSP, timeshift or application exit changes.
+
 ## 0.99.20 – Experimental automatic update relaunch
 
 - Request application launch immediately after confirmed installation success, without changing the HTSP service entry point or application exit routine.
