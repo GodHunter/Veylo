@@ -1,3 +1,10 @@
+## 0.99.41 – Persistent subtitles and accessibility
+
+- Separate global DVB subtitle visibility from preferred language; persist activation across channel changes and restarts.
+- Allow optional alternative language display, preserve explicit per-channel track selection and existing DVB rendering.
+- Add first-setup activation and migrate existing preferred subtitle settings.
+- Add visibility regression coverage.
+
 ## 0.99.40 – Release documentation and feature freeze
 
 - Refresh quick start, setup, remote controls, recording, recovery and update documentation.

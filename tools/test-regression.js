@@ -109,4 +109,15 @@ test('Recording date picker clamps month and year boundaries',function(){
  d=ctx.timerShiftDate(new Date(2024,1,29,20,15),0,1);assert.strictEqual(d.getDate(),28);
  d=ctx.timerShiftDate(new Date(2026,11,31,23,59),4,1);assert.strictEqual(d.getFullYear(),2027);assert.strictEqual(d.getHours(),0);
 });
+test('Global DVB subtitle visibility and language fallback',function(){
+ var source=require('fs').readFileSync(require('path').join(__dirname,'../src/app.js'),'utf8'),vm=require('vm'),ctx={};
+ var line=source.split('\n').filter(function(s){return s.indexOf('function subtitleAllowed(')===0;})[0];assert(line);vm.runInNewContext(line,ctx);
+ var tracks=[{index:2,language:'de'},{index:3,language:'en'}];
+ assert(!ctx.subtitleAllowed(false,'de',true,tracks,2,false));
+ assert(ctx.subtitleAllowed(true,'de',false,tracks,2,false));
+ assert(!ctx.subtitleAllowed(true,'de',false,tracks,3,false));
+ assert(ctx.subtitleAllowed(true,'de',true,tracks,3,false));
+ assert(ctx.subtitleAllowed(true,'de',false,tracks,3,true));
+ assert(ctx.subtitleAllowed(true,'auto',false,tracks,3,false));
+});
 console.log(count+' regression tests passed');

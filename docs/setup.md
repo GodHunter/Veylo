@@ -55,3 +55,7 @@ Choose Record programme from programme actions, adjust pre/post padding and opti
 ## Local recovery
 
 Settings → Advanced → Recovery offers cache clearing, preference reset, setup reconfiguration and factory reset. These are local operations, not deletion of TVHeadend recordings or configuration. Factory reset removes saved credentials and restarts first setup. Keep your credentials and optional TMDB key available.
+
+## Accessibility: subtitles
+
+Enable persistent subtitles in Playback settings or the playback overlay. This preference survives channel changes and app restarts. Choose a preferred language and whether alternatives are allowed. Language selection applies on the next tune; selecting a different DVB track in the overlay may require retuning. DVB subtitle support requires HTSP playback. Channels without suitable subtitles show none without disabling the global preference.
