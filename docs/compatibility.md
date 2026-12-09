@@ -23,6 +23,19 @@ Use [webOS Studio and SDK tools](https://webostv.developer.lge.com/develop/tools
 
 Check startup, navigation, setup, HTTP API access, localization and service startup where supported. Use a dedicated test TVHeadend account on a trusted network. Simulator limitations include unsupported mediaOption and some platform APIs; neither emulator nor simulator results establish native TV playback, hardware decoding, DVB timing, Timeshift or installer compatibility on physical hardware.
 
+### Automated launch checks on Windows
+
+Install the official LG tools and the desired simulators first. Set up the SDK location according to LG's CLI guide. For an emulator, boot its VirtualBox VM and configure the CLI target using `ares-setup-device`; use a dedicated emulator target, not a physical TV.
+
+```powershell
+.\tools\test-webos.ps1 -DryRun
+.\tools\test-webos.ps1 -Mode Simulator -Versions 22,26
+.\build.ps1
+.\tools\test-webos.ps1 -Mode Emulator -Device emulator -WebOSVersion 6.0
+```
+
+The simulator command launches the source directory; the emulator command installs the built IPK. JSON reports are written under dist. A successful CLI exit is recorded as launch-requested, not a verified runtime result. The SDK must be installed locally; the script does not install or boot VirtualBox VMs, close simulators, control UI interactions, or verify JS service availability. Review the inspector and test the app interactively after launch. Do not run multiple emulator VMs on the same configured port simultaneously.
+
 Record PC results separately from hardware results. A single positive report confirms only the reported model, firmware, app version and tested features.
 
 ## Community testing
