@@ -1,3 +1,10 @@
+## 0.99.25 – Local recovery and reset
+
+- Add cache clearing, preference reset, setup reconfiguration and factory reset to Advanced settings.
+- Confirm destructive local operations with default focus on Cancel. Preserve server-side recordings and schedules.
+- Clear persistent artwork cache transactionally before local reset and reload. Keep credentials, favourites and playback positions for preference reset.
+- Allow setup reconfiguration without deleting the current connection before completion.
+
 ## 0.99.24 – First setup wizard
 
 - Add a five-step fullscreen setup wizard for new installations: language, server, connection checks, personalization and completion.

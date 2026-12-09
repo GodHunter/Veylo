@@ -540,3 +540,18 @@ body.light .tmdbHeader .tmdbRating{color:#956216}
 #setupWizard #wizardNext{float:right;margin-right:0;background:#75e0ca;color:#10141c;font-weight:bold}
 #setupWizard button:disabled{opacity:.35}#setupWizard input:focus,#setupWizard select:focus,#setupWizard button:focus{outline:3px solid #75e0ca;outline-offset:3px}
 #setupWizard #wizardNext:focus{outline-color:#eef2f6}
+
+/* Recovery confirmation: deliberately focus the safe action first. */
+#resetDialog{position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100%;z-index:8800;background:#10141c;color:#eef2f6;text-align:center;table-layout:fixed}
+#resetDialog .resetCell{display:table-cell;vertical-align:middle;padding:5vh 12vw}
+#resetDialog .resetContent{max-width:65vw;margin:0 auto}
+#resetDialog svg{width:9vh;height:9vh;margin-bottom:2vh}
+#resetDialog h1{font-size:4.7vh;color:#eef2f6;margin:0 0 2vh}
+#resetDialog p{font-size:2.7vh;color:#b4becb;line-height:1.55;margin:1vh 0 2vh}
+#resetDialog #resetSafety{color:#75e0ca;font-size:2.4vh}
+#resetDialog #resetError{color:#efc56e;min-height:3vh}
+#resetDialog .resetActions{border-top:1px solid #303946;padding-top:2vh;margin-top:3vh}
+#resetDialog button{font:2.7vh Arial,sans-serif;min-width:15vw;padding:1.4vh 2vw;margin:0 1vw;background:#192630;color:#eef2f6;border:1px solid #405461;border-radius:.7vh}
+#resetDialog #resetConfirm{color:#ffb1b5;border-color:#a45b62}
+#resetDialog button:focus{outline:3px solid #75e0ca;outline-offset:3px}
+#resetDialog button:disabled{opacity:.35}
