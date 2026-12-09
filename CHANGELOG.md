@@ -1,3 +1,10 @@
+## 0.99.37 – Shared dropdowns and series rule management
+
+- Reuse the remote-friendly selection dialog for all visible selects, including manual recording channel and setup wizard. Keep the hidden playback channel selector internal.
+- Place manual timer confirmation and Back side by side.
+- Replace series rule hero/cards with a compact management list showing channel, state and recording padding.
+- Add explicit series rule deletion confirmation with Cancel focused by default; retain enable/disable and padding management.
+
 ## 0.99.36 – Remote-friendly text entry
 
 - Make text, password and numeric fields read-only during remote navigation; OK or pointer click activates editing, Back/OK exits and focus loss relocks the field.
