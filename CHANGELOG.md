@@ -1,3 +1,10 @@
+## 0.99.24 – First setup wizard
+
+- Add a five-step fullscreen setup wizard for new installations: language, server, connection checks, personalization and completion.
+- Preserve existing configurations and startup recovery; add non-saving wizard preview in Advanced settings for testing.
+- Check channel access, HTSP, EPG and recording read access; allow HTTP fallback and optional metadata features.
+- Persist custom HTSP port; retain existing playback and updater implementation.
+
 ## 0.99.23 – Fullscreen update countdown test
 
 - Version-only test release for the verified-package fullscreen notice and installation countdown introduced in 0.99.22.

@@ -501,3 +501,42 @@ body.light .tmdbHeader .tmdbRating{color:#956216}
 #updateFullscreen h3{font-size:3.6vh;font-weight:600;margin:0 0 1.4vh;color:#eef2f6}
 #updateFullscreen .updateFullscreenCountdown{margin:3vh auto 0;color:#95a0b0;font-size:2.4vh}
 #updateFullscreenCounter{display:block;color:#75e0ca;font-size:7vh;line-height:1.15;font-weight:600;margin-top:.7vh}
+
+/* First setup: opaque television-friendly wizard, old WebKit compatible. */
+#setupWizard{position:fixed;top:0;left:0;right:0;bottom:0;background:#10141c;color:#eef2f6;z-index:8500;padding:5vh 8vw;font-size:2.5vh;overflow:hidden}
+#setupWizard .wizardFrame{position:relative;height:100%;max-width:1500px;margin:0 auto}
+#setupWizard .wizardHeader{display:table;width:100%;height:7vh}
+#setupWizard .wizardHeader>div,#setupWizard .wizardHeader>span{display:table-cell;vertical-align:middle}
+#setupWizard .wizardHeader>span{text-align:right;font-size:1.9vh;letter-spacing:.25vw;color:#95a0b0}
+#setupWizard .wizardBrand{font-size:4vh;color:#75e0ca;letter-spacing:.15vw;font-weight:bold}
+#setupWizard .wizardBrand img{width:5.5vh;height:5.5vh;vertical-align:middle;margin-right:.8vw}
+#setupWizard .wizardProgress{display:table;width:100%;table-layout:fixed;border-spacing:.65vw 0;margin:2vh 0 3vh}
+#setupWizard .wizardProgress i{display:table-cell;background:#303946;height:.6vh;border-radius:1vh}
+#setupWizard .wizardProgress i.active{background:#75e0ca}
+#setupWizard #wizardNumber{font-size:2vh;color:#95a0b0;letter-spacing:.2vw}
+#setupWizard h1{font-size:5.2vh;color:#eef2f6;margin:1vh 0 3vh;font-weight:600}
+#setupWizard h3{font-size:3.3vh;color:#75e0ca;margin:0 0 2vh}
+#setupWizard p{color:#b4becb;line-height:1.5;margin:1vh 0 2vh}
+#setupWizard .wizardBody{height:48vh;overflow:auto}
+#setupWizard .wizardWelcome,#setupWizard .wizardFields,#setupWizard .wizardPorts{display:table;width:100%;table-layout:fixed}
+#setupWizard .wizardWelcome>div,#setupWizard .wizardFields>div,#setupWizard .wizardPorts>div{display:table-cell;vertical-align:top;padding-right:3vw}
+#setupWizard .wizardWelcome>div:last-child,#setupWizard .wizardFields>div:last-child,#setupWizard .wizardPorts>div:last-child{padding-right:0}
+#setupWizard .wizardWelcome svg{width:100%;height:32vh}
+#setupWizard label{display:block;color:#b4becb;font-size:2.4vh;margin:1vh 0 .4vh}
+#setupWizard input,#setupWizard select,#setupWizard button{font:2.6vh Arial,sans-serif;background:#192630;color:#eef2f6;border:1px solid #405461;border-radius:.7vh;padding:1vh 1vw;margin:0 0 .7vh;min-height:5.4vh}
+#setupWizard input,#setupWizard select{width:100%}
+#setupWizard .wizardCheckLabel input{width:auto;min-height:0;margin-right:.8vw;vertical-align:middle}
+#setupWizard .wizardSmall{font-size:2vh;color:#95a0b0}
+#setupWizard .wizardChecks>div{border-bottom:1px solid #303946;padding:1.5vh 0;display:table;width:100%}
+#setupWizard .wizardChecks strong,#setupWizard .wizardChecks span{display:table-cell;width:50%}
+#setupWizard .wizardCheck{text-align:right;color:#95a0b0}
+#setupWizard .wizardCheck.ok{color:#75e0ca}#setupWizard .wizardCheck.warn{color:#efc56e}
+#setupWizard #wizardTestButton{margin-top:2vh}
+#setupWizard .wizardDone{text-align:center;padding:2vh 4vw}
+#setupWizard .wizardDone svg{width:12vh;height:12vh;margin-bottom:2vh}
+#setupWizard #wizardError{color:#ff858a;font-size:2.2vh;min-height:3vh;margin:0}
+#setupWizard .wizardFooter{position:absolute;bottom:0;left:0;right:0;border-top:1px solid #303946;padding-top:2vh}
+#setupWizard .wizardFooter button{min-width:12vw;margin-right:1vw}
+#setupWizard #wizardNext{float:right;margin-right:0;background:#75e0ca;color:#10141c;font-weight:bold}
+#setupWizard button:disabled{opacity:.35}#setupWizard input:focus,#setupWizard select:focus,#setupWizard button:focus{outline:3px solid #75e0ca;outline-offset:3px}
+#setupWizard #wizardNext:focus{outline-color:#eef2f6}
