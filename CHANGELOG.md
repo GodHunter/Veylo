@@ -1,3 +1,11 @@
+## 1.0.0 – First stable release
+
+- Consolidate the tested live TV, HTSP, Timeshift, DVB subtitles, EPG, Discover and DVR features into the first stable release.
+- License original Veylo code under GPL-3.0-only; stage license and third-party notices in the application and service package.
+- Document webOS 3.x hardware acceptance, unverified newer platforms and community compatibility reporting.
+- Add local emulator/simulator launch checks and strengthen CI package/version/checksum checks.
+- See [release notes](docs/release-1.0.0.md) for highlights, setup and known limitations.
+
 ## 0.99.48 – Remove temporary subtitle experiments
 
 - Remove experimental in-band ID3 metadata and synthetic cue probe from app and service.
