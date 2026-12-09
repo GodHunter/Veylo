@@ -59,6 +59,7 @@ try {
 
     $app = Get-Content src/appinfo.json -Raw | ConvertFrom-Json
     $service = Get-Content service/package.json -Raw | ConvertFrom-Json
+    if ( (Get-Content src/app.js -Raw) -notmatch ("VEYLO_VERSION=\x27" + [regex]::Escape($app.version) + "\x27") ){ throw "Updater and app versions do not match" }
     $manifest = Get-Content service/services.json -Raw | ConvertFrom-Json
     if ( $service.version -ne $app.version ){ throw "App and HTSP service versions do not match" }
     foreach ( $method in @( 'probe' ) ){
