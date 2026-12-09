@@ -70,20 +70,29 @@ try {
     New-Item -ItemType Directory -Path $dist -Force | Out-Null
     $ipk = Join-Path $dist "$($app.id)_$($app.version)_all.ipk"
     if ( Test-Path $ipk ){ Remove-Item $ipk -Force }
+    $shaFile = "$ipk.sha256"
+    if ( Test-Path -LiteralPath $shaFile ){ Remove-Item -LiteralPath $shaFile -Force }
 
     Write-Host "Building $($app.title) $($app.version)..."
     & ares-package --no-minify src service -o $dist
     if ( $LASTEXITCODE -ne 0 -or !(Test-Path $ipk) ){ throw "IPK build failed" }
 
     Write-Host "IPK: $ipk" -ForegroundColor Green
+    $hash = (Get-FileHash -LiteralPath $ipk -Algorithm SHA256).Hash.ToLowerInvariant()
+    $shaLine = "$hash  $([IO.Path]::GetFileName($ipk))"
+    Set-Content -LiteralPath $shaFile -Value $shaLine -Encoding ASCII
+    if ( !(Test-Path -LiteralPath $shaFile -PathType Leaf) -or (Get-Content -LiteralPath $shaFile -Raw).Trim() -ne $shaLine ){ throw "SHA256 creation failed" }
+    Write-Host "SHA256 file: $shaFile" -ForegroundColor Green
     Write-Host "Checking package contents..."
     $packageInfo = & ares-package --info-detail $ipk 2>&1
     if ( $LASTEXITCODE -ne 0 ){ throw "IPK inspection failed" }
     $packageInfo | Write-Host
     if ( ($packageInfo | Out-String) -notmatch 'com\.veylo\.tv\.htsp' ){ throw "HTSP service missing from IPK" }
 
-    $hash = (Get-FileHash $ipk -Algorithm SHA256).Hash.ToLowerInvariant()
-    Set-Content -Path "$ipk.sha256" -Value "$hash  $([IO.Path]::GetFileName($ipk))" -Encoding ASCII
+    if ( !(Test-Path -LiteralPath $shaFile -PathType Leaf) ){ throw "SHA256 file missing" }
+    Write-Host "Release files verified:" -ForegroundColor Green
+    Get-Item -LiteralPath $ipk, $shaFile | Select-Object Name, Length, FullName | Format-List | Out-Host
+    Write-Host "SHA256: $hash"
 
     if ( $Install ){
         & ares-install --device $Device $ipk

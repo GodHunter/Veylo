@@ -1,3 +1,9 @@
+## 0.99.11 – Legacy updater compatibility
+
+- Use legacy Node.js HTTPS options/callback signature, including redirects.
+- Release update lock on synchronous request errors and report the failure.
+- Add updater regression coverage and explicit checksum creation/verification during local builds.
+
 ## 0.99.10 – Software update test
 
 - Version-only test release for the experimental self-updater and automated release assets.

@@ -35,4 +35,23 @@ test('DVB region fill and malformed segment handling',function(){
  assert.strictEqual(d.stats.errors,0);assert.strictEqual(d.frame.regions.length,1);assert.deepStrictEqual(Buffer.from(d.frame.regions[0].pixels,'base64'),Buffer.from([1,1,1,1]));
  d.feed(Buffer.from([15,17,0,1,0,20,1]),0);assert.strictEqual(d.stats.errors,1);
 });
+
+test('Updater legacy HTTPS signature and lock recovery',function(){
+ var https=require('https'),original=https.get,updater=require('../service/updater'),calls=0;
+ try{
+  https.get=function(options,callback){
+   calls++;assert.strictEqual(arguments.length,2);assert.strictEqual(typeof callback,'function');
+   assert.strictEqual(options.hostname,'api.github.com');assert.strictEqual(options.port,443);
+   assert.strictEqual(options.path,'/repos/GodHunter/Veylo/releases/latest');
+   assert.strictEqual(options.headers['User-Agent'],'Veylo-Updater');
+   throw new TypeError('simulated legacy request failure');
+  };
+  assert.strictEqual(updater.start('999.0.0',{}).returnValue,true);
+  assert.strictEqual(updater.status().update.stage,'error');
+  assert(/simulated legacy request failure/.test(updater.status().update.errorText));
+  assert.strictEqual(updater.start('999.0.0',{}).returnValue,true);
+  assert.strictEqual(calls,2);
+  assert.strictEqual(updater.status().update.stage,'error');
+ }finally{https.get=original;}
+});
 console.log(count+' regression tests passed');
