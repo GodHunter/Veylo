@@ -1,3 +1,10 @@
+## 0.99.39 – Timer date/time picker and recording artwork
+
+- Replace manual timer date and time inputs with a dedicated remote-controlled picker; preserve validated internal date/time values and local TV time.
+- Normalize DVR metadata for TMDB artwork, matching and detail lookups; allow title-based search for recordings without reliable programme genres.
+- Retain native artwork/channel fallback and existing TMDB cache and settings; no artwork for series rules.
+- Add date picker boundary regression coverage.
+
 ## 0.99.38 – Startup DOM ordering fix
 
 - Move shared selection and series deletion dialogs before app script execution so synchronous event bindings find their elements.

@@ -102,4 +102,11 @@ test('All static onclick targets exist before app initialization',function(){
  while((match=re.exec(app))){assert(html.slice(0,boot).indexOf('id="'+match[1]+'"')>=0,'Missing or late DOM binding: '+match[1]);}
  ['settingsChoicePanel','settingsChoiceList','seriesDeletePanel'].forEach(function(id){assert(html.slice(0,boot).indexOf('id="'+id+'"')>=0,id);});
 });
+test('Recording date picker clamps month and year boundaries',function(){
+ var source=require('fs').readFileSync(require('path').join(__dirname,'../src/app.js'),'utf8'),vm=require('vm'),ctx={Date:Date};
+ var line=source.split('\n').filter(function(s){return s.indexOf('function timerShiftDate(')===0;})[0];assert(line);vm.runInNewContext(line,ctx);
+ var d=ctx.timerShiftDate(new Date(2026,0,31,20,15),1,1);assert.strictEqual(d.getMonth(),1);assert.strictEqual(d.getDate(),28);
+ d=ctx.timerShiftDate(new Date(2024,1,29,20,15),0,1);assert.strictEqual(d.getDate(),28);
+ d=ctx.timerShiftDate(new Date(2026,11,31,23,59),4,1);assert.strictEqual(d.getFullYear(),2027);assert.strictEqual(d.getHours(),0);
+});
 console.log(count+' regression tests passed');
