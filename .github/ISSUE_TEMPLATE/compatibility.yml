@@ -1,0 +1,62 @@
+name: webOS compatibility report
+description: Report Veylo on a physical LG TV or LG emulator/simulator.
+title: "[Compatibility]: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Veylo version
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Test environment
+      options:
+        - Physical LG TV
+        - LG webOS emulator
+        - LG webOS simulator
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: TV model or simulator version
+    validations:
+      required: true
+  - type: input
+    id: webos
+    attributes:
+      label: webOS version and firmware (if known)
+    validations:
+      required: true
+  - type: input
+    id: tvheadend
+    attributes:
+      label: TVHeadend version and stream profile
+  - type: textarea
+    id: results
+    attributes:
+      label: Feature results
+      description: Mark each feature as passed, failed or not tested. Partial reports are welcome.
+      value: |
+        Installation / startup:
+        First setup / connection:
+        Remote / navigation:
+        HTTP live TV:
+        HTSP live TV:
+        Channel switching:
+        EPG / Discover:
+        Audio selection:
+        DVB subtitles:
+        Timeshift:
+        Recording / playback:
+        In-app update:
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional observations
+      description: Include reproducible steps and redacted logs if relevant. Do not include credentials, tickets, API keys or private network addresses.
