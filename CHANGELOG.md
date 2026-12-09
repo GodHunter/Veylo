@@ -1,3 +1,8 @@
+## 0.99.17 – HTSP service recovery
+
+- Restore the known working 0.99.14 application and service implementation, retaining the current build and TLS trust store.
+- Temporarily withdraw experimental automatic relaunch and explicit exit changes after a legacy webOS service startup regression.
+
 ## 0.99.16 – Update relaunch test
 
 - Version-only test release for automatic application relaunch after a confirmed update in 0.99.15.
